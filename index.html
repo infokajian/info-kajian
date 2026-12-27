@@ -1,0 +1,249 @@
+﻿<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agenda Kajian Islam</title>
+<style>
+  body { font-family: system-ui, sans-serif; margin: 0; padding: 16px;
+         max-width: 1200px; margin-inline: auto; line-height: 1.45; }
+  h1 { font-size: 1.6rem; margin: 0 0 4px; }
+  .kecil { color: #666; font-size: .9rem; }
+  .info { background: #e8f0fe; border-radius: 10px; padding: 12px 14px;
+          margin: 14px 0; font-size: .92rem; }
+  select { width: 100%; padding: 10px; font-size: 1rem;
+           border-radius: 8px; margin: 6px 0 14px; }
+  .radio { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 16px; }
+  .radio button { padding: 8px 14px; border-radius: 999px; cursor: pointer;
+                  border: 1px solid #999; background: #fff; font-size: .95rem; }
+  .radio button.aktif { background: #1a73e8; color: #fff; border-color: #1a73e8; }
+  .dua-kolom { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+  @media (max-width: 800px) { .dua-kolom { grid-template-columns: 1fr; } }
+  details { margin-bottom: 10px; }
+  summary { font-weight: 700; cursor: pointer; padding: 6px 0; }
+  .grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+  @media (max-width: 1100px) { .grid { grid-template-columns: repeat(2, 1fr); } }
+  @media (max-width: 640px) { .grid { grid-template-columns: 1fr; } }
+  .kartu { border: 1px solid rgba(128,128,128,.4); border-radius: 10px;
+           padding: 12px 14px; background: rgba(128,128,128,.08);
+           cursor: pointer; text-align: left; width: 100%; font: inherit; }
+  .kartu .judul { font-weight: 700; margin-bottom: 8px; line-height: 1.35; }
+  .kartu .baris { font-size: .85rem; margin: 3px 0; }
+  .tombol-link { display: inline-block; margin-top: 8px; margin-right: 6px;
+                 font-size: .85rem; }
+  .tab { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 14px; }
+  .tab button { padding: 8px 14px; border-radius: 8px; cursor: pointer;
+                border: 1px solid #999; background: #fff; font-size: .95rem; }
+  .tab button.aktif { background: #333; color: #fff; }
+  dialog { border: none; border-radius: 12px; background: #e8e8e8;
+           max-width: 640px; width: calc(100% - 32px); }
+  dialog table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  dialog td { border-bottom: 1px solid #ccc; padding: 6px 8px;
+              vertical-align: top; word-break: break-word; }
+  dialog td:first-child { font-weight: 700; width: 34%; }
+  .tutup { width: 100%; padding: 10px; margin-top: 14px; cursor: pointer; }
+</style>
+</head>
+<body>
+<h1>📖 Agenda Kajian Islam</h1>
+<div class="kecil" id="ringkasan">Memuat data...</div>
+
+<div class="info">
+  ℹ️ <b>Sumber data:</b> jadwal dihimpun otomatis dari
+  <a href="https://kajiansunnah.info" target="_blank" rel="noopener">kajiansunnah.info</a>,
+  <a href="https://majelis.info" target="_blank" rel="noopener">majelis.info</a>,
+  <a href="https://masjidagungalazhar.com" target="_blank" rel="noopener">web Al Azhar</a>,
+  channel Telegram
+  <a href="https://t.me/jadwalkajianID" target="_blank" rel="noopener">@jadwalkajianID</a> dan
+  <a href="https://t.me/jadwalkajiansunnah" target="_blank" rel="noopener">@jadwalkajiansunnah</a>,
+  serta inputan info dari umum. Jadwal dapat berubah sewaktu-waktu,
+  mohon konfirmasi ke panitia atau masjid setempat.
+  <b>Cakupan wilayah:</b> Jabodetabekpok.
+  <br>➕ Punya info kajian? Fitur kirim usulan sedang disiapkan.
+</div>
+
+<h2>Pilih Wilayah</h2>
+<select id="pilih-kota"><option value="">Pilih kota (opsional)</option></select>
+<div class="radio" id="pilih-sumber"></div>
+<main id="isi"></main>
+
+<dialog id="detail"></dialog>
+
+<script>
+const KELOMPOK = ["Ba'da Subuh","Pagi / Dhuha","Ba'da Dzuhur",
+                  "Ba'da Ashar","Ba'da Maghrib","Ba'da Isya","Lainnya"];
+let SEMUA = [], sumberAktif = "sunnah", tabAktif = 0;
+
+function hariIniWIB() {
+  return new Intl.DateTimeFormat("en-CA",
+    { timeZone: "Asia/Jakarta" }).format(new Date());
+}
+function geserTanggal(iso, hari) {
+  const d = new Date(iso + "T00:00:00Z");
+  d.setUTCDate(d.getUTCDate() + hari);
+  return d.toISOString().slice(0, 10);
+}
+function kelompokWaktu(jam) {
+  const t = String(jam).toLowerCase();
+  if (t.includes("subuh")) return "Ba'da Subuh";
+  if (t.includes("dzuhur") || t.includes("zuhur")) return "Ba'da Dzuhur";
+  if (t.includes("ashar") || t.includes("asar")) return "Ba'da Ashar";
+  if (t.includes("maghrib") || t.includes("magrib")) return "Ba'da Maghrib";
+  if (t.includes("isya")) return "Ba'da Isya";
+  const m = t.match(/(\d{1,2})[.:](\d{2})/);
+  if (!m) return "Lainnya";
+  const menit = (+m[1]) * 60 + (+m[2]);
+  if (menit < 360) return "Ba'da Subuh";
+  if (menit < 660) return "Pagi / Dhuha";
+  if (menit < 900) return "Ba'da Dzuhur";
+  if (menit < 1080) return "Ba'da Ashar";
+  if (menit < 1170) return "Ba'da Maghrib";
+  return "Ba'da Isya";
+}
+function esc(s) {
+  return String(s).replace(/[&<>"']/g,
+    c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+}
+function selainSunnah(r) {
+  const s = r.sumber.toLowerCase();
+  return s.includes("majelis.info") || s.includes("masjidagungalazhar.com");
+}
+function dataTampil() {
+  if (sumberAktif === "sunnah") return SEMUA.filter(r => !selainSunnah(r));
+  if (sumberAktif === "selain") return SEMUA.filter(selainSunnah);
+  return SEMUA;
+}
+function urutkan(rows) {
+  return [...rows].sort((a, b) =>
+    a.tanggal.localeCompare(b.tanggal) ||
+    KELOMPOK.indexOf(kelompokWaktu(a.jam)) -
+      KELOMPOK.indexOf(kelompokWaktu(b.jam)) ||
+    a.jam.localeCompare(b.jam));
+}
+function kartu(r) {
+  const baris = [];
+  if (r.nama_masjid) baris.push("🕌 " + r.nama_masjid +
+    (r.kecamatan ? ", " + r.kecamatan : ""));
+  if (r.pengisi_kajian) baris.push("🎙 " + r.pengisi_kajian);
+  const waktu = [r.hari, r.tanggal].filter(Boolean).join(", ") +
+    (r.jam ? " • " + r.jam : "");
+  if (waktu) baris.push("🗓 " + waktu);
+  let tautan = "";
+  if (r.sumber.startsWith("http"))
+    tautan += `<a class="tombol-link" href="${esc(r.sumber)}"
+      target="_blank" rel="noopener" onclick="event.stopPropagation()">🔗 Sumber info</a>`;
+  if (r.link_online.startsWith("http"))
+    tautan += `<a class="tombol-link" href="${esc(r.link_online)}"
+      target="_blank" rel="noopener" onclick="event.stopPropagation()">▶️ Link online</a>`;
+  return `<button class="kartu" onclick="bukaDetail('${esc(r.id)}')">
+    <div class="judul">${esc(r.judul_kajian || "Kajian")}</div>
+    ${baris.map(b => `<div class="baris">${esc(b)}</div>`).join("")}
+    ${tautan}</button>`;
+}
+function daftarKelompok(rows) {
+  if (!rows.length) return "<p>Tidak ada jadwal.</p>";
+  return KELOMPOK.map(nama => {
+    const grup = rows.filter(r => kelompokWaktu(r.jam) === nama);
+    if (!grup.length) return "";
+    return `<details open><summary>${nama} (${grup.length} kajian)</summary>
+      ${grup.map(r => `<p>${kartu(r)}</p>`).join("")}</details>`;
+  }).join("");
+}
+function gridKartu(rows) {
+  if (!rows.length) return "<p>Tidak ada jadwal.</p>";
+  return `<div class="grid">${rows.map(kartu).join("")}</div>`;
+}
+function gridPerTanggal(rows) {
+  if (!rows.length) return "<p>Tidak ada jadwal.</p>";
+  const perTanggal = {};
+  rows.forEach(r => (perTanggal[r.tanggal] ??= []).push(r));
+  return Object.keys(perTanggal).sort().map(t =>
+    `<details><summary>${esc(perTanggal[t][0].hari)}, ${t}
+      (${perTanggal[t].length} kajian)</summary>
+      ${gridKartu(perTanggal[t])}</details>`).join("");
+}
+function render() {
+  const hariIni = hariIniWIB(), besok = geserTanggal(hariIni, 1);
+  const kota = document.getElementById("pilih-kota").value;
+  const data = urutkan(dataTampil());
+  const isi = document.getElementById("isi");
+  if (kota) {
+    const hasil = data.filter(r => r.kota === kota);
+    const tabs = [
+      ["Hari Ini", hasil.filter(r => r.tanggal === hariIni)],
+      ["Besok", hasil.filter(r => r.tanggal === besok)],
+      ["2 Hari Lagi ke Atas", hasil.filter(r => r.tanggal > besok)],
+    ];
+    isi.innerHTML = `<p>Ditemukan <b>${hasil.length}</b> jadwal di
+      <b>${esc(kota)}</b></p>
+      <div class="tab">${tabs.map((t, i) =>
+        `<button class="${i === tabAktif ? "aktif" : ""}"
+          onclick="tabAktif=${i};render()">${t[0]} (${t[1].length})</button>`
+        ).join("")}</div>
+      ${tabAktif === 2 ? gridPerTanggal(tabs[2][1])
+                       : gridKartu(tabs[tabAktif][1])}
+      <p class="kecil">Kosongkan filter kota untuk kembali ke jadwal
+      hari ini dan besok.</p>`;
+  } else {
+    isi.innerHTML = `<p class="kecil">Belum ada kota dipilih, menampilkan
+      jadwal hari ini dan besok.</p><hr>
+      <div class="dua-kolom">
+        <section><h2>Hari Ini (${data.filter(r => r.tanggal === hariIni).length})</h2>
+          ${daftarKelompok(data.filter(r => r.tanggal === hariIni))}</section>
+        <section><h2>Besok (${data.filter(r => r.tanggal === besok).length})</h2>
+          ${daftarKelompok(data.filter(r => r.tanggal === besok))}</section>
+      </div>`;
+  }
+}
+function bukaDetail(id) {
+  const r = SEMUA.find(x => String(x.id) === String(id));
+  if (!r) return;
+  const label = { judul_kajian:"Judul kajian", pengisi_kajian:"Pengisi",
+    nama_masjid:"Masjid / tempat", kecamatan:"Kecamatan", kota:"Kota",
+    tanggal:"Tanggal", hari:"Hari", jam:"Jam / waktu",
+    sumber:"Sumber", link_online:"Link online" };
+  const baris = Object.keys(label).filter(k => r[k]).map(k => {
+    const v = r[k].startsWith("http")
+      ? `<a href="${esc(r[k])}" target="_blank" rel="noopener">${esc(r[k])}</a>`
+      : esc(r[k]);
+    return `<tr><td>${label[k]}</td><td>${v}</td></tr>`;
+  }).join("");
+  const d = document.getElementById("detail");
+  d.innerHTML = `<h3>${esc(r.judul_kajian || "Detail Kajian")}</h3>
+    <table>${baris}</table>
+    <button class="tutup" onclick="document.getElementById('detail').close()">Tutup</button>`;
+  d.showModal();
+}
+async function mulai() {
+  const res = await fetch("data.json");
+  const json = await res.json();
+  SEMUA = json.kajian;
+  const hariIni = hariIniWIB();
+  document.getElementById("ringkasan").textContent =
+    `Hari ini ${hariIni} • Besok ${geserTanggal(hariIni, 1)} • ` +
+    `Total ${SEMUA.length} jadwal • Data diperbarui ${json.dibuat_pada}`;
+  const kota = [...new Set(SEMUA.map(r => r.kota).filter(Boolean))].sort();
+  document.getElementById("pilih-kota").innerHTML =
+    `<option value="">Pilih kota (opsional)</option>` +
+    kota.map(k => `<option>${esc(k)}</option>`).join("");
+  const nSelain = SEMUA.filter(selainSunnah).length;
+  const pilihan = [["sunnah", `Kajian Sunnah (${SEMUA.length - nSelain})`],
+                   ["selain", `Selain Kajian Sunnah (${nSelain})`],
+                   ["semua", `Semua (${SEMUA.length})`]];
+  document.getElementById("pilih-sumber").innerHTML = pilihan.map(p =>
+    `<button data-s="${p[0]}" class="${p[0] === sumberAktif ? "aktif" : ""}"
+      onclick="sumberAktif='${p[0]}';tabAktif=0;
+      document.querySelectorAll('#pilih-sumber button')
+        .forEach(b => b.classList.toggle('aktif', b.dataset.s === '${p[0]}'));
+      render()">${p[1]}</button>`).join("");
+  document.getElementById("pilih-kota")
+    .addEventListener("change", () => { tabAktif = 0; render(); });
+  render();
+}
+mulai().catch(e => {
+  document.getElementById("ringkasan").textContent =
+    "Gagal memuat data: " + e.message;
+});
+</script>
+</body>
+</html>
