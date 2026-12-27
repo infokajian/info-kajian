@@ -214,18 +214,56 @@ function bukaDetail(id) {
     <button class="tutup" onclick="document.getElementById('detail').close()">Tutup</button>`;
   d.showModal();
 }
-async function mulai() {
-  const res = await fetch("data.json");
-  const json = await res.json();
-  SEMUA = json.kajian;
-  const hariIni = hariIniWIB();
-  document.getElementById("ringkasan").textContent =
-    `Hari ini ${hariIni} • Besok ${geserTanggal(hariIni, 1)} • ` +
-    `Total ${SEMUA.length} jadwal • Data diperbarui ${json.dibuat_pada}`;
+
+/* --- Pengambilan data: realtime dari Supabase, data.json cadangan --- */
+const SUPABASE_URL = "https://zdqhlbpkcnlehprvyvbt.supabase.co";
+const SUPABASE_KEY = "sb_publishable_NjamSHeQWhiZb62fPB6gOA_4geuIWcK";
+const KOLOM = ["id","judul_kajian","pengisi_kajian","nama_masjid",
+  "kecamatan","kota","tanggal","hari","jam","sumber","link_online"];
+
+function bersihkan(r) {
+  const hasil = {};
+  for (const k of KOLOM) {
+    const v = r[k];
+    hasil[k] = (v === null || v === undefined ||
+      ["", "None", "nan"].includes(String(v).trim()))
+      ? "" : String(v).trim();
+  }
+  return hasil;
+}
+
+async function ambilData() {
+  try {
+    const q = new URLSearchParams({
+      select: KOLOM.join(","),
+      tanggal: "gte." + hariIniWIB(),
+      order: "tanggal.asc,jam.asc"
+    });
+    const res = await fetch(
+      `${SUPABASE_URL}/rest/v1/kajian?${q}`,
+      { headers: { apikey: SUPABASE_KEY } });
+    if (!res.ok) throw new Error("Supabase " + res.status);
+    const rows = await res.json();
+    const data = rows.map(bersihkan)
+      .filter(d => d.judul_kajian || d.nama_masjid);
+    const jam = new Date().toLocaleTimeString("id-ID",
+      { timeZone: "Asia/Jakarta", hour: "2-digit", minute: "2-digit" });
+    return { data, label: `Data realtime, dimuat ${jam} WIB` };
+  } catch (e) {
+    const res = await fetch("data.json");
+    const json = await res.json();
+    return { data: json.kajian,
+             label: `Data cadangan, diperbarui ${json.dibuat_pada}` };
+  }
+}
+
+function bangunPilihan() {
+  const kotaTerpilih = document.getElementById("pilih-kota").value;
   const kota = [...new Set(SEMUA.map(r => r.kota).filter(Boolean))].sort();
   document.getElementById("pilih-kota").innerHTML =
     `<option value="">Pilih kota (opsional)</option>` +
     kota.map(k => `<option>${esc(k)}</option>`).join("");
+  document.getElementById("pilih-kota").value = kotaTerpilih;
   const nSelain = SEMUA.filter(selainSunnah).length;
   const pilihan = [["sunnah", `Kajian Sunnah (${SEMUA.length - nSelain})`],
                    ["selain", `Selain Kajian Sunnah (${nSelain})`],
@@ -236,9 +274,24 @@ async function mulai() {
       document.querySelectorAll('#pilih-sumber button')
         .forEach(b => b.classList.toggle('aktif', b.dataset.s === '${p[0]}'));
       render()">${p[1]}</button>`).join("");
+}
+
+async function segarkan() {
+  const { data, label } = await ambilData();
+  SEMUA = data;
+  const hariIni = hariIniWIB();
+  document.getElementById("ringkasan").textContent =
+    `Hari ini ${hariIni} • Besok ${geserTanggal(hariIni, 1)} • ` +
+    `Total ${SEMUA.length} jadwal • ${label}`;
+  bangunPilihan();
+  render();
+}
+
+async function mulai() {
+  await segarkan();
   document.getElementById("pilih-kota")
     .addEventListener("change", () => { tabAktif = 0; render(); });
-  render();
+  setInterval(segarkan, 5 * 60 * 1000);
 }
 mulai().catch(e => {
   document.getElementById("ringkasan").textContent =
