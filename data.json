@@ -1,7 +1,46 @@
 {
- "dibuat_pada": "2026-12-28T05:55:08+07:00",
- "total": 95,
+ "dibuat_pada": "2026-12-28T09:53:05+07:00",
+ "total": 132,
  "kajian": [
+  {
+   "id": "766",
+   "judul_kajian": "Hidayah Hanya Milik Allah (Kitab Tauhid Bab 18, karya Syaikh Muhammad at-Tamimi)",
+   "pengisi_kajian": "Sofyan Chalid Ruray.Lc.",
+   "nama_masjid": "Masjid Nurul Muttaqien Kelapa Dua",
+   "kecamatan": "",
+   "kota": "Kabupaten Tangerang",
+   "tanggal": "2026-12-28",
+   "hari": "Senin",
+   "jam": "08.00 - 09.30",
+   "sumber": "https://kajiansunnah.info/kajian/hidayah-hanya-milik-allah-kitab-tauhid-bab-18-karya-syaikh-muhammad-at-tamimi-sofyan-chalid-ruray-lc/",
+   "link_online": ""
+  },
+  {
+   "id": "771",
+   "judul_kajian": "Sifat Wudhu Nabi ﷺ",
+   "pengisi_kajian": "Ustadzah Umi Yunengsih",
+   "nama_masjid": "Masjid Al Mukmin Perum Dukuh Zamrud Kota Legenda",
+   "kecamatan": "",
+   "kota": "Kota Bekasi",
+   "tanggal": "2026-12-28",
+   "hari": "Senin",
+   "jam": "08.30 - 10.00",
+   "sumber": "https://kajiansunnah.info/kajian/sifat-wudhu-nabi-%ef%b7%ba-ustadzah-umi-yunengsih-2/",
+   "link_online": ""
+  },
+  {
+   "id": "762",
+   "judul_kajian": "Tanbihul Afham bi Syarh 'Umdatil Ahkam (Penjelasan Hadits-Hadits Hukum, karya Abdul Ghani bin Abdil Wahid Al-Maqdisi)",
+   "pengisi_kajian": "Ustadz Dr. Muhammad Dahri, Lc., MA.",
+   "nama_masjid": "Masjid Raya At Taqwa Bojong Rawalumbu",
+   "kecamatan": "Rawalumbu",
+   "kota": "Kota Bekasi",
+   "tanggal": "2026-12-28",
+   "hari": "Senin",
+   "jam": "08.30 - 10.00",
+   "sumber": "https://kajiansunnah.info/kajian/tanbihul-afham-bi-syarh-umdatil-ahkam-penjelasan-hadits-hadits-hukum-karya-abdul-ghani-bin-abdil-wahid-al-maqdisi-ustadz-dr-muhammad-dahri-lc-ma-5/",
+   "link_online": ""
+  },
   {
    "id": "104",
    "judul_kajian": "MT. Tafsir Senin Pagi (Aula Buya Hamka)",
@@ -29,6 +68,97 @@
    "link_online": ""
   },
   {
+   "id": "761",
+   "judul_kajian": "Di Atas Segalanya, Ada Tauhid - Kajian Kitab Tauhid Syaikh Muhammad at-Tamimi",
+   "pengisi_kajian": "Ustadz Gigih Surya Nugraha, S.H",
+   "nama_masjid": "Masjid Al Ikhlas Harapan Baru",
+   "kecamatan": "Bekasi Utara",
+   "kota": "Kota Bekasi",
+   "tanggal": "2026-12-28",
+   "hari": "Senin",
+   "jam": "09.00 - 10.30",
+   "sumber": "https://kajiansunnah.info/kajian/di-atas-segalanya-ada-tauhid-kajian-kitab-tauhid-syaikh-muhammad-at-tamimi-ustadz-gigih-surya-nugraha-s-h/",
+   "link_online": ""
+  },
+  {
+   "id": "770",
+   "judul_kajian": "Pengaruh Doa Terhadap Jiwa dan Kehidupan",
+   "pengisi_kajian": "Ustadz Zahir Al-Minangkabawi, Lc.",
+   "nama_masjid": "Masjid Aminussalam",
+   "kecamatan": "Pd. Gede",
+   "kota": "Kota Bekasi",
+   "tanggal": "2026-12-28",
+   "hari": "Senin",
+   "jam": "09.00 - Selesai",
+   "sumber": "https://kajiansunnah.info/kajian/pengaruh-doa-terhadap-jiwa-dan-kehidupan-ustadz-zahir-al-minangkabawi-lc/",
+   "link_online": ""
+  },
+  {
+   "id": "765",
+   "judul_kajian": "Tidak Mengganggu Tetangga (Bab 65 Kitab Al-Adab Al-Mufrad)",
+   "pengisi_kajian": "Ustadz Amrullah Tekko",
+   "nama_masjid": "Masjid Al Mukhlisun Griya Depok Asri",
+   "kecamatan": "",
+   "kota": "Kota Depok",
+   "tanggal": "2026-12-28",
+   "hari": "Senin",
+   "jam": "09.30 - 11.00",
+   "sumber": "https://kajiansunnah.info/kajian/tidak-mengganggu-tetangga-bab-65-kitab-al-adab-al-mufrad-ustadz-amrullah-tekko/",
+   "link_online": ""
+  },
+  {
+   "id": "755",
+   "judul_kajian": "Merawat Hidayah di Tengah Badai Fitnah",
+   "pengisi_kajian": "Ustadz Imam Syuhada, Lc",
+   "nama_masjid": "Masjid Al Adil Lebak Bulus",
+   "kecamatan": "Cilandak",
+   "kota": "Jakarta Selatan",
+   "tanggal": "2026-12-28",
+   "hari": "Senin",
+   "jam": "09.30 - Selesai",
+   "sumber": "https://kajiansunnah.info/kajian/merawat-hidayah-di-tengah-badai-fitnah-ustadz-imam-syuhada-lc/",
+   "link_online": ""
+  },
+  {
+   "id": "764",
+   "judul_kajian": "Nasihat & Bimbingan Bagi Muslimah (Kitab Nashihati Linnisa')",
+   "pengisi_kajian": "Ustadz Abu Yahya Badrusalam, Lc.",
+   "nama_masjid": "Masjid Ar-Riyadh",
+   "kecamatan": "Sukmajaya",
+   "kota": "Kota Depok",
+   "tanggal": "2026-12-28",
+   "hari": "Senin",
+   "jam": "09.30 - Selesai",
+   "sumber": "https://kajiansunnah.info/kajian/nasihat-bimbingan-bagi-muslimah-kitab-nashihati-linnisa-ustadz-abu-yahya-badrusalam-lc/",
+   "link_online": ""
+  },
+  {
+   "id": "767",
+   "judul_kajian": "50 Sebab Terhindar dari Siksa Kubur",
+   "pengisi_kajian": "Ustadz Najmi Umar Bakkar",
+   "nama_masjid": "Masjid Al Ukhuwah BSD",
+   "kecamatan": "Cisauk",
+   "kota": "Kota Tangerang Selatan",
+   "tanggal": "2026-12-28",
+   "hari": "Senin",
+   "jam": "10.00 - 11.30",
+   "sumber": "https://kajiansunnah.info/kajian/50-sebab-terhindar-dari-siksa-kubur-ustadz-najmi-umar-bakkar/",
+   "link_online": ""
+  },
+  {
+   "id": "763",
+   "judul_kajian": "Fiqih Sunnah Wanita (Pekan ke-4)",
+   "pengisi_kajian": "Ustadz Abu Bakar Al Akhdhory, Lc., M.Pd.",
+   "nama_masjid": "Masjid Al Ittihaad",
+   "kecamatan": "Bogor Utara",
+   "kota": "Kota Bogor",
+   "tanggal": "2026-12-28",
+   "hari": "Senin",
+   "jam": "10.00 - Selesai",
+   "sumber": "https://kajiansunnah.info/kajian/fiqih-sunnah-wanita-pekan-ke-4-ustadz-abu-bakar-al-akhdhory-lc-m-pd/",
+   "link_online": ""
+  },
+  {
    "id": "698",
    "judul_kajian": "100 Dosa yang diremehkan Wanita",
    "pengisi_kajian": "Ustadzah Ummu Yunengsih",
@@ -39,6 +169,84 @@
    "hari": "Senin",
    "jam": "10.00 - Selesai",
    "sumber": "https://kajiansunnah.info/kajian/100-dosa-yang-diremehkan-wanita-ustadzah-ummu-yunengsih-2/",
+   "link_online": ""
+  },
+  {
+   "id": "752",
+   "judul_kajian": "Fiqih Ringkas Puasa",
+   "pengisi_kajian": "Ustadz Chia Rangga Gunawan, B.A., MA.",
+   "nama_masjid": "Masjid At Taufiq Cempaka Putih Timur",
+   "kecamatan": "Cemp. Putih",
+   "kota": "Jakarta Pusat",
+   "tanggal": "2026-12-28",
+   "hari": "Senin",
+   "jam": "10.00 - Selesai",
+   "sumber": "https://kajiansunnah.info/kajian/fiqih-ringkas-puasa-ustadz-chia-rangga-gunawan-b-a-ma/",
+   "link_online": ""
+  },
+  {
+   "id": "757",
+   "judul_kajian": "Sunnah Inside, Glowing Outside",
+   "pengisi_kajian": "Ustadz Abdurrahman Dani",
+   "nama_masjid": "Ajwad Resto Kebayoran",
+   "kecamatan": "Kby. Baru",
+   "kota": "Jakarta Selatan",
+   "tanggal": "2026-12-28",
+   "hari": "Senin",
+   "jam": "10.00 - Selesai",
+   "sumber": "https://kajiansunnah.info/kajian/sunnah-inside-glowing-outside-ustadz-abdurrahman-dani/",
+   "link_online": ""
+  },
+  {
+   "id": "759",
+   "judul_kajian": "Dosa-Dosa Besar yang Berkaitan dengan Lisan (Kitab Al Kabair, Pertemuan ke-11)",
+   "pengisi_kajian": "Ustadz Ega Abu Fahd, Lc.",
+   "nama_masjid": "Masjid Al Fattah Bali Mester",
+   "kecamatan": "",
+   "kota": "Jakarta Timur",
+   "tanggal": "2026-12-28",
+   "hari": "Senin",
+   "jam": "13.00 - Selesai",
+   "sumber": "https://kajiansunnah.info/kajian/dosa-dosa-besar-yang-berkaitan-dengan-lisan-kitab-al-kabair-pertemuan-ke-11-ustadz-ega-abu-fahd-lc/",
+   "link_online": ""
+  },
+  {
+   "id": "754",
+   "judul_kajian": "Dosa yang Dianggap Remeh",
+   "pengisi_kajian": "Ustadz Afdhallul Ziqri",
+   "nama_masjid": "Masjid Al Huda",
+   "kecamatan": "Kemayoran",
+   "kota": "Jakarta Pusat",
+   "tanggal": "2026-12-28",
+   "hari": "Senin",
+   "jam": "13.00 - Selesai",
+   "sumber": "https://kajiansunnah.info/kajian/dosa-yang-dianggap-remeh-ustadz-afdhallul-ziqri/",
+   "link_online": ""
+  },
+  {
+   "id": "751",
+   "judul_kajian": "Tafsir Ibnu Katsir",
+   "pengisi_kajian": "Ustadz Dr. Elfa Hendri Mukhlis, MA",
+   "nama_masjid": "Masjid Nurul Iman Blok M Square",
+   "kecamatan": "Kebayoran Baru",
+   "kota": "Jakarta Selatan",
+   "tanggal": "2026-12-28",
+   "hari": "Senin",
+   "jam": "15.20 WIB - Selesai",
+   "sumber": "https://t.me/jadwalkajianID/390744",
+   "link_online": ""
+  },
+  {
+   "id": "768",
+   "judul_kajian": "Kitabul Ilmi Shahih Bukhari",
+   "pengisi_kajian": "Ustadz Abdulbarr Kaisinda",
+   "nama_masjid": "Masjid Nurul Iman Blok M Square",
+   "kecamatan": "Kebayoran Baru",
+   "kota": "Jakarta Selatan",
+   "tanggal": "2026-12-28",
+   "hari": "Senin",
+   "jam": "18.20 WIB - Selesai",
+   "sumber": "https://t.me/jadwalkajianID/390744",
    "link_online": ""
   },
   {
@@ -55,6 +263,19 @@
    "link_online": ""
   },
   {
+   "id": "753",
+   "judul_kajian": "Buatlah Keduanya Kembali Bahagia",
+   "pengisi_kajian": "Ustadz Samsul Dani, B.A, M.Ag",
+   "nama_masjid": "Masjid Umar Bin Khaththab Pasar Senen",
+   "kecamatan": "Senen",
+   "kota": "Jakarta Pusat",
+   "tanggal": "2026-12-28",
+   "hari": "Senin",
+   "jam": "Ba'Da Dzuhur - Selesai",
+   "sumber": "https://kajiansunnah.info/kajian/buatlah-keduanya-kembali-bahagia-ustadz-samsul-dani-b-a-m-ag/",
+   "link_online": ""
+  },
+  {
    "id": "636",
    "judul_kajian": "Fadhlul Islam",
    "pengisi_kajian": "Ustadz Abdullah Taslim, Lc., M.A",
@@ -65,6 +286,58 @@
    "hari": "Senin",
    "jam": "Ba'da Maghrib - Selesai",
    "sumber": "https://t.me/jadwalkajianID/390363",
+   "link_online": ""
+  },
+  {
+   "id": "769",
+   "judul_kajian": "Kajian Kitab Aqidah Shahihah: Sebab-sebab Penyimpangan Aqidah",
+   "pengisi_kajian": "Ustadz Abu Unais Ali Subana",
+   "nama_masjid": "Musholla Yayasan Asy-Syafaat Lt 3",
+   "kecamatan": "Bekasi Utara",
+   "kota": "Kota Bekasi",
+   "tanggal": "2026-12-28",
+   "hari": "Senin",
+   "jam": "Ba'da Maghrib - Selesai",
+   "sumber": "https://t.me/jadwalkajiansunnah/17845",
+   "link_online": ""
+  },
+  {
+   "id": "760",
+   "judul_kajian": "Makanah Sunnah Annabawiyyah: Pengagungan terhadap Nabi ﷺ dengan hati, lisan dan anggota badan",
+   "pengisi_kajian": "Ustadz Abdul Aziz, Lc.",
+   "nama_masjid": "Masjid Al Fursan Islamic School Jatiasih",
+   "kecamatan": "Jatiasih",
+   "kota": "Kota Bekasi",
+   "tanggal": "2026-12-28",
+   "hari": "Senin",
+   "jam": "Ba'Da Maghrib - Selesai",
+   "sumber": "https://kajiansunnah.info/kajian/makanah-sunnah-annabawiyyah-pengagungan-terhadap-nabi-%ef%b7%ba-dengan-hati-lisan-dan-anggota-badan-ustadz-abdul-aziz-lc/",
+   "link_online": ""
+  },
+  {
+   "id": "758",
+   "judul_kajian": "Kajian Tematik Ilmiah",
+   "pengisi_kajian": "Ustadz Muammar Attamimi, Lc",
+   "nama_masjid": "Masjid Imam Nawawi Cipinang Cempedak",
+   "kecamatan": "",
+   "kota": "Jakarta Timur",
+   "tanggal": "2026-12-28",
+   "hari": "Senin",
+   "jam": "Ba'Da Maghrib - Selesai",
+   "sumber": "https://kajiansunnah.info/kajian/kajian-tematik-ilmiah-ustadz-muammar-attamimi-lc-2/",
+   "link_online": ""
+  },
+  {
+   "id": "756",
+   "judul_kajian": "Kitab Adabul Mufrad: Menafkahi Keluarga adalah Sebaik-baik Sedekah",
+   "pengisi_kajian": "Ustadz Rafael Afrianto, Lc.",
+   "nama_masjid": "Masjid Nurullah Kalibata City",
+   "kecamatan": "Pancoran",
+   "kota": "Jakarta Selatan",
+   "tanggal": "2026-12-28",
+   "hari": "Senin",
+   "jam": "Ba'Da Maghrib - Selesai",
+   "sumber": "https://kajiansunnah.info/kajian/kitab-adabul-mufrad-menafkahi-keluarga-adalah-sebaik-baik-sedekah-ustadz-rafael-afrianto-lc/",
    "link_online": ""
   },
   {
@@ -92,6 +365,32 @@
    "jam": "08:30-10:00 WIB",
    "sumber": "https://kajiansunnah.info/kajian/al-adab-al-mufrad-kumpulan-hadits-adab-dan-akhlak-seorang-muslim-karya-imam-al-bukhari-ustadz-dr-muhammad-dahri-lc-ma-5/",
    "link_online": "tidak ada info"
+  },
+  {
+   "id": "773",
+   "judul_kajian": "At Tazkirah",
+   "pengisi_kajian": "Ustadz Abu Hurairah, M.A",
+   "nama_masjid": "Masjid Nurul Iman Blok M Square",
+   "kecamatan": "Kebayoran Baru",
+   "kota": "Jakarta Selatan",
+   "tanggal": "2026-12-29",
+   "hari": "Selasa",
+   "jam": "15.20 WIB - Selesai",
+   "sumber": "https://t.me/jadwalkajianID/390744",
+   "link_online": ""
+  },
+  {
+   "id": "772",
+   "judul_kajian": "Kajian Ilmiah",
+   "pengisi_kajian": "Ustadz Abu Ayyub Ramadhan, MA",
+   "nama_masjid": "Masjid Nurul Iman Blok M Square",
+   "kecamatan": "Kebayoran Baru",
+   "kota": "Jakarta Selatan",
+   "tanggal": "2026-12-29",
+   "hari": "Selasa",
+   "jam": "18.20 WIB - Selesai",
+   "sumber": "https://t.me/jadwalkajianID/390744",
+   "link_online": ""
   },
   {
    "id": "638",
@@ -133,6 +432,19 @@
    "link_online": ""
   },
   {
+   "id": "105",
+   "judul_kajian": "MT. Rabu Pagi (Ruang Utama Masjid)",
+   "pengisi_kajian": "tidak ada info",
+   "nama_masjid": "Masjid Agung Al Azhar",
+   "kecamatan": "Kebayoran Baru",
+   "kota": "Jakarta Selatan",
+   "tanggal": "2026-12-30",
+   "hari": "Rabu",
+   "jam": "10:00-11:30 WIB",
+   "sumber": "https://masjidagungalazhar.com/program/majelis-taklim-kajian-rutin-masjid-agung-al-azhar",
+   "link_online": "tidak ada info"
+  },
+  {
    "id": "428",
    "judul_kajian": "MT. Rabu Pagi",
    "pengisi_kajian": "",
@@ -146,17 +458,30 @@
    "link_online": ""
   },
   {
-   "id": "105",
-   "judul_kajian": "MT. Rabu Pagi (Ruang Utama Masjid)",
-   "pengisi_kajian": "tidak ada info",
-   "nama_masjid": "Masjid Agung Al Azhar",
+   "id": "775",
+   "judul_kajian": "Riyadush Shalihin",
+   "pengisi_kajian": "Ustadz Idrus Yusuf, MA",
+   "nama_masjid": "Masjid Nurul Iman Blok M Square",
    "kecamatan": "Kebayoran Baru",
    "kota": "Jakarta Selatan",
    "tanggal": "2026-12-30",
    "hari": "Rabu",
-   "jam": "10:00-11:30 WIB",
-   "sumber": "https://masjidagungalazhar.com/program/majelis-taklim-kajian-rutin-masjid-agung-al-azhar",
-   "link_online": "tidak ada info"
+   "jam": "15.20 WIB - Selesai",
+   "sumber": "https://t.me/jadwalkajianID/390744",
+   "link_online": ""
+  },
+  {
+   "id": "774",
+   "judul_kajian": "Tanya Ustadz",
+   "pengisi_kajian": "Ustadz Khalid Basalamah",
+   "nama_masjid": "Masjid Nurul Iman Blok M Square",
+   "kecamatan": "Kebayoran Baru",
+   "kota": "Jakarta Selatan",
+   "tanggal": "2026-12-30",
+   "hari": "Rabu",
+   "jam": "18.20 WIB - Selesai",
+   "sumber": "https://t.me/jadwalkajianID/390744",
+   "link_online": ""
   },
   {
    "id": "640",
@@ -182,6 +507,32 @@
    "hari": "Kamis",
    "jam": "07.00 WIB s/d Selesai",
    "sumber": "https://majelis.info/event/festival-jakarta-utara-bersholawat-2026-31-12-2026/",
+   "link_online": ""
+  },
+  {
+   "id": "777",
+   "judul_kajian": "Fiqih Dzikir Dan Do'a",
+   "pengisi_kajian": "Ustadz Dr. Nurdin Apud Sarbini, Lc., M.Pd",
+   "nama_masjid": "Masjid Nurul Iman Blok M Square",
+   "kecamatan": "Kebayoran Baru",
+   "kota": "Jakarta Selatan",
+   "tanggal": "2026-12-31",
+   "hari": "Kamis",
+   "jam": "15.20 WIB - Selesai",
+   "sumber": "https://t.me/jadwalkajianID/390744",
+   "link_online": ""
+  },
+  {
+   "id": "776",
+   "judul_kajian": "Kajian Ilmiah",
+   "pengisi_kajian": "Ustadz Abu Ayyub Ramadhan, MA",
+   "nama_masjid": "Masjid Nurul Iman Blok M Square",
+   "kecamatan": "Kebayoran Baru",
+   "kota": "Jakarta Selatan",
+   "tanggal": "2026-12-31",
+   "hari": "Kamis",
+   "jam": "18.20 WIB - Selesai",
+   "sumber": "https://t.me/jadwalkajianID/390744",
    "link_online": ""
   },
   {
@@ -224,6 +575,19 @@
    "link_online": "tidak ada info"
   },
   {
+   "id": "442",
+   "judul_kajian": "MT. Tafsir Jumat Pagi",
+   "pengisi_kajian": "",
+   "nama_masjid": "Masjid Agung Al Azhar (Aula Buya Hamka)",
+   "kecamatan": "Kebayoran Baru",
+   "kota": "Jakarta Selatan",
+   "tanggal": "2027-01-01",
+   "hari": "Jumat",
+   "jam": "08:30-10:00 WIB",
+   "sumber": "https://masjidagungalazhar.com",
+   "link_online": ""
+  },
+  {
    "id": "106",
    "judul_kajian": "MT. Tafsir Jumat Pagi (Aula Buya Hamka)",
    "pengisi_kajian": "tidak ada info",
@@ -237,16 +601,29 @@
    "link_online": "tidak ada info"
   },
   {
-   "id": "442",
-   "judul_kajian": "MT. Tafsir Jumat Pagi",
-   "pengisi_kajian": "",
-   "nama_masjid": "Masjid Agung Al Azhar (Aula Buya Hamka)",
+   "id": "778",
+   "judul_kajian": "Khutbah Jum'at",
+   "pengisi_kajian": "Ustadz Muslim Arif, Lc",
+   "nama_masjid": "Masjid Nurul Iman Blok M Square",
    "kecamatan": "Kebayoran Baru",
    "kota": "Jakarta Selatan",
    "tanggal": "2027-01-01",
    "hari": "Jumat",
-   "jam": "08:30-10:00 WIB",
-   "sumber": "https://masjidagungalazhar.com",
+   "jam": "11.45 WIB - Selesai",
+   "sumber": "https://t.me/jadwalkajianID/390744",
+   "link_online": ""
+  },
+  {
+   "id": "779",
+   "judul_kajian": "Kajian Ilmiah",
+   "pengisi_kajian": "Ustadz Fatahillah Aly, S.Ag., M.Ag",
+   "nama_masjid": "Masjid Nurul Iman Blok M Square",
+   "kecamatan": "Kebayoran Baru",
+   "kota": "Jakarta Selatan",
+   "tanggal": "2027-01-01",
+   "hari": "Jumat",
+   "jam": "18.20 WIB - Selesai",
+   "sumber": "https://t.me/jadwalkajianID/390744",
    "link_online": ""
   },
   {
@@ -263,6 +640,19 @@
    "link_online": "tidak ada info"
   },
   {
+   "id": "427",
+   "judul_kajian": "MT. Sabtu Pagi",
+   "pengisi_kajian": "",
+   "nama_masjid": "Masjid Agung Al Azhar (Ruang Kelas ABH)",
+   "kecamatan": "Kebayoran Baru",
+   "kota": "Jakarta Selatan",
+   "tanggal": "2027-01-02",
+   "hari": "Sabtu",
+   "jam": "08:00-10:00 WIB",
+   "sumber": "https://masjidagungalazhar.com",
+   "link_online": ""
+  },
+  {
    "id": "107",
    "judul_kajian": "MT. Sabtu Pagi (Ruang Kelas ABH)",
    "pengisi_kajian": "tidak ada info",
@@ -276,16 +666,55 @@
    "link_online": "tidak ada info"
   },
   {
-   "id": "427",
-   "judul_kajian": "MT. Sabtu Pagi",
-   "pengisi_kajian": "",
-   "nama_masjid": "Masjid Agung Al Azhar (Ruang Kelas ABH)",
+   "id": "782",
+   "judul_kajian": "Kajian Kitab",
+   "pengisi_kajian": "Ustadz Muhammad Yahya, Lc",
+   "nama_masjid": "Masjid Nurul Iman Blok M Square",
    "kecamatan": "Kebayoran Baru",
    "kota": "Jakarta Selatan",
    "tanggal": "2027-01-02",
    "hari": "Sabtu",
-   "jam": "08:00-10:00 WIB",
-   "sumber": "https://masjidagungalazhar.com",
+   "jam": "10.00 WIB - Selesai",
+   "sumber": "https://t.me/jadwalkajianID/390744",
+   "link_online": ""
+  },
+  {
+   "id": "783",
+   "judul_kajian": "Kajian Pernikahan",
+   "pengisi_kajian": "Ustadz Ishom Aini, Lc., MA",
+   "nama_masjid": "Masjid Nurul Iman Blok M Square",
+   "kecamatan": "Kebayoran Baru",
+   "kota": "Jakarta Selatan",
+   "tanggal": "2027-01-02",
+   "hari": "Sabtu",
+   "jam": "13.00 WIB - Selesai",
+   "sumber": "https://t.me/jadwalkajianID/390744",
+   "link_online": ""
+  },
+  {
+   "id": "780",
+   "judul_kajian": "Kajian Ilmiah",
+   "pengisi_kajian": "Ustadz Rahmat Hidayat",
+   "nama_masjid": "Masjid Nurul Iman Blok M Square",
+   "kecamatan": "Kebayoran Baru",
+   "kota": "Jakarta Selatan",
+   "tanggal": "2027-01-02",
+   "hari": "Sabtu",
+   "jam": "15.20 WIB - Selesai",
+   "sumber": "https://t.me/jadwalkajianID/390744",
+   "link_online": ""
+  },
+  {
+   "id": "781",
+   "judul_kajian": "Tadzkiratus Saami'",
+   "pengisi_kajian": "Ustadz Muhammad Nuzul Dzikri",
+   "nama_masjid": "Masjid Nurul Iman Blok M Square",
+   "kecamatan": "Kebayoran Baru",
+   "kota": "Jakarta Selatan",
+   "tanggal": "2027-01-02",
+   "hari": "Sabtu",
+   "jam": "16.30 WIB - Selesai",
+   "sumber": "https://t.me/jadwalkajianID/390744",
    "link_online": ""
   },
   {
@@ -315,6 +744,19 @@
    "link_online": "tidak ada info"
   },
   {
+   "id": "108",
+   "judul_kajian": "MT. Ahad Dhuha (Ruang Utama Masjid)",
+   "pengisi_kajian": "tidak ada info",
+   "nama_masjid": "Masjid Agung Al Azhar",
+   "kecamatan": "Kebayoran Baru",
+   "kota": "Jakarta Selatan",
+   "tanggal": "2027-01-03",
+   "hari": "Ahad",
+   "jam": "07:00-08:30 WIB",
+   "sumber": "https://masjidagungalazhar.com/program/majelis-taklim-kajian-rutin-masjid-agung-al-azhar",
+   "link_online": "tidak ada info"
+  },
+  {
    "id": "420",
    "judul_kajian": "MT. Ahad Dhuha",
    "pengisi_kajian": "",
@@ -328,17 +770,17 @@
    "link_online": ""
   },
   {
-   "id": "108",
-   "judul_kajian": "MT. Ahad Dhuha (Ruang Utama Masjid)",
-   "pengisi_kajian": "tidak ada info",
-   "nama_masjid": "Masjid Agung Al Azhar",
+   "id": "421",
+   "judul_kajian": "MT. Ahad Pagi",
+   "pengisi_kajian": "",
+   "nama_masjid": "Masjid Agung Al Azhar (Ruang Utama Masjid)",
    "kecamatan": "Kebayoran Baru",
    "kota": "Jakarta Selatan",
    "tanggal": "2027-01-03",
    "hari": "Ahad",
-   "jam": "07:00-08:30 WIB",
-   "sumber": "https://masjidagungalazhar.com/program/majelis-taklim-kajian-rutin-masjid-agung-al-azhar",
-   "link_online": "tidak ada info"
+   "jam": "10:00-11:30 WIB",
+   "sumber": "https://masjidagungalazhar.com",
+   "link_online": ""
   },
   {
    "id": "109",
@@ -354,16 +796,42 @@
    "link_online": "tidak ada info"
   },
   {
-   "id": "421",
-   "judul_kajian": "MT. Ahad Pagi",
-   "pengisi_kajian": "",
-   "nama_masjid": "Masjid Agung Al Azhar (Ruang Utama Masjid)",
+   "id": "786",
+   "judul_kajian": "Kajian Kitab",
+   "pengisi_kajian": "Ustadz Yovin Abu Hammam",
+   "nama_masjid": "Masjid Nurul Iman Blok M Square",
    "kecamatan": "Kebayoran Baru",
    "kota": "Jakarta Selatan",
    "tanggal": "2027-01-03",
    "hari": "Ahad",
-   "jam": "10:00-11:30 WIB",
-   "sumber": "https://masjidagungalazhar.com",
+   "jam": "10.00 WIB - Selesai",
+   "sumber": "https://t.me/jadwalkajianID/390744",
+   "link_online": ""
+  },
+  {
+   "id": "784",
+   "judul_kajian": "Kajian Ilmiah",
+   "pengisi_kajian": "Ustadz Muhammad Hanif Ridho, Lc., MA",
+   "nama_masjid": "Masjid Nurul Iman Blok M Square",
+   "kecamatan": "Kebayoran Baru",
+   "kota": "Jakarta Selatan",
+   "tanggal": "2027-01-03",
+   "hari": "Ahad",
+   "jam": "13.00 WIB - Selesai",
+   "sumber": "https://t.me/jadwalkajianID/390744",
+   "link_online": ""
+  },
+  {
+   "id": "785",
+   "judul_kajian": "Mulia Dengan Manhaj Salaf",
+   "pengisi_kajian": "Ustadz Arman Amri, Lc",
+   "nama_masjid": "Masjid Nurul Iman Blok M Square",
+   "kecamatan": "Kebayoran Baru",
+   "kota": "Jakarta Selatan",
+   "tanggal": "2027-01-03",
+   "hari": "Ahad",
+   "jam": "15.20 WIB - Selesai",
+   "sumber": "https://t.me/jadwalkajianID/390744",
    "link_online": ""
   },
   {
@@ -393,19 +861,6 @@
    "link_online": ""
   },
   {
-   "id": "111",
-   "judul_kajian": "MT. Tafsir Senin Pagi (Aula Buya Hamka)",
-   "pengisi_kajian": "tidak ada info",
-   "nama_masjid": "Masjid Agung Al Azhar",
-   "kecamatan": "Kebayoran Baru",
-   "kota": "Jakarta Selatan",
-   "tanggal": "2027-01-04",
-   "hari": "Senin",
-   "jam": "09:30-11:00 WIB",
-   "sumber": "https://masjidagungalazhar.com/program/majelis-taklim-kajian-rutin-masjid-agung-al-azhar",
-   "link_online": "tidak ada info"
-  },
-  {
    "id": "426",
    "judul_kajian": "MT. Tafsir Senin Pagi",
    "pengisi_kajian": "",
@@ -417,6 +872,19 @@
    "jam": "09:30-11:00 WIB",
    "sumber": "https://masjidagungalazhar.com",
    "link_online": ""
+  },
+  {
+   "id": "111",
+   "judul_kajian": "MT. Tafsir Senin Pagi (Aula Buya Hamka)",
+   "pengisi_kajian": "tidak ada info",
+   "nama_masjid": "Masjid Agung Al Azhar",
+   "kecamatan": "Kebayoran Baru",
+   "kota": "Jakarta Selatan",
+   "tanggal": "2027-01-04",
+   "hari": "Senin",
+   "jam": "09:30-11:00 WIB",
+   "sumber": "https://masjidagungalazhar.com/program/majelis-taklim-kajian-rutin-masjid-agung-al-azhar",
+   "link_online": "tidak ada info"
   },
   {
    "id": "581",
@@ -510,19 +978,6 @@
    "link_online": ""
   },
   {
-   "id": "113",
-   "judul_kajian": "MT. Tafsir Jumat Pagi (Aula Buya Hamka)",
-   "pengisi_kajian": "tidak ada info",
-   "nama_masjid": "Masjid Agung Al Azhar",
-   "kecamatan": "Kebayoran Baru",
-   "kota": "Jakarta Selatan",
-   "tanggal": "2027-01-08",
-   "hari": "Jumat",
-   "jam": "08:30-10:00 WIB",
-   "sumber": "https://masjidagungalazhar.com/program/majelis-taklim-kajian-rutin-masjid-agung-al-azhar",
-   "link_online": "tidak ada info"
-  },
-  {
    "id": "450",
    "judul_kajian": "MT. Tafsir Jumat Pagi",
    "pengisi_kajian": "",
@@ -534,6 +989,19 @@
    "jam": "08:30-10:00 WIB",
    "sumber": "https://masjidagungalazhar.com",
    "link_online": ""
+  },
+  {
+   "id": "113",
+   "judul_kajian": "MT. Tafsir Jumat Pagi (Aula Buya Hamka)",
+   "pengisi_kajian": "tidak ada info",
+   "nama_masjid": "Masjid Agung Al Azhar",
+   "kecamatan": "Kebayoran Baru",
+   "kota": "Jakarta Selatan",
+   "tanggal": "2027-01-08",
+   "hari": "Jumat",
+   "jam": "08:30-10:00 WIB",
+   "sumber": "https://masjidagungalazhar.com/program/majelis-taklim-kajian-rutin-masjid-agung-al-azhar",
+   "link_online": "tidak ada info"
   },
   {
    "id": "643",
@@ -770,19 +1238,6 @@
    "link_online": "tidak ada info"
   },
   {
-   "id": "119",
-   "judul_kajian": "MT. Rabu Pagi (Ruang Utama Masjid)",
-   "pengisi_kajian": "tidak ada info",
-   "nama_masjid": "Masjid Agung Al Azhar",
-   "kecamatan": "Kebayoran Baru",
-   "kota": "Jakarta Selatan",
-   "tanggal": "2027-01-13",
-   "hari": "Rabu",
-   "jam": "10:00-11:30 WIB",
-   "sumber": "https://masjidagungalazhar.com/program/majelis-taklim-kajian-rutin-masjid-agung-al-azhar",
-   "link_online": "tidak ada info"
-  },
-  {
    "id": "440",
    "judul_kajian": "MT. Rabu Pagi",
    "pengisi_kajian": "",
@@ -794,6 +1249,19 @@
    "jam": "10:00-11:30 WIB",
    "sumber": "https://masjidagungalazhar.com",
    "link_online": ""
+  },
+  {
+   "id": "119",
+   "judul_kajian": "MT. Rabu Pagi (Ruang Utama Masjid)",
+   "pengisi_kajian": "tidak ada info",
+   "nama_masjid": "Masjid Agung Al Azhar",
+   "kecamatan": "Kebayoran Baru",
+   "kota": "Jakarta Selatan",
+   "tanggal": "2027-01-13",
+   "hari": "Rabu",
+   "jam": "10:00-11:30 WIB",
+   "sumber": "https://masjidagungalazhar.com/program/majelis-taklim-kajian-rutin-masjid-agung-al-azhar",
+   "link_online": "tidak ada info"
   },
   {
    "id": "582",
@@ -926,19 +1394,6 @@
    "link_online": "tidak ada info"
   },
   {
-   "id": "122",
-   "judul_kajian": "MT. Ahad Dhuha (Ruang Utama Masjid)",
-   "pengisi_kajian": "tidak ada info",
-   "nama_masjid": "Masjid Agung Al Azhar",
-   "kecamatan": "Kebayoran Baru",
-   "kota": "Jakarta Selatan",
-   "tanggal": "2027-01-17",
-   "hari": "Ahad",
-   "jam": "07:00-08:30 WIB",
-   "sumber": "https://masjidagungalazhar.com/program/majelis-taklim-kajian-rutin-masjid-agung-al-azhar",
-   "link_online": "tidak ada info"
-  },
-  {
    "id": "429",
    "judul_kajian": "MT. Ahad Dhuha",
    "pengisi_kajian": "",
@@ -950,6 +1405,19 @@
    "jam": "07:00-08:30 WIB",
    "sumber": "https://masjidagungalazhar.com",
    "link_online": ""
+  },
+  {
+   "id": "122",
+   "judul_kajian": "MT. Ahad Dhuha (Ruang Utama Masjid)",
+   "pengisi_kajian": "tidak ada info",
+   "nama_masjid": "Masjid Agung Al Azhar",
+   "kecamatan": "Kebayoran Baru",
+   "kota": "Jakarta Selatan",
+   "tanggal": "2027-01-17",
+   "hari": "Ahad",
+   "jam": "07:00-08:30 WIB",
+   "sumber": "https://masjidagungalazhar.com/program/majelis-taklim-kajian-rutin-masjid-agung-al-azhar",
+   "link_online": "tidak ada info"
   },
   {
    "id": "359",
@@ -965,19 +1433,6 @@
    "link_online": ""
   },
   {
-   "id": "123",
-   "judul_kajian": "MT. Ahad Pagi (Ruang Utama Masjid)",
-   "pengisi_kajian": "tidak ada info",
-   "nama_masjid": "Masjid Agung Al Azhar",
-   "kecamatan": "Kebayoran Baru",
-   "kota": "Jakarta Selatan",
-   "tanggal": "2027-01-17",
-   "hari": "Ahad",
-   "jam": "10:00-11:30 WIB",
-   "sumber": "https://masjidagungalazhar.com/program/majelis-taklim-kajian-rutin-masjid-agung-al-azhar",
-   "link_online": "tidak ada info"
-  },
-  {
    "id": "431",
    "judul_kajian": "MT. Ahad Pagi",
    "pengisi_kajian": "",
@@ -989,6 +1444,19 @@
    "jam": "10:00-11:30 WIB",
    "sumber": "https://masjidagungalazhar.com",
    "link_online": ""
+  },
+  {
+   "id": "123",
+   "judul_kajian": "MT. Ahad Pagi (Ruang Utama Masjid)",
+   "pengisi_kajian": "tidak ada info",
+   "nama_masjid": "Masjid Agung Al Azhar",
+   "kecamatan": "Kebayoran Baru",
+   "kota": "Jakarta Selatan",
+   "tanggal": "2027-01-17",
+   "hari": "Ahad",
+   "jam": "10:00-11:30 WIB",
+   "sumber": "https://masjidagungalazhar.com/program/majelis-taklim-kajian-rutin-masjid-agung-al-azhar",
+   "link_online": "tidak ada info"
   },
   {
    "id": "124",
@@ -1184,6 +1652,19 @@
    "jam": "08:30-10:00 WIB",
    "sumber": "https://kajiansunnah.info/kajian/al-adab-al-mufrad-kumpulan-hadits-adab-dan-akhlak-seorang-muslim-karya-imam-al-bukhari-ustadz-dr-muhammad-dahri-lc-ma-8/",
    "link_online": "tidak ada info"
+  },
+  {
+   "id": "787",
+   "judul_kajian": "MT. Rabu Pagi",
+   "pengisi_kajian": "",
+   "nama_masjid": "Masjid Agung Al Azhar (Ruang Utama Masjid)",
+   "kecamatan": "Kebayoran Baru",
+   "kota": "Jakarta Selatan",
+   "tanggal": "2027-01-27",
+   "hari": "Rabu",
+   "jam": "10:00-11:30 WIB",
+   "sumber": "https://masjidagungalazhar.com",
+   "link_online": ""
   },
   {
    "id": "319",
