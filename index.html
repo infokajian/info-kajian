@@ -64,6 +64,15 @@
   .stats .stat:nth-child(2) { background:#ecfdf5; border-color:#a7f3d0; color:#065f46; }
   .stats .stat:nth-child(3) { background:#fffbeb; border-color:#fde68a; color:#92400e; }
   .stats .stat:nth-child(4) { background:#f5f3ff; border-color:#ddd6fe; color:#5b21b6; }
+
+  .tab-utama { display:flex; gap:8px; flex-wrap:wrap; margin:0 0 14px; }
+  .tab-utama button {
+    padding:8px 14px; border-radius:999px; border:1px solid #cbd5e1;
+    background:#fff; color:#0f172a; font:inherit; font-size:.92rem; cursor:pointer;
+  }
+  .tab-utama button.aktif {
+    background:#0f172a; color:#fff; border-color:#0f172a; font-weight:600;
+  }
 </style>
 </head>
 <body>
@@ -418,6 +427,50 @@ bukaDetail = function(id) {
   } else {
     muatKunjungan();
   }
+})();
+
+
+(function() {
+  let tabUtama = "hb"; // "hb" = Hari Ini & Besok, "h2" = 2 Hari Ke Depan, "lanjut" = Selanjutnya
+  window.setTabUtama = function(t) { tabUtama = t; render(); };
+
+  const _renderUtama = render;
+  render = function() {
+    _renderUtama();
+    const kotaEl = document.getElementById("pilih-kota");
+    const isi = document.getElementById("isi");
+    if (!kotaEl || !isi || kotaEl.value) return;
+
+    const hi = hariIniWIB();
+    const h2Tgl = geserTanggal(hi, 2);
+    const rows = urutkan(dataTampil());
+    const h2Rows = rows.filter(r => r.tanggal === h2Tgl);
+    const lanjutRows = rows.filter(r => r.tanggal > h2Tgl);
+
+    if (!isi.dataset.hbHtml) {
+      isi.dataset.hbHtml = isi.innerHTML;
+    } else if (tabUtama === "hb") {
+      // Sinkronkan ulang jika filter sumber berubah
+      _renderUtama();
+      isi.dataset.hbHtml = isi.innerHTML;
+    }
+
+    const bar = `<div class="tab-utama" id="tab-utama-kajian">
+      <button type="button" class="${tabUtama === "hb" ? "aktif" : ""}" onclick="setTabUtama('hb')">Hari Ini &amp; Besok</button>
+      <button type="button" class="${tabUtama === "h2" ? "aktif" : ""}" onclick="setTabUtama('h2')">2 Hari Ke Depan (${h2Tgl}, ${h2Rows.length})</button>
+      <button type="button" class="${tabUtama === "lanjut" ? "aktif" : ""}" onclick="setTabUtama('lanjut')">Selanjutnya (${lanjutRows.length})</button>
+    </div>`;
+
+    if (tabUtama === "hb") {
+      isi.innerHTML = bar + isi.dataset.hbHtml;
+    } else if (tabUtama === "h2") {
+      isi.innerHTML = bar + `<section class="col-box"><h2>2 Hari Ke Depan ? ${h2Tgl} (${h2Rows.length})</h2>${gridKartu(h2Rows)}</section>`;
+    } else {
+      isi.innerHTML = bar + `<section class="col-box"><h2>Jadwal Selanjutnya (${lanjutRows.length})</h2>${gridPerTanggal(lanjutRows)}</section>`;
+    }
+  };
+
+  if (typeof SEMUA !== "undefined" && SEMUA.length) render();
 })();
 
 </script>
