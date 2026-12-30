@@ -42,6 +42,19 @@
               vertical-align: top; word-break: break-word; }
   dialog td:first-child { font-weight: 700; width: 34%; }
   .tutup { width: 100%; padding: 10px; margin-top: 14px; cursor: pointer; }
+
+  .stats { display:grid; grid-template-columns:repeat(4,1fr); gap:10px; margin:12px 0 16px; }
+  @media (max-width:760px) { .stats { grid-template-columns:repeat(2,1fr); } }
+  .stat { border:1px solid rgba(128,128,128,.35); border-radius:10px; padding:10px 12px; background:#fff; }
+  .stat .lbl { font-size:.8rem; color:#666; }
+  .stat .val { font-size:1.4rem; font-weight:700; margin-top:2px; }
+  .bar-cari { display:flex; gap:8px; flex-wrap:wrap; margin:10px 0 12px; }
+  .bar-cari input { flex:1 1 240px; padding:10px 12px; font-size:1rem; border-radius:8px; border:1px solid #999; }
+  .bar-cari button { padding:10px 14px; border-radius:8px; border:1px solid #999; background:#fff; cursor:pointer; }
+  .bar-cari button.aktif { background:#0f766e; color:#fff; border-color:#0f766e; }
+  .badge-online { display:inline-block; font-size:.75rem; padding:2px 7px; border-radius:999px; background:#dcfce7; color:#166534; font-weight:700; }
+  .aksi-modal { display:flex; gap:8px; flex-wrap:wrap; margin-top:12px; }
+  .aksi-modal button, .aksi-modal a { flex:1 1 150px; text-align:center; padding:10px; border-radius:8px; border:1px solid #999; background:#fff; color:#111; text-decoration:none; font:inherit; cursor:pointer; }
 </style>
 </head>
 <body>
@@ -62,6 +75,18 @@
   <br>➕ Punya info kajian? Fitur kirim usulan sedang disiapkan.
 </div>
 
+
+<section class="stats">
+  <div class="stat"><div class="lbl">Total Tersaring</div><div class="val" id="stat-total">-</div></div>
+  <div class="stat"><div class="lbl">Hari Ini</div><div class="val" id="stat-hari">-</div></div>
+  <div class="stat"><div class="lbl">Besok</div><div class="val" id="stat-besok">-</div></div>
+  <div class="stat"><div class="lbl">Link Online</div><div class="val" id="stat-online">-</div></div>
+</section>
+<div class="bar-cari">
+  <input id="cari-teks" type="search" placeholder="Cari judul, pemateri, masjid, atau kecamatan...">
+  <button id="btn-online" type="button">Online saja</button>
+  <button id="btn-reset" type="button">Reset</button>
+</div>
 <h2>Pilih Wilayah</h2>
 <select id="pilih-kota"><option value="">Pilih kota (opsional)</option></select>
 <div class="radio" id="pilih-sumber"></div>
@@ -296,6 +321,76 @@ async function mulai() {
 mulai().catch(e => {
   document.getElementById("ringkasan").textContent =
     "Gagal memuat data: " + e.message;
+});
+
+let KATA_KUNCI = "", ONLINE_SAJA = false;
+const _dataTampilAsli = dataTampil;
+dataTampil = function() {
+  let rows = _dataTampilAsli();
+  if (ONLINE_SAJA) rows = rows.filter(r => r.link_online.startsWith("http"));
+  const q = KATA_KUNCI.trim().toLowerCase();
+  if (q) rows = rows.filter(r => [r.judul_kajian, r.pengisi_kajian, r.nama_masjid, r.kecamatan, r.kota]
+    .some(v => String(v).toLowerCase().includes(q)));
+  return rows;
+};
+const _renderAsli = render;
+render = function() {
+  const hi = hariIniWIB(), bs = geserTanggal(hi, 1);
+  const kota = document.getElementById("pilih-kota").value;
+  const base = urutkan(dataTampil());
+  const rows = kota ? base.filter(r => r.kota === kota) : base;
+  document.getElementById("stat-total").textContent = rows.length;
+  document.getElementById("stat-hari").textContent = rows.filter(r => r.tanggal === hi).length;
+  document.getElementById("stat-besok").textContent = rows.filter(r => r.tanggal === bs).length;
+  document.getElementById("stat-online").textContent = rows.filter(r => r.link_online.startsWith("http")).length;
+  _renderAsli();
+};
+function salinWA(id) {
+  const r = SEMUA.find(x => String(x.id) === String(id));
+  if (!r) return;
+  const teks = [
+    "*" + (r.judul_kajian || "Kajian Islam") + "*",
+    r.pengisi_kajian ? "Pemateri: " + r.pengisi_kajian : "",
+    (r.nama_masjid || r.kota) ? "Tempat: " + [r.nama_masjid, r.kecamatan, r.kota].filter(Boolean).join(", ") : "",
+    "Waktu: " + [r.hari, r.tanggal].filter(Boolean).join(", ") + (r.jam ? " ? " + r.jam : ""),
+    r.link_online ? "Link: " + r.link_online : ""
+  ].filter(Boolean).join("\n");
+  navigator.clipboard?.writeText(teks).then(() => alert("Format WhatsApp disalin."));
+}
+const _bukaDetailAsli = bukaDetail;
+bukaDetail = function(id) {
+  _bukaDetailAsli(id);
+  const r = SEMUA.find(x => String(x.id) === String(id));
+  const d = document.getElementById("detail");
+  if (!r || !d) return;
+  const tgl = (r.tanggal || "").replaceAll("-", "");
+  const gcal = tgl.length === 8
+    ? "https://calendar.google.com/calendar/render?action=TEMPLATE&text=" +
+      encodeURIComponent(r.judul_kajian || "Kajian Islam") +
+      "&dates=" + tgl + "T000000Z/" + tgl + "T020000Z&location=" +
+      encodeURIComponent([r.nama_masjid, r.kecamatan, r.kota].filter(Boolean).join(", "))
+    : "";
+  const tutup = d.querySelector(".tutup");
+  if (tutup && !d.querySelector(".aksi-modal")) {
+    const box = document.createElement("div");
+    box.className = "aksi-modal";
+    box.innerHTML = `<button type="button" onclick="salinWA('${esc(r.id)}')">Salin Info WA</button>` +
+      (gcal ? `<a href="${gcal}" target="_blank" rel="noopener">Google Calendar</a>` : "");
+    tutup.before(box);
+  }
+};
+document.getElementById("cari-teks").addEventListener("input", e => { KATA_KUNCI = e.target.value; render(); });
+document.getElementById("btn-online").addEventListener("click", e => {
+  ONLINE_SAJA = !ONLINE_SAJA;
+  e.currentTarget.classList.toggle("aktif", ONLINE_SAJA);
+  render();
+});
+document.getElementById("btn-reset").addEventListener("click", () => {
+  KATA_KUNCI = ""; ONLINE_SAJA = false;
+  document.getElementById("cari-teks").value = "";
+  document.getElementById("btn-online").classList.remove("aktif");
+  document.getElementById("pilih-kota").value = "";
+  render();
 });
 </script>
 </body>
