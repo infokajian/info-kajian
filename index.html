@@ -396,14 +396,24 @@ document.getElementById("btn-reset").addEventListener("click", () => {
 });
 
 (function() {
-  const SITE = ""; // isi subdomain GoatCounter, misal "info-kajian"
   const el = document.getElementById("kunjungan");
   if (!el) return;
-  if (!SITE) { el.textContent = "Kunjungan: aktifkan GoatCounter untuk hitung otomatis"; return; }
-  const path = encodeURIComponent(location.pathname || "/");
-  fetch(`https://${SITE}.goatcounter.com/counter/${path}.json`)
+  const halaman = location.pathname || "/";
+  const url = `${SUPABASE_URL}/rest/v1/rpc/increment_kunjungan`;
+  fetch(url, {
+    method: "POST",
+    headers: {
+      "apikey": SUPABASE_KEY,
+      "Content-Type": "application/json"
+    },
+    body: JSON.stringify({ p_halaman: halaman })
+  })
     .then(r => r.ok ? r.json() : Promise.reject())
-    .then(d => { if (d && d.count) el.textContent = `Kunjungan halaman: ${d.count}`; })
+    .then(total => {
+      if (typeof total === "number") {
+        el.textContent = `Kunjungan: ${total.toLocaleString("id-ID")}`;
+      }
+    })
     .catch(() => { el.textContent = "Kunjungan: -"; });
 })();
 
