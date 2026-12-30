@@ -404,18 +404,26 @@ document.getElementById("btn-reset").addEventListener("click", () => {
     method: "POST",
     headers: {
       "apikey": SUPABASE_KEY,
-      "Content-Type": "application/json"
+      "Authorization": `Bearer ${SUPABASE_KEY}`,
+      "Content-Type": "application/json",
+      "Prefer": "return=representation"
     },
     body: JSON.stringify({ p_halaman: halaman })
   })
-    .then(r => r.ok ? r.json() : Promise.reject())
+    .then(async r => {
+      const txt = await r.text();
+      if (!r.ok) throw new Error(`HTTP ${r.status}: ${txt.slice(0, 80)}`);
+      return JSON.parse(txt);
+    })
     .then(total => {
       const n = Number(total);
-      if (!Number.isNaN(n)) {
-        el.textContent = `Kunjungan: ${n.toLocaleString("id-ID")}`;
-      }
+      el.textContent = Number.isNaN(n)
+        ? `Kunjungan: ${String(total)}`
+        : `Kunjungan: ${n.toLocaleString("id-ID")}`;
     })
-    .catch(() => { el.textContent = "Kunjungan: -"; });
+    .catch(err => {
+      el.textContent = `Kunjungan: - (${err.message || "gagal"})`;
+    });
 })();
 
 </script>
