@@ -383,34 +383,41 @@ bukaDetail = function(id) {
 };
 
 (function() {
-  const el = document.getElementById("kunjungan");
-  if (!el) return;
-  const halaman = location.pathname || "/";
-  const url = `${SUPABASE_URL}/rest/v1/rpc/increment_kunjungan`;
-  fetch(url, {
-    method: "POST",
-    headers: {
-      "apikey": SUPABASE_KEY,
-      "Authorization": `Bearer ${SUPABASE_KEY}`,
-      "Content-Type": "application/json",
-      "Prefer": "return=representation"
-    },
-    body: JSON.stringify({ p_halaman: halaman })
-  })
-    .then(async r => {
-      const txt = await r.text();
-      if (!r.ok) throw new Error(`HTTP ${r.status}: ${txt.slice(0, 80)}`);
-      return JSON.parse(txt);
+  function muatKunjungan() {
+    const el = document.getElementById("kunjungan");
+    if (!el) return;
+    const halaman = location.pathname || "/";
+    const url = `${SUPABASE_URL}/rest/v1/rpc/increment_kunjungan`;
+    fetch(url, {
+      method: "POST",
+      headers: {
+        "apikey": SUPABASE_KEY,
+        "Authorization": `Bearer ${SUPABASE_KEY}`,
+        "Content-Type": "application/json",
+        "Prefer": "return=representation"
+      },
+      body: JSON.stringify({ p_halaman: halaman })
     })
-    .then(total => {
-      const n = Number(total);
-      el.textContent = Number.isNaN(n)
-        ? `Kunjungan: ${String(total)}`
-        : `Kunjungan: ${n.toLocaleString("id-ID")}`;
-    })
-    .catch(err => {
-      el.textContent = `Kunjungan: - (${err.message || "gagal"})`;
-    });
+      .then(async r => {
+        const txt = await r.text();
+        if (!r.ok) throw new Error(`HTTP ${r.status}`);
+        return JSON.parse(txt);
+      })
+      .then(total => {
+        const n = Number(total);
+        el.textContent = Number.isNaN(n)
+          ? `Kunjungan: ${String(total)}`
+          : `Kunjungan: ${n.toLocaleString("id-ID")}`;
+      })
+      .catch(err => {
+        el.textContent = `Kunjungan: - (${err.message || "gagal"})`;
+      });
+  }
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", muatKunjungan);
+  } else {
+    muatKunjungan();
+  }
 })();
 
 </script>
