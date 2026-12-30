@@ -410,8 +410,9 @@ document.getElementById("btn-reset").addEventListener("click", () => {
   })
     .then(r => r.ok ? r.json() : Promise.reject())
     .then(total => {
-      if (typeof total === "number") {
-        el.textContent = `Kunjungan: ${total.toLocaleString("id-ID")}`;
+      const n = Number(total);
+      if (!Number.isNaN(n)) {
+        el.textContent = `Kunjungan: ${n.toLocaleString("id-ID")}`;
       }
     })
     .catch(() => { el.textContent = "Kunjungan: -"; });
