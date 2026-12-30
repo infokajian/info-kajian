@@ -44,7 +44,12 @@
   .tutup { width: 100%; padding: 10px; margin-top: 14px; cursor: pointer; }
 
   .stats { display:grid; grid-template-columns:repeat(4,1fr); gap:10px; margin:12px 0 16px; }
-  @media (max-width:760px) { .stats { grid-template-columns:repeat(2,1fr); } }
+  @media (max-width:760px) {
+  .stats { grid-template-columns:repeat(4,minmax(0,1fr)); gap:6px; }
+  .stat { padding:8px 4px; border-radius:10px; }
+  .stat .lbl { font-size:.66rem; line-height:1.15; letter-spacing:-0.02em; }
+  .stat .val { font-size:1.1rem; margin-top:2px; }
+}
   .stat { border:1px solid rgba(128,128,128,.35); border-radius:10px; padding:10px 12px; background:#fff; }
   .stat .lbl { font-size:.8rem; color:#666; }
   .stat .val { font-size:1.4rem; font-weight:700; margin-top:2px; }
