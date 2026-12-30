@@ -96,7 +96,7 @@
 
 
 <section class="stats">
-  <div class="stat"><div class="lbl">Total Tersaring</div><div class="val" id="stat-total">-</div></div>
+  <div class="stat"><div class="lbl">Total Jadwal</div><div class="val" id="stat-total">-</div></div>
   <div class="stat"><div class="lbl">Hari Ini</div><div class="val" id="stat-hari">-</div></div>
   <div class="stat"><div class="lbl">Besok</div><div class="val" id="stat-besok">-</div></div>
   <div class="stat"><div class="lbl">Lusa</div><div class="val" id="stat-online">-</div></div>
@@ -501,6 +501,23 @@ bukaDetail = function(id) {
       syncKartuLusa();
     };
     if (typeof SEMUA !== "undefined" && SEMUA.length) syncKartuLusa();
+  }
+})();
+
+
+(function() {
+  function syncKartuTotalJadwal() {
+    const lbl = document.querySelector(".stats .stat:nth-child(1) .lbl");
+    if (lbl) lbl.textContent = "Total Jadwal";
+  }
+
+  if (typeof render === "function") {
+    const _renderTotal = render;
+    render = function() {
+      _renderTotal();
+      syncKartuTotalJadwal();
+    };
+    syncKartuTotalJadwal();
   }
 })();
 
