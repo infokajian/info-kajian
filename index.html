@@ -75,61 +75,6 @@
   }
 </style>
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js">
-(function liveKunjunganRealtime() {
-  const el = document.getElementById("kunjungan");
-  if (!el || typeof SUPABASE_URL === "undefined" || typeof SUPABASE_KEY === "undefined") return;
-  const halaman = location.pathname || "/";
-
-  function renderAngka(total) {
-    const n = Number(total);
-    if (!Number.isNaN(n)) {
-      el.textContent = `Kunjungan: ${n.toLocaleString("id-ID")}`;
-    }
-  }
-
-  function ambilTotalSaja() {
-    const q = `${SUPABASE_URL}/rest/v1/kunjungan_web?select=total&halaman=eq.${encodeURIComponent(halaman)}&limit=1`;
-    fetch(q, {
-      headers: {
-        "apikey": SUPABASE_KEY,
-        "Authorization": `Bearer ${SUPABASE_KEY}`
-      }
-    })
-      .then(r => r.ok ? r.json() : null)
-      .then(rows => {
-        if (Array.isArray(rows) && rows[0] && rows[0].total !== undefined) {
-          renderAngka(rows[0].total);
-        }
-      })
-      .catch(() => {});
-  }
-
-  if (window.supabase && typeof window.supabase.createClient === "function") {
-    const client = window.supabase.createClient(SUPABASE_URL, SUPABASE_KEY);
-    client
-      .channel("kunjungan-web-live")
-      .on(
-        "postgres_changes",
-        {
-          event: "*",
-          schema: "public",
-          table: "kunjungan_web",
-          filter: `halaman=eq.${halaman}`
-        },
-        payload => {
-          const baru = payload && payload.new && payload.new.total;
-          if (baru !== undefined) renderAngka(baru);
-        }
-      )
-      .subscribe();
-  }
-
-  // Fallback ringan jika tab kembali aktif atau WebSocket terputus
-  document.addEventListener("visibilitychange", () => {
-    if (document.visibilityState === "visible") ambilTotalSaja();
-  });
-  setInterval(ambilTotalSaja, 30000);
-})();
 
 </script>
 </head>
@@ -580,5 +525,72 @@ bukaDetail = function(id) {
 })();
 
 </script>
+
+<script>
+(function liveKunjunganRealtime() {
+  function mulai() {
+    const el = document.getElementById("kunjungan");
+    if (!el || typeof SUPABASE_URL === "undefined" || typeof SUPABASE_KEY === "undefined") return;
+    const halaman = location.pathname || "/";
+
+    function renderAngka(total) {
+      const n = Number(total);
+      if (!Number.isNaN(n)) {
+        el.textContent = `Kunjungan: ${n.toLocaleString("id-ID")}`;
+      }
+    }
+
+    function ambilTotalSaja() {
+      const q = `${SUPABASE_URL}/rest/v1/kunjungan_web?select=total&halaman=eq.${encodeURIComponent(halaman)}&limit=1`;
+      fetch(q, {
+        headers: {
+          "apikey": SUPABASE_KEY,
+          "Authorization": `Bearer ${SUPABASE_KEY}`
+        }
+      })
+        .then(r => r.ok ? r.json() : null)
+        .then(rows => {
+          if (Array.isArray(rows) && rows[0] && rows[0].total !== undefined) {
+            renderAngka(rows[0].total);
+          }
+        })
+        .catch(() => {});
+    }
+
+    if (window.supabase && typeof window.supabase.createClient === "function") {
+      const client = window.supabase.createClient(SUPABASE_URL, SUPABASE_KEY);
+      client
+        .channel("kunjungan-web-live")
+        .on(
+          "postgres_changes",
+          {
+            event: "*",
+            schema: "public",
+            table: "kunjungan_web",
+            filter: `halaman=eq.${halaman}`
+          },
+          payload => {
+            const baru = payload && payload.new && payload.new.total;
+            if (baru !== undefined) renderAngka(baru);
+          }
+        )
+        .subscribe();
+    }
+
+    ambilTotalSaja();
+    document.addEventListener("visibilitychange", () => {
+      if (document.visibilityState === "visible") ambilTotalSaja();
+    });
+    setInterval(ambilTotalSaja, 30000);
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", mulai, { once: true });
+  } else {
+    mulai();
+  }
+})();
+</script>
+
 </body>
 </html>
