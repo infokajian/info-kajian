@@ -381,19 +381,6 @@ bukaDetail = function(id) {
     tutup.before(box);
   }
 };
-document.getElementById("cari-teks").addEventListener("input", e => { KATA_KUNCI = e.target.value; render(); });
-document.getElementById("btn-online").addEventListener("click", e => {
-  ONLINE_SAJA = !ONLINE_SAJA;
-  e.currentTarget.classList.toggle("aktif", ONLINE_SAJA);
-  render();
-});
-document.getElementById("btn-reset").addEventListener("click", () => {
-  KATA_KUNCI = ""; ONLINE_SAJA = false;
-  document.getElementById("cari-teks").value = "";
-  document.getElementById("btn-online").classList.remove("aktif");
-  document.getElementById("pilih-kota").value = "";
-  render();
-});
 
 (function() {
   const el = document.getElementById("kunjungan");
