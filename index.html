@@ -48,11 +48,10 @@
   .stat { border:1px solid rgba(128,128,128,.35); border-radius:10px; padding:10px 12px; background:#fff; }
   .stat .lbl { font-size:.8rem; color:#666; }
   .stat .val { font-size:1.4rem; font-weight:700; margin-top:2px; }
-  .bar-cari { display:flex; gap:8px; flex-wrap:wrap; margin:10px 0 12px; }
-  .bar-cari input { flex:1 1 240px; padding:10px 12px; font-size:1rem; border-radius:8px; border:1px solid #999; }
-  .bar-cari button { padding:10px 14px; border-radius:8px; border:1px solid #999; background:#fff; cursor:pointer; }
-  .bar-cari button.aktif { background:#0f766e; color:#fff; border-color:#0f766e; }
-  .badge-online { display:inline-block; font-size:.75rem; padding:2px 7px; border-radius:999px; background:#dcfce7; color:#166534; font-weight:700; }
+
+
+
+.badge-online { display:inline-block; font-size:.75rem; padding:2px 7px; border-radius:999px; background:#dcfce7; color:#166534; font-weight:700; }
   .aksi-modal { display:flex; gap:8px; flex-wrap:wrap; margin-top:12px; }
   .aksi-modal button, .aksi-modal a { flex:1 1 150px; text-align:center; padding:10px; border-radius:8px; border:1px solid #999; background:#fff; color:#111; text-decoration:none; font:inherit; cursor:pointer; }
 </style>
@@ -82,11 +81,6 @@
   <div class="stat"><div class="lbl">Besok</div><div class="val" id="stat-besok">-</div></div>
   <div class="stat"><div class="lbl">Link Online</div><div class="val" id="stat-online">-</div></div>
 </section>
-<div class="bar-cari">
-  <input id="cari-teks" type="search" placeholder="Cari judul, pemateri, masjid, atau kecamatan...">
-  <button id="btn-online" type="button">Online saja</button>
-  <button id="btn-reset" type="button">Reset</button>
-</div>
 <h2>Pilih Wilayah</h2>
 <select id="pilih-kota"><option value="">Pilih kota (opsional)</option></select>
 <div class="radio" id="pilih-sumber"></div>
@@ -327,10 +321,7 @@ let KATA_KUNCI = "", ONLINE_SAJA = false;
 const _dataTampilAsli = dataTampil;
 dataTampil = function() {
   let rows = _dataTampilAsli();
-  if (ONLINE_SAJA) rows = rows.filter(r => r.link_online.startsWith("http"));
-  const q = KATA_KUNCI.trim().toLowerCase();
-  if (q) rows = rows.filter(r => [r.judul_kajian, r.pengisi_kajian, r.nama_masjid, r.kecamatan, r.kota]
-    .some(v => String(v).toLowerCase().includes(q)));
+  
   return rows;
 };
 const _renderAsli = render;
