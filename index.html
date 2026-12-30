@@ -69,6 +69,7 @@
 <body>
 <h1>📖 Agenda Kajian Islam</h1>
 <div class="kecil" id="ringkasan">Memuat data...</div>
+<div id="kunjungan" style="font-size:.78rem;color:#64748b;margin-top:2px;">Kunjungan: -</div>
 
 <div class="info">
   ℹ️ <b>Sumber data:</b> jadwal dihimpun otomatis dari
@@ -393,6 +394,19 @@ document.getElementById("btn-reset").addEventListener("click", () => {
   document.getElementById("pilih-kota").value = "";
   render();
 });
+
+(function() {
+  const SITE = ""; // isi subdomain GoatCounter, misal "info-kajian"
+  const el = document.getElementById("kunjungan");
+  if (!el) return;
+  if (!SITE) { el.textContent = "Kunjungan: aktifkan GoatCounter untuk hitung otomatis"; return; }
+  const path = encodeURIComponent(location.pathname || "/");
+  fetch(`https://${SITE}.goatcounter.com/counter/${path}.json`)
+    .then(r => r.ok ? r.json() : Promise.reject())
+    .then(d => { if (d && d.count) el.textContent = `Kunjungan halaman: ${d.count}`; })
+    .catch(() => { el.textContent = "Kunjungan: -"; });
+})();
+
 </script>
 </body>
 </html>
