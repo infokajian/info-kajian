@@ -99,7 +99,7 @@
   <div class="stat"><div class="lbl">Total Tersaring</div><div class="val" id="stat-total">-</div></div>
   <div class="stat"><div class="lbl">Hari Ini</div><div class="val" id="stat-hari">-</div></div>
   <div class="stat"><div class="lbl">Besok</div><div class="val" id="stat-besok">-</div></div>
-  <div class="stat"><div class="lbl">Link Online</div><div class="val" id="stat-online">-</div></div>
+  <div class="stat"><div class="lbl">Lusa</div><div class="val" id="stat-online">-</div></div>
 </section>
 <h2>Pilih Wilayah</h2>
 <select id="pilih-kota"><option value="">Pilih kota (opsional)</option></select>
@@ -471,6 +471,37 @@ bukaDetail = function(id) {
   };
 
   if (typeof SEMUA !== "undefined" && SEMUA.length) render();
+})();
+
+
+(function() {
+  function syncKartuLusa() {
+    const stats = document.querySelectorAll(".stats .stat");
+    if (stats.length < 4) return;
+    const card4 = stats[3];
+    const lbl = card4.querySelector(".lbl");
+    const val = card4.querySelector(".val");
+    if (lbl) lbl.textContent = "Lusa";
+    if (!val || typeof hariIniWIB !== "function" || typeof geserTanggal !== "function" || typeof dataTampil !== "function") return;
+
+    const lusaTgl = geserTanggal(hariIniWIB(), 2);
+    let rows = dataTampil();
+    const kotaEl = document.getElementById("pilih-kota");
+    if (kotaEl && kotaEl.value) {
+      rows = rows.filter(r => (r.kota || "") === kotaEl.value);
+    }
+    const jumlahLusa = rows.filter(r => r.tanggal === lusaTgl).length;
+    val.textContent = jumlahLusa.toLocaleString("id-ID");
+  }
+
+  if (typeof render === "function") {
+    const _renderLusa = render;
+    render = function() {
+      _renderLusa();
+      syncKartuLusa();
+    };
+    if (typeof SEMUA !== "undefined" && SEMUA.length) syncKartuLusa();
+  }
 })();
 
 </script>
