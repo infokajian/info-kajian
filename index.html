@@ -1195,22 +1195,10 @@ bukaDetail = function(id) {
 
     const temaPanel = document.getElementById("panel-tema") || document.getElementById("pilih-sumber");
     if (temaPanel && !temaPanel.dataset.chipSyncBound) {
-      temaPanel.addEventListener("click", () => {
-        setTimeout(perbaruiHeaderDanGrup, 0);
-        setTimeout(perbaruiHeaderDanGrup, 120);
-      });
+      temaPanel.addEventListener("click", () => { [0, 80, 250].forEach(d => setTimeout(perbaruiHeaderDanGrup, d)); });
       const obs = new MutationObserver(() => setTimeout(perbaruiHeaderDanGrup, 0));
       obs.observe(temaPanel, { subtree: true, attributes: true, attributeFilter: ["class", "aria-selected", "aria-pressed"] });
       temaPanel.dataset.chipSyncBound = "1";
-    }
-    if (typeof render === "function" && !render._chipGroupedHooked) {
-      const _origRender = render;
-      render = function() {
-        const res = _origRender.apply(this, arguments);
-        setTimeout(perbaruiHeaderDanGrup, 0);
-        return res;
-      };
-      render._chipGroupedHooked = true;
     }
 
     rapikanJudulWilayah();
@@ -1277,25 +1265,45 @@ bukaDetail = function(id) {
     return String(s || "").toLowerCase().replace(/\./g, " ").replace(/\s+/g, " ").trim();
   }
 
+  function isElemenAktif(el) {
+    if (!el) return false;
+    const cls = String(el.className || "").toLowerCase();
+    if (/\b(aktif|active|selected|current|on)\b/.test(cls)) return true;
+    if (el.getAttribute("aria-selected") === "true" || el.getAttribute("aria-pressed") === "true") return true;
+    if (el.dataset && (el.dataset.active === "true" || el.dataset.selected === "true")) return true;
+    const inp = el.querySelector && el.querySelector('input[type="radio"], input[type="checkbox"]');
+    if (inp && inp.checked) return true;
+    const bg = (getComputedStyle(el).backgroundColor || "").replace(/\s+/g, "");
+    if (bg && bg !== "rgba(0,0,0,0)" && bg !== "transparent" && bg !== "rgb(255,255,255)") {
+      const m = bg.match(/rgba?\((\d+),(\d+),(\d+)/);
+      if (m) {
+        const [r, g, b] = [Number(m[1]), Number(m[2]), Number(m[3])];
+        if (r < 210 || g < 210 || b < 210) return true;
+      }
+    }
+    return false;
+  }
+
   function deteksiTemaAktif() {
-    const panel = document.getElementById("panel-tema");
-    const sumber = document.getElementById("pilih-sumber") || panel;
-    if (sumber) {
-      const aktifEl = sumber.querySelector(
-        '.aktif, .active, [aria-selected="true"], [aria-pressed="true"], button.selected, .chip.aktif'
-      );
-      if (aktifEl) {
-        const t = normKota(aktifEl.textContent).replace(/\([^)]*\)/g, "").trim();
+    const roots = [document.getElementById("pilih-sumber"), document.getElementById("panel-tema")].filter(Boolean);
+    for (const root of roots) {
+      const items = Array.from(root.querySelectorAll("button, .tab, [role='tab'], label, a"));
+      const aktif = items.find(isElemenAktif);
+      if (aktif) {
+        const t = normKota(aktif.textContent).replace(/\([^)]*\)/g, "").trim();
         if (t.includes("semua")) return "semua";
         if (t.includes("umum")) return "umum";
         if (t.includes("salaf") || t.includes("sunnah")) return "salaf";
       }
     }
-    if (typeof KATEGORI_AKTIF === "string" && KATEGORI_AKTIF.trim()) {
-      const k = normKota(KATEGORI_AKTIF);
-      if (k.includes("semua")) return "semua";
-      if (k.includes("umum")) return "umum";
-      if (k.includes("salaf") || k.includes("sunnah")) return "salaf";
+    for (const name of ["KATEGORI_AKTIF", "TEMA_AKTIF", "SUMBER_AKTIF", "FILTER_KATEGORI", "MODE_TEMA"]) {
+      const v = window[name];
+      if (typeof v === "string" && v.trim()) {
+        const k = normKota(v);
+        if (k.includes("semua")) return "semua";
+        if (k.includes("umum")) return "umum";
+        if (k.includes("salaf") || k.includes("sunnah")) return "salaf";
+      }
     }
     return "semua";
   }
@@ -1303,15 +1311,11 @@ bukaDetail = function(id) {
   function cocokTema(row, tema) {
     if (!tema || tema === "semua") return true;
     const raw = normKota(
-      (row && (row.kategori || row.tema || row.jenis || row.sumber_kategori || row.tipe)) || ""
+      (row && (row.kategori ?? row.sumber ?? row.tema ?? row.jenis ?? row.tipe ?? row.kelompok)) ?? ""
     );
-    if (tema === "umum") {
-      return raw.includes("umum") || raw.includes("general");
-    }
-    if (tema === "salaf") {
-      if (raw.includes("umum")) return false;
-      return raw.includes("salaf") || raw.includes("sunnah") || raw === "";
-    }
+    if (!raw) return tema === "salaf";
+    if (tema === "umum") return raw.includes("umum") || raw.includes("general");
+    if (tema === "salaf") return !raw.includes("umum") && (raw.includes("salaf") || raw.includes("sunnah") || raw.includes("kajian"));
     return true;
   }
 
@@ -1319,8 +1323,11 @@ bukaDetail = function(id) {
     const semua = (typeof SEMUA !== "undefined" && Array.isArray(SEMUA)) ? SEMUA : [];
     if (!semua.length) return [];
     const tema = deteksiTemaAktif();
+    if (tema === "semua") return semua;
+    const hasField = semua.some(r => r && (r.kategori || r.sumber || r.tema || r.jenis || r.tipe || r.kelompok));
+    if (!hasField) return semua;
     const filtered = semua.filter(r => cocokTema(r, tema));
-    return filtered.length || tema === "semua" ? filtered : semua;
+    return filtered;
   }
 
   function hitungPerLabel(label) {
