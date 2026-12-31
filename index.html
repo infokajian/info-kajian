@@ -162,6 +162,62 @@
   }
 </style>
 
+
+<style id="patch-filter-panels">
+  /* Perkecil heading Pilih Wilayah */
+  h2:has(+ #pilih-kota),
+  h2:has(+ #pilih-kota-radio),
+  .pilih-wilayah-heading {
+    font-size: .88rem !important;
+    font-weight: 700 !important;
+    margin: 12px 0 6px !important;
+    color: #0f172a;
+  }
+
+  /* Panel border tipis untuk radio wilayah */
+  .panel-wilayah {
+    border: 1px solid #cbd5e1;
+    border-radius: 12px;
+    padding: 8px 10px 10px;
+    background: #fff;
+    margin: 6px 0 10px;
+  }
+  .panel-wilayah .panel-judul {
+    font-size: .78rem;
+    font-weight: 700;
+    color: #334155;
+    margin: 0 0 6px;
+  }
+  .panel-wilayah #pilih-kota-radio {
+    margin: 0 !important;
+  }
+
+  /* Panel border tipis untuk tema kajian */
+  .panel-tema {
+    border: 1px solid #cbd5e1;
+    border-radius: 12px;
+    padding: 8px 10px 10px;
+    background: #fff;
+    margin: 8px 0 10px;
+  }
+  .panel-tema .panel-judul {
+    font-size: .78rem;
+    font-weight: 700;
+    color: #334155;
+    margin: 0 0 6px;
+  }
+  .panel-tema #pilih-sumber {
+    margin: 0 !important;
+    flex-wrap: wrap !important;
+    overflow-x: visible !important;
+  }
+
+  @media (min-width: 768px) {
+    .panel-wilayah, .panel-tema { padding: 10px 12px; }
+    .panel-wilayah .panel-judul, .panel-tema .panel-judul { font-size: .82rem; }
+  }
+</style>
+
 </head>
 <body>
 <h1>📖 Agenda Kajian Islam</h1>
@@ -875,6 +931,80 @@ bukaDetail = function(id) {
     pasangHook();
   }
   setTimeout(bangunRadio, 800);
+})();
+</script>
+
+
+<script>
+(function initFilterPanels() {
+  function rapikanJudulWilayah() {
+    const sel = document.getElementById("pilih-kota");
+    const radio = document.getElementById("pilih-kota-radio");
+    const anchor = radio || sel;
+    if (!anchor) return;
+
+    let prev = anchor.previousElementSibling;
+    while (prev && prev.tagName !== "H2") {
+      prev = prev.previousElementSibling;
+    }
+    if (prev && prev.tagName === "H2") {
+      prev.classList.add("pilih-wilayah-heading");
+      prev.style.fontSize = ".88rem";
+      prev.style.margin = "12px 0 6px";
+    }
+  }
+
+  function bungkusPanelWilayah() {
+    const radio = document.getElementById("pilih-kota-radio");
+    if (!radio) return;
+
+    let panel = document.getElementById("panel-wilayah");
+    if (!panel) {
+      panel = document.createElement("div");
+      panel.id = "panel-wilayah";
+      panel.className = "panel-wilayah";
+      radio.parentNode.insertBefore(panel, radio);
+      panel.appendChild(radio);
+    } else if (!panel.contains(radio)) {
+      panel.appendChild(radio);
+    }
+  }
+
+  function bungkusPanelTema() {
+    const sumber = document.getElementById("pilih-sumber");
+    if (!sumber) return;
+
+    let panel = document.getElementById("panel-tema");
+    if (!panel) {
+      panel = document.createElement("div");
+      panel.id = "panel-tema";
+      panel.className = "panel-tema";
+
+      const judul = document.createElement("div");
+      judul.className = "panel-judul";
+      judul.textContent = "Pilih Tema Kajian";
+
+      sumber.parentNode.insertBefore(panel, sumber);
+      panel.appendChild(judul);
+      panel.appendChild(sumber);
+    } else if (!panel.contains(sumber)) {
+      panel.appendChild(sumber);
+    }
+  }
+
+  function jalankan() {
+    rapikanJudulWilayah();
+    bungkusPanelWilayah();
+    bungkusPanelTema();
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", jalankan, { once: true });
+  } else {
+    jalankan();
+  }
+  setTimeout(jalankan, 400);
+  setTimeout(jalankan, 1200);
 })();
 </script>
 
