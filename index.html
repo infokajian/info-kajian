@@ -84,14 +84,6 @@
 <div id="kunjungan" style="font-size:.78rem;color:#64748b;margin-top:2px;">Kunjungan: -</div>
 
 <div class="info"><div id="jadwal-sholat-box"><div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:6px;"><strong>&#x1F54C; Jadwal Sholat &mdash; <span id="sholat-kota">DKI Jakarta</span></strong><span id="sholat-next" style="font-size:.75rem;color:#0f766e;font-weight:600;">Memuat...</span></div><div id="sholat-grid" style="display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;text-align:center;"><div style="background:#fff;border-radius:8px;padding:6px 4px;"><div style="font-size:.7rem;">Subuh</div><strong id="s-Fajr">--:--</strong></div><div style="background:#fff;border-radius:8px;padding:6px 4px;"><div style="font-size:.7rem;">Dzuhur</div><strong id="s-Dhuhr">--:--</strong></div><div style="background:#fff;border-radius:8px;padding:6px 4px;"><div style="font-size:.7rem;">Ashar</div><strong id="s-Asr">--:--</strong></div><div style="background:#fff;border-radius:8px;padding:6px 4px;"><div style="font-size:.7rem;">Maghrib</div><strong id="s-Maghrib">--:--</strong></div><div style="background:#fff;border-radius:8px;padding:6px 4px;"><div style="font-size:.7rem;">Isya</div><strong id="s-Isha">--:--</strong></div></div><div id="sholat-meta" style="margin-top:6px;font-size:.74rem;">Sumber: Kemenag RI (Aladhan) &bull; WIB</div></div></div>
-
-
-<section class="stats">
-  <div class="stat"><div class="lbl">Total Jadwal</div><div class="val" id="stat-total">-</div></div>
-  <div class="stat"><div class="lbl">Hari Ini</div><div class="val" id="stat-hari">-</div></div>
-  <div class="stat"><div class="lbl">Besok</div><div class="val" id="stat-besok">-</div></div>
-  <div class="stat"><div class="lbl">Lusa</div><div class="val" id="stat-online">-</div></div>
-</section>
 <h2>Pilih Wilayah</h2>
 <select id="pilih-kota"><option value="">Pilih kota (opsional)</option></select>
 <div class="radio" id="pilih-sumber"></div>
@@ -341,9 +333,9 @@ render = function() {
   const kota = document.getElementById("pilih-kota").value;
   const base = urutkan(dataTampil());
   const rows = kota ? base.filter(r => r.kota === kota) : base;
-  document.getElementById("stat-total").textContent = rows.length;
+  if (document.getElementById("stat-total")) document.getElementById("stat-total").textContent = rows.length;
   document.getElementById("stat-hari").textContent = rows.filter(r => r.tanggal === hi).length;
-  document.getElementById("stat-besok").textContent = rows.filter(r => r.tanggal === bs).length;
+  if (document.getElementById("stat-besok")) document.getElementById("stat-besok").textContent = rows.filter(r => r.tanggal === bs).length;
   document.getElementById("stat-online").textContent = rows.filter(r => r.link_online.startsWith("http")).length;
   _renderAsli();
 };
