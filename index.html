@@ -248,6 +248,101 @@
   }
 </style>
 
+
+<style id="patch-editorial-theme">
+  :root {
+    --bg-page: #f6f4ee;
+    --surface: #ffffff;
+    --surface-soft: #fbfaf7;
+    --border-soft: #e2ddd2;
+    --ink: #0f2922;
+    --ink-muted: #5c6b64;
+    --accent: #0f766e;
+    --accent-dark: #14532d;
+    --accent-tint: #e8f3ef;
+  }
+
+  body {
+    background: linear-gradient(180deg, #f8f6f1 0%, var(--bg-page) 100%) !important;
+    color: var(--ink);
+  }
+
+  h1 {
+    color: var(--ink);
+    letter-spacing: -0.02em;
+  }
+
+  #ringkasan, #kunjungan {
+    color: var(--ink-muted) !important;
+  }
+
+  .info, #jadwal-sholat-box {
+    background: var(--accent-tint) !important;
+    border-color: #c7dfd6 !important;
+    border-radius: 14px !important;
+  }
+
+  #sholat-grid > div {
+    background: rgba(255, 255, 255, 0.92) !important;
+    border: 1px solid #d5e7e0;
+    border-radius: 10px !important;
+  }
+
+  .panel-wilayah, .panel-tema {
+    background: var(--surface-soft) !important;
+    border: 1px solid var(--border-soft) !important;
+    border-radius: 14px !important;
+    box-shadow: 0 2px 8px rgba(15, 41, 34, 0.04);
+  }
+
+  .panel-tema {
+    background: #f5f8f6 !important;
+  }
+
+  .panel-wilayah .panel-judul,
+  .panel-tema .panel-judul {
+    color: var(--accent-dark) !important;
+    letter-spacing: 0.02em;
+  }
+
+  .kota-chip {
+    background: var(--surface) !important;
+    border-color: #d8d2c5 !important;
+    color: #334155 !important;
+    transition: background-color .15s ease, color .15s ease, border-color .15s ease;
+  }
+
+  .kota-chip.aktif {
+    background: var(--accent-dark) !important;
+    border-color: var(--accent-dark) !important;
+    color: #ffffff !important;
+  }
+
+  .tab-rentang-wrap {
+    background: #ece8de;
+    padding: 4px;
+    border-radius: 14px;
+    border: 1px solid var(--border-soft);
+  }
+
+  .tab-rentang-wrap button,
+  .tab-rentang-wrap .tab,
+  .tab-rentang-wrap [role="tab"] {
+    background: transparent !important;
+    color: var(--ink-muted) !important;
+    border: none !important;
+    box-shadow: none !important;
+  }
+
+  .tab-rentang-wrap [aria-selected="true"],
+  .tab-rentang-wrap .aktif,
+  .tab-rentang-wrap .active {
+    background: var(--accent) !important;
+    color: #ffffff !important;
+    font-weight: 600 !important;
+  }
+</style>
+
 </head>
 <body>
 <h1>📖 Agenda Kajian Islam</h1>
