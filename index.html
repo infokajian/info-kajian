@@ -83,7 +83,7 @@
 <div class="kecil" id="ringkasan">Memuat data...</div>
 <div id="kunjungan" style="font-size:.78rem;color:#64748b;margin-top:2px;">Kunjungan: -</div>
 
-<div class="info">&#x2139;&#xFE0F; Sumber data : jadwal dihimpun otomatis dari link kajian online. Jadwal bisa saja berubah, mohon tetap konfirmasi ke panitia.<br>&#x2139;&#xFE0F; Cakupan wilayah : Jabodetabek<br>&#x2795; Anda Punya info kajian? Fitur kirim usulan sedang kami siapkan.</div>
+<div class="info"><div id="jadwal-sholat-box"><div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:6px;"><strong>&#x1F54C; Jadwal Sholat &mdash; <span id="sholat-kota">DKI Jakarta</span></strong><span id="sholat-next" style="font-size:.75rem;color:#0f766e;font-weight:600;">Memuat...</span></div><div id="sholat-grid" style="display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;text-align:center;"><div style="background:#fff;border-radius:8px;padding:6px 4px;"><div style="font-size:.7rem;">Subuh</div><strong id="s-Fajr">--:--</strong></div><div style="background:#fff;border-radius:8px;padding:6px 4px;"><div style="font-size:.7rem;">Dzuhur</div><strong id="s-Dhuhr">--:--</strong></div><div style="background:#fff;border-radius:8px;padding:6px 4px;"><div style="font-size:.7rem;">Ashar</div><strong id="s-Asr">--:--</strong></div><div style="background:#fff;border-radius:8px;padding:6px 4px;"><div style="font-size:.7rem;">Maghrib</div><strong id="s-Maghrib">--:--</strong></div><div style="background:#fff;border-radius:8px;padding:6px 4px;"><div style="font-size:.7rem;">Isya</div><strong id="s-Isha">--:--</strong></div></div><div id="sholat-meta" style="margin-top:6px;font-size:.74rem;">Sumber: Kemenag RI (Aladhan) &bull; WIB</div></div></div>
 
 
 <section class="stats">
@@ -588,6 +588,105 @@ bukaDetail = function(id) {
     document.addEventListener("DOMContentLoaded", mulai, { once: true });
   } else {
     mulai();
+  }
+})();
+</script>
+
+
+<script>
+(function muatJadwalSholat() {
+  const kotaLabel = document.getElementById("sholat-kota");
+  const nextLabel = document.getElementById("sholat-next");
+  const metaLabel = document.getElementById("sholat-meta");
+  if (!kotaLabel || !nextLabel) return;
+
+  const KOTA_JAKARTA = { nama: "DKI Jakarta", city: "Jakarta", country: "Indonesia" };
+
+  function tglJakarta() {
+    const parts = new Intl.DateTimeFormat("en-CA", {
+      timeZone: "Asia/Jakarta",
+      year: "numeric", month: "2-digit", day: "2-digit"
+    }).formatToParts(new Date());
+    const y = parts.find(p => p.type === "year").value;
+    const m = parts.find(p => p.type === "month").value;
+    const d = parts.find(p => p.type === "day").value;
+    return { iso: `${y}-${m}-${d}`, dmy: `${d}-${m}-${y}` };
+  }
+
+  function menitSekarangWIB() {
+    const parts = new Intl.DateTimeFormat("en-GB", {
+      timeZone: "Asia/Jakarta",
+      hour: "2-digit", minute: "2-digit", hour12: false
+    }).formatToParts(new Date());
+    const h = Number(parts.find(p => p.type === "hour").value);
+    const min = Number(parts.find(p => p.type === "minute").value);
+    return h * 60 + min;
+  }
+
+  function keMenit(jamStr) {
+    const m = /^(\d{1,2}):(\d{2})/.exec(String(jamStr || ""));
+    return m ? Number(m[1]) * 60 + Number(m[2]) : -1;
+  }
+
+  function renderTimings(timings, kotaNama) {
+    kotaLabel.textContent = kotaNama;
+    const keys = [
+      ["Fajr", "Subuh"],
+      ["Dhuhr", "Dzuhur"],
+      ["Asr", "Ashar"],
+      ["Maghrib", "Maghrib"],
+      ["Isha", "Isya"]
+    ];
+    const nowMin = menitSekarangWIB();
+    let nextText = "Selesai Isya";
+    let foundNext = false;
+
+    for (const [k, label] of keys) {
+      const jam = String(timings[k] || "--:--").slice(0, 5);
+      const el = document.getElementById("s-" + k);
+      if (el) el.textContent = jam;
+      const m = keMenit(jam);
+      if (!foundNext && m >= nowMin) {
+        nextText = `Berikutnya: ${label} ${jam}`;
+        foundNext = true;
+      }
+    }
+    nextLabel.textContent = nextText;
+  }
+
+  async function jalankan() {
+    const kota = KOTA_JAKARTA;
+    const tgl = tglJakarta();
+    const cacheKey = `sholat_v1_${kota.city}_${tgl.iso}`;
+
+    const cached = localStorage.getItem(cacheKey);
+    if (cached) {
+      try {
+        renderTimings(JSON.parse(cached), kota.nama);
+      } catch (_) {}
+    }
+
+    try {
+      const url = `https://api.aladhan.com/v1/timingsByCity/${tgl.dmy}?city=${encodeURIComponent(kota.city)}&country=${encodeURIComponent(kota.country)}&method=20`;
+      const res = await fetch(url);
+      if (!res.ok) throw new Error("HTTP " + res.status);
+      const json = await res.json();
+      const timings = json && json.data && json.data.timings;
+      if (!timings) throw new Error("Timings kosong");
+      localStorage.setItem(cacheKey, JSON.stringify(timings));
+      renderTimings(timings, kota.nama);
+      if (metaLabel) metaLabel.textContent = `Sumber: Kemenag RI (Aladhan) • ${tgl.iso} WIB`;
+    } catch (_) {
+      if (!cached && metaLabel) {
+        metaLabel.textContent = "Jadwal sholat sementara tidak dapat dimuat.";
+      }
+    }
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", jalankan, { once: true });
+  } else {
+    jalankan();
   }
 })();
 </script>
