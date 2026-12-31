@@ -342,6 +342,81 @@
   }
 </style>
 
+
+<style id="patch-wilayah-grouped">
+  .panel-wilayah-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin: 0 0 7px;
+    flex-wrap: wrap;
+  }
+  .panel-wilayah-head .panel-judul {
+    margin: 0 !important;
+  }
+  .wilayah-status-wrap {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+  }
+  .wilayah-aktif-badge {
+    font-size: .68rem;
+    font-weight: 600;
+    color: var(--accent-dark, #0c4a6e);
+    background: var(--accent-tint, #dbeefe);
+    border: 1px solid #b7d8f6;
+    border-radius: 999px;
+    padding: 2px 7px;
+    line-height: 1.2;
+  }
+  .wilayah-reset-btn {
+    font-size: .68rem;
+    font-weight: 600;
+    color: #0369a1;
+    background: #ffffff;
+    border: 1px solid #bae6fd;
+    border-radius: 999px;
+    padding: 2px 8px;
+    line-height: 1.2;
+    cursor: pointer;
+  }
+  .wilayah-reset-btn:hover {
+    background: #e0f2fe;
+  }
+
+  .wilayah-rows {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  .wilayah-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    align-items: center;
+  }
+  .wilayah-row + .wilayah-row {
+    padding-top: 6px;
+    border-top: 1px dashed #d5e4f3;
+  }
+
+  .kota-chip.kosong:not(.aktif) {
+    opacity: .56;
+  }
+  .kota-chip .chip-cnt {
+    font-size: .64rem;
+    opacity: .78;
+    margin-left: 1px;
+  }
+
+  @media (min-width: 768px) {
+    .wilayah-rows { gap: 7px; }
+    .wilayah-row { gap: 6px; }
+    .wilayah-aktif-badge, .wilayah-reset-btn { font-size: .72rem; }
+  }
+</style>
+
 </head>
 <body>
 <h1>📖 Agenda Kajian Islam</h1>
@@ -1165,6 +1240,181 @@ bukaDetail = function(id) {
   setTimeout(tandai, 400);
   setTimeout(tandai, 1200);
   window.addEventListener("resize", tandai);
+})();
+</script>
+
+
+<script>
+(function initWilayahGrouped() {
+  const GRUP_LABEL = [
+    ["semua", "Jakut", "Jakbar", "Jaktim", "Jaksel", "Jakpus"],
+    ["Bekasi", "Bogor", "Depok", "Tangerang", "Tangsel"],
+    ["Kab Bekasi", "Kab Tangerang", "Kab Bogor"]
+  ];
+
+  function normKota(s) {
+    return String(s || "").toLowerCase().replace(/\./g, " ").replace(/\s+/g, " ").trim();
+  }
+
+  function hitungPerLabel(label) {
+    if (typeof SEMUA === "undefined" || !Array.isArray(SEMUA) || !SEMUA.length) return null;
+    if (label === "semua") return SEMUA.length;
+
+    const mapAlias = {
+      "jakut": ["jakarta utara", "jakut"],
+      "jakbar": ["jakarta barat", "jakbar"],
+      "jaktim": ["jakarta timur", "jaktim"],
+      "jaksel": ["jakarta selatan", "jaksel"],
+      "jakpus": ["jakarta pusat", "jakpus"],
+      "bekasi": ["kota bekasi", "bekasi"],
+      "bogor": ["kota bogor", "bogor"],
+      "depok": ["kota depok", "depok"],
+      "tangerang": ["kota tangerang", "tangerang"],
+      "tangsel": ["tangerang selatan", "tangsel"],
+      "kab bekasi": ["kabupaten bekasi", "kab bekasi"],
+      "kab tangerang": ["kabupaten tangerang", "kab tangerang"],
+      "kab bogor": ["kabupaten bogor", "kab bogor"]
+    };
+    const aliases = mapAlias[normKota(label)] || [normKota(label)];
+    return SEMUA.filter(r => {
+      const k = normKota(r && r.kota);
+      return aliases.some(a => k === a || k.includes(a));
+    }).length;
+  }
+
+  function perbaruiHeaderDanGrup() {
+    const panel = document.getElementById("panel-wilayah");
+    const radioWrap = document.getElementById("pilih-kota-radio");
+    const sel = document.getElementById("pilih-kota");
+    if (!panel || !radioWrap) return;
+
+    // 1. Header panel + badge aktif + tombol Reset
+    let head = panel.querySelector(".panel-wilayah-head");
+    if (!head) {
+      head = document.createElement("div");
+      head.className = "panel-wilayah-head";
+
+      const judul = document.createElement("div");
+      judul.className = "panel-judul";
+      judul.textContent = "Pilih Wilayah";
+
+      const statusWrap = document.createElement("div");
+      statusWrap.className = "wilayah-status-wrap";
+
+      const badge = document.createElement("span");
+      badge.id = "wilayah-aktif-badge";
+      badge.className = "wilayah-aktif-badge";
+
+      const resetBtn = document.createElement("button");
+      resetBtn.type = "button";
+      resetBtn.id = "wilayah-reset-btn";
+      resetBtn.className = "wilayah-reset-btn";
+      resetBtn.textContent = "Reset";
+      resetBtn.addEventListener("click", () => {
+        const firstInput = radioWrap.querySelector('input[type="radio"]');
+        if (firstInput) {
+          firstInput.checked = true;
+          firstInput.dispatchEvent(new Event("change", { bubbles: true }));
+        } else if (sel) {
+          sel.value = "";
+          sel.dispatchEvent(new Event("change", { bubbles: true }));
+        }
+      });
+
+      statusWrap.appendChild(badge);
+      statusWrap.appendChild(resetBtn);
+      head.appendChild(judul);
+      head.appendChild(statusWrap);
+      panel.insertBefore(head, radioWrap);
+    }
+
+    // 2. Kelompokkan chip ke 3 baris di dalam radioWrap
+    const chips = Array.from(radioWrap.querySelectorAll(".kota-chip"));
+    if (chips.length >= 10 && !radioWrap.dataset.grouped) {
+      const byText = new Map();
+      chips.forEach(chip => {
+        const txt = (chip.textContent || "").replace(/\s*\d+\s*$/, "").trim();
+        if (!byText.has(normKota(txt))) byText.set(normKota(txt), chip);
+      });
+
+      const rowsBox = document.createElement("div");
+      rowsBox.className = "wilayah-rows";
+      const dipakai = new Set();
+
+      GRUP_LABEL.forEach(group => {
+        const rowEl = document.createElement("div");
+        rowEl.className = "wilayah-row";
+        group.forEach(lbl => {
+          const chip = byText.get(normKota(lbl));
+          if (chip && !dipakai.has(chip)) {
+            chip.dataset.labelAsli = lbl;
+            rowEl.appendChild(chip);
+            dipakai.add(chip);
+          }
+        });
+        if (rowEl.children.length) rowsBox.appendChild(rowEl);
+      });
+
+      const sisa = chips.filter(c => !dipakai.has(c));
+      if (sisa.length) {
+        const rowSisa = document.createElement("div");
+        rowSisa.className = "wilayah-row";
+        sisa.forEach(c => rowSisa.appendChild(c));
+        rowsBox.appendChild(rowSisa);
+      }
+
+      radioWrap.innerHTML = "";
+      radioWrap.appendChild(rowsBox);
+      radioWrap.dataset.grouped = "1";
+    }
+
+    // 3. Sinkronkan badge aktif, reset, dan count tipis
+    let aktifLabel = "semua";
+    radioWrap.querySelectorAll(".kota-chip").forEach(chip => {
+      const inp = chip.querySelector('input[type="radio"]');
+      const lbl = chip.dataset.labelAsli || (inp ? inp.nextSibling && inp.nextSibling.textContent : chip.textContent).trim();
+      chip.dataset.labelAsli = lbl;
+
+      const isAktif = !!(inp && inp.checked) || chip.classList.contains("aktif");
+      if (isAktif) aktifLabel = lbl;
+
+      const cnt = hitungPerLabel(lbl);
+      let cntSpan = chip.querySelector(".chip-cnt");
+      if (cnt !== null && normKota(lbl) !== "semua") {
+        if (!cntSpan) {
+          cntSpan = document.createElement("span");
+          cntSpan.className = "chip-cnt";
+          chip.appendChild(cntSpan);
+        }
+        cntSpan.textContent = `?${cnt}`;
+        chip.classList.toggle("kosong", cnt === 0);
+      } else if (cntSpan) {
+        cntSpan.remove();
+      }
+    });
+
+    const badge = document.getElementById("wilayah-aktif-badge");
+    const resetBtn = document.getElementById("wilayah-reset-btn");
+    const isDefault = normKota(aktifLabel) === "semua" || aktifLabel === "";
+    if (badge) badge.textContent = isDefault ? "Semua wilayah" : `Aktif: ${aktifLabel}`;
+    if (resetBtn) resetBtn.style.display = isDefault ? "none" : "inline-flex";
+  }
+
+  function jalankan() {
+    perbaruiHeaderDanGrup();
+    const radioWrap = document.getElementById("pilih-kota-radio");
+    if (radioWrap && !radioWrap.dataset.syncBound) {
+      radioWrap.addEventListener("change", () => setTimeout(perbaruiHeaderDanGrup, 0));
+      radioWrap.dataset.syncBound = "1";
+    }
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", jalankan, { once: true });
+  } else {
+    jalankan();
+  }
+  [400, 1200, 2500].forEach(ms => setTimeout(jalankan, ms));
 })();
 </script>
 
