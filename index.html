@@ -445,6 +445,84 @@
   }
 </style>
 
+
+<style id="patch-card-silver-contrast">
+  /* Teks di luar card langsung di atas background biru */
+  body,
+  #status,
+  #keterangan,
+  .status,
+  .catatan,
+  .subjudul,
+  .kecil:not(.card .kecil):not(.panel-wilayah .kecil):not(.panel-tema .kecil),
+  p:not(.card p):not(.panel-wilayah p):not(.panel-tema p),
+  h2, h3,
+  [class*="hari-ini"],
+  [class*="kelompok"] > h2,
+  [class*="kelompok"] > h3,
+  [class*="group"] > h2,
+  [class*="group"] > h3 {
+    color: #f1f5f9 !important;
+  }
+
+  /* Khusus teks ringkasan/status di bawah tab rentang */
+  .tab-rentang-wrap + div,
+  .tab-rentang-wrap + p,
+  #ringkasan,
+  #kunjungan {
+    color: #e2e8f0 !important;
+    text-shadow: 0 1px 2px rgba(15, 23, 42, 0.35);
+  }
+
+  hr {
+    border-color: rgba(255, 255, 255, 0.38) !important;
+  }
+
+  /* Card jadwal kajian: warna silver terang agar teks gelap/hitam tajam */
+  .card,
+  .kajian-card,
+  .item-kajian,
+  .jadwal-card,
+  article.card,
+  .list-kajian > div,
+  #daftar > div,
+  #hasil > div {
+    background: #e9eef5 !important;
+    color: #0f172a !important;
+    border: 1px solid #cbd5e1 !important;
+    border-radius: 14px !important;
+    box-shadow: 0 6px 18px rgba(15, 23, 42, 0.16) !important;
+  }
+
+  .card *,
+  .kajian-card *,
+  .item-kajian *,
+  .jadwal-card *,
+  article.card *,
+  #daftar > div *,
+  #hasil > div * {
+    color: #0f172a !important;
+  }
+
+  .card .muted,
+  .card small,
+  .card .meta,
+  .kajian-card .muted,
+  .kajian-card small,
+  #daftar > div small,
+  #hasil > div small {
+    color: #334155 !important;
+  }
+
+  .card a,
+  .kajian-card a,
+  #daftar > div a,
+  #hasil > div a {
+    color: #0369a1 !important;
+    font-weight: 600;
+  }
+</style>
+
 </head>
 <body>
 <h1>📖 Agenda Kajian Islam</h1>
