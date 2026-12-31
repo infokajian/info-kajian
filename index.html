@@ -417,6 +417,16 @@
   }
 </style>
 
+
+<style id="patch-hide-wilayah-h2">
+  .pilih-wilayah-heading,
+  h2:has(+ #panel-wilayah),
+  h2:has(+ #pilih-kota-radio),
+  h2:has(+ #pilih-kota) {
+    display: none !important;
+  }
+</style>
+
 </head>
 <body>
 <h1>📖 Agenda Kajian Islam</h1>
@@ -424,7 +434,6 @@
 <div id="kunjungan" style="font-size:.78rem;color:#64748b;margin-top:2px;">Kunjungan: -</div>
 
 <div class="info"><div id="jadwal-sholat-box"><div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:6px;"><strong>&#x1F54C; Jadwal Sholat &mdash; <span id="sholat-kota">DKI Jakarta</span></strong><span id="sholat-next" style="font-size:.75rem;color:#0f766e;font-weight:600;">Memuat...</span></div><div id="sholat-grid" style="display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;text-align:center;"><div style="background:#fff;border-radius:8px;padding:6px 4px;"><div style="font-size:.7rem;">Subuh</div><strong id="s-Fajr">--:--</strong></div><div style="background:#fff;border-radius:8px;padding:6px 4px;"><div style="font-size:.7rem;">Dzuhur</div><strong id="s-Dhuhr">--:--</strong></div><div style="background:#fff;border-radius:8px;padding:6px 4px;"><div style="font-size:.7rem;">Ashar</div><strong id="s-Asr">--:--</strong></div><div style="background:#fff;border-radius:8px;padding:6px 4px;"><div style="font-size:.7rem;">Maghrib</div><strong id="s-Maghrib">--:--</strong></div><div style="background:#fff;border-radius:8px;padding:6px 4px;"><div style="font-size:.7rem;">Isya</div><strong id="s-Isha">--:--</strong></div></div><div id="sholat-meta" style="margin-top:6px;font-size:.74rem;">Sumber: Kemenag RI (Aladhan) &bull; WIB</div></div></div>
-<h2>Pilih Wilayah</h2>
 <select id="pilih-kota"><option value="">Pilih kota (opsional)</option></select>
 <div class="radio" id="pilih-sumber"></div>
 <main id="isi"></main>
@@ -1502,6 +1511,31 @@ bukaDetail = function(id) {
     jalankan();
   }
   [400, 1200, 2500].forEach(ms => setTimeout(jalankan, ms));
+})();
+</script>
+
+
+<script>
+(function hapusHeadingWilayahLuar() {
+  function bersihkan() {
+    const panel = document.getElementById("panel-wilayah") || document.getElementById("pilih-kota-radio") || document.getElementById("pilih-kota");
+    if (!panel) return;
+    let prev = panel.previousElementSibling;
+    while (prev) {
+      const curr = prev;
+      prev = prev.previousElementSibling;
+      if (curr.tagName === "H2" && /pilih\s+wilayah/i.test(curr.textContent || "")) {
+        curr.remove();
+      }
+    }
+    document.querySelectorAll("h2.pilih-wilayah-heading").forEach(h => h.remove());
+  }
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", bersihkan, { once: true });
+  } else {
+    bersihkan();
+  }
+  [300, 1000].forEach(ms => setTimeout(bersihkan, ms));
 })();
 </script>
 
