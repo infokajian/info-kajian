@@ -523,6 +523,48 @@
   }
 </style>
 
+
+<style id="patch-kartu-silver">
+  .col-box {
+    background: transparent !important;
+  }
+
+  button.kartu,
+  .kartu {
+    display: block !important;
+    width: 100% !important;
+    text-align: left !important;
+    background: #e9eef5 !important;
+    background-color: #e9eef5 !important;
+    color: #0f172a !important;
+    border: 1px solid #cbd5e1 !important;
+    border-radius: 14px !important;
+    padding: 14px 16px !important;
+    box-shadow: 0 6px 18px rgba(15, 23, 42, 0.16) !important;
+  }
+
+  .kartu .judul {
+    color: #0f172a !important;
+    font-weight: 700 !important;
+  }
+
+  .kartu .baris {
+    color: #1e293b !important;
+  }
+
+  .kartu .tombol-link,
+  .kartu a {
+    color: #0369a1 !important;
+    font-weight: 600 !important;
+  }
+
+  button.kartu:hover,
+  .kartu:hover {
+    background: #dfe7f1 !important;
+    border-color: #94a3b8 !important;
+  }
+</style>
+
 </head>
 <body>
 <h1>📖 Agenda Kajian Islam</h1>
@@ -892,7 +934,7 @@ bukaDetail = function(id) {
     if (tabUtama === "hb") {
       isi.innerHTML = bar + isi.dataset.hbHtml;
     } else if (tabUtama === "h2") {
-      isi.innerHTML = bar + `<section class="col-box"><h2>Lusa ? ${h2Tgl} (${h2Rows.length})</h2>${gridKartu(h2Rows)}</section>`;
+      isi.innerHTML = bar + `<section class="col-box"><h2>Lusa &bull; ${h2Tgl} (${h2Rows.length})</h2>${gridKartu(h2Rows)}</section>`;
     } else {
       isi.innerHTML = bar + `<section class="col-box"><h2>Jadwal Selanjutnya (${lanjutRows.length})</h2>${gridPerTanggal(lanjutRows)}</section>`;
     }
