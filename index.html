@@ -218,6 +218,36 @@
   }
 </style>
 
+
+<style id="patch-tab-rentang-size">
+  .tab-rentang-wrap {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    margin: 6px 0 10px;
+  }
+  .tab-rentang-wrap button,
+  .tab-rentang-wrap .tab,
+  .tab-rentang-wrap [role="tab"],
+  .tab-rentang-wrap a {
+    font-size: .72rem !important;
+    padding: 4px 8px !important;
+    line-height: 1.15 !important;
+    white-space: nowrap !important;
+    border-radius: 999px !important;
+  }
+  @media (min-width: 768px) {
+    .tab-rentang-wrap { gap: 6px; }
+    .tab-rentang-wrap button,
+    .tab-rentang-wrap .tab,
+    .tab-rentang-wrap [role="tab"],
+    .tab-rentang-wrap a {
+      font-size: .82rem !important;
+      padding: 6px 11px !important;
+    }
+  }
+</style>
+
 </head>
 <body>
 <h1>📖 Agenda Kajian Islam</h1>
@@ -1005,6 +1035,42 @@ bukaDetail = function(id) {
   }
   setTimeout(jalankan, 400);
   setTimeout(jalankan, 1200);
+})();
+</script>
+
+
+<script>
+(function samakanTabRentang() {
+  const TARGETS = ["hari ini & besok", "lusa", "selanjutnya"];
+
+  function tandai() {
+    const candidates = Array.from(document.querySelectorAll("button, .tab, [role='tab'], a"));
+    const hits = candidates.filter(el => {
+      if (el.closest("#panel-tema") || el.closest("#panel-wilayah")) return false;
+      const t = (el.textContent || "").toLowerCase().trim();
+      return TARGETS.some(k => t.startsWith(k));
+    });
+    if (!hits.length) return;
+
+    const parent = hits[0].parentElement;
+    if (parent && hits.every(h => h.parentElement === parent)) {
+      parent.classList.add("tab-rentang-wrap");
+    }
+    hits.forEach(el => {
+      el.style.setProperty("font-size", window.innerWidth >= 768 ? "0.82rem" : "0.72rem", "important");
+      el.style.setProperty("padding", window.innerWidth >= 768 ? "6px 11px" : "4px 8px", "important");
+      el.style.setProperty("line-height", "1.15", "important");
+    });
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", tandai, { once: true });
+  } else {
+    tandai();
+  }
+  setTimeout(tandai, 400);
+  setTimeout(tandai, 1200);
+  window.addEventListener("resize", tandai);
 })();
 </script>
 
