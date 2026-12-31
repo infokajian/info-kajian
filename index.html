@@ -247,102 +247,6 @@
     }
   }
 </style>
-
-<style id="patch-editorial-theme">
-  :root {
-    --bg-page: #e3effb;
-    --surface: #ffffff;
-    --surface-soft: #f7fbff;
-    --border-soft: #cfe0f2;
-    --ink: #0b2545;
-    --ink-muted: #4b6584;
-    --accent: #0284c7;
-    --accent-dark: #0c4a6e;
-    --accent-tint: #dbeefe;
-  }
-
-  body {
-    background: linear-gradient(180deg, #f2f7fd 0%, var(--bg-page) 100%) !important;
-    color: var(--ink);
-  }
-
-  h1 {
-    color: var(--ink);
-    letter-spacing: -0.02em;
-  }
-
-  #ringkasan, #kunjungan {
-    color: var(--ink-muted) !important;
-  }
-
-  .info, #jadwal-sholat-box {
-    background: var(--accent-tint) !important;
-    border-color: #b7d8f6 !important;
-    border-radius: 14px !important;
-  }
-
-  #sholat-grid > div {
-    background: rgba(255, 255, 255, 0.94) !important;
-    border: 1px solid #cce2f7;
-    border-radius: 10px !important;
-  }
-
-  .panel-wilayah, .panel-tema {
-    background: var(--surface-soft) !important;
-    border: 1px solid var(--border-soft) !important;
-    border-radius: 14px !important;
-    box-shadow: 0 2px 8px rgba(11, 37, 69, 0.05);
-  }
-
-  .panel-tema {
-    background: #eef6fe !important;
-  }
-
-  .panel-wilayah .panel-judul,
-  .panel-tema .panel-judul {
-    color: var(--accent-dark) !important;
-    letter-spacing: 0.02em;
-  }
-
-  .kota-chip {
-    background: var(--surface) !important;
-    border-color: #c5d9ee !important;
-    color: #1e3a5f !important;
-    transition: background-color .15s ease, color .15s ease, border-color .15s ease;
-  }
-
-  .kota-chip.aktif {
-    background: var(--accent-dark) !important;
-    border-color: var(--accent-dark) !important;
-    color: #ffffff !important;
-  }
-
-  .tab-rentang-wrap {
-    background: #d8e8f8;
-    padding: 4px;
-    border-radius: 14px;
-    border: 1px solid var(--border-soft);
-  }
-
-  .tab-rentang-wrap button,
-  .tab-rentang-wrap .tab,
-  .tab-rentang-wrap [role="tab"] {
-    background: transparent !important;
-    color: var(--ink-muted) !important;
-    border: none !important;
-    box-shadow: none !important;
-  }
-
-  .tab-rentang-wrap [aria-selected="true"],
-  .tab-rentang-wrap .aktif,
-  .tab-rentang-wrap .active {
-    background: var(--accent) !important;
-    color: #ffffff !important;
-    font-weight: 600 !important;
-  }
-</style>
-
-
 <style id="patch-wilayah-grouped">
   .panel-wilayah-head {
     display: flex;
@@ -424,6 +328,120 @@
   h2:has(+ #pilih-kota-radio),
   h2:has(+ #pilih-kota) {
     display: none !important;
+  }
+</style>
+
+
+<style id="patch-editorial-theme">
+  :root {
+    --bg-top: #0ea5e9;
+    --bg-mid: #2563eb;
+    --bg-bot: #3b5bdb;
+    --surface: #ffffff;
+    --surface-soft: #f8fbff;
+    --border-soft: #dbeafe;
+    --ink: #0f172a;
+    --ink-muted: #475569;
+    --accent: #0284c7;
+    --accent-dark: #1d4ed8;
+    --accent-tint: #e0f2fe;
+  }
+
+  html, body {
+    min-height: 100%;
+  }
+
+  body {
+    background: linear-gradient(180deg, var(--bg-top) 0%, var(--bg-mid) 52%, var(--bg-bot) 100%) fixed !important;
+    color: #ffffff;
+  }
+
+  /* Header & meta di atas gradasi biru agar tetap jelas */
+  h1 {
+    color: #ffffff !important;
+    letter-spacing: -0.02em;
+    text-shadow: 0 1px 2px rgba(15, 23, 42, 0.22);
+  }
+
+  #ringkasan, #kunjungan {
+    color: rgba(255, 255, 255, 0.92) !important;
+  }
+
+  /* Panel jadwal sholat & filter tetap putih bersih seperti contoh */
+  .info, #jadwal-sholat-box {
+    background: rgba(255, 255, 255, 0.96) !important;
+    color: var(--ink) !important;
+    border: 1px solid rgba(255, 255, 255, 0.65) !important;
+    border-radius: 14px !important;
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.16);
+  }
+
+  #jadwal-sholat-box strong,
+  #jadwal-sholat-box #sholat-meta {
+    color: var(--ink) !important;
+  }
+
+  #sholat-grid > div {
+    background: #f0f9ff !important;
+    color: var(--ink) !important;
+    border: 1px solid #bae6fd;
+    border-radius: 10px !important;
+  }
+
+  .panel-wilayah, .panel-tema {
+    background: var(--surface) !important;
+    color: var(--ink) !important;
+    border: 1px solid var(--border-soft) !important;
+    border-radius: 14px !important;
+    box-shadow: 0 8px 22px rgba(15, 23, 42, 0.14);
+  }
+
+  .panel-tema {
+    background: var(--surface-soft) !important;
+  }
+
+  .panel-wilayah .panel-judul,
+  .panel-tema .panel-judul {
+    color: var(--accent-dark) !important;
+    letter-spacing: 0.02em;
+  }
+
+  .kota-chip {
+    background: #f1f5f9 !important;
+    border-color: #cbd5e1 !important;
+    color: #0f172a !important;
+    transition: background-color .15s ease, color .15s ease, border-color .15s ease;
+  }
+
+  .kota-chip.aktif {
+    background: var(--accent-dark) !important;
+    border-color: var(--accent-dark) !important;
+    color: #ffffff !important;
+  }
+
+  .tab-rentang-wrap {
+    background: rgba(255, 255, 255, 0.94);
+    padding: 4px;
+    border-radius: 14px;
+    border: 1px solid rgba(255, 255, 255, 0.65);
+    box-shadow: 0 6px 18px rgba(15, 23, 42, 0.14);
+  }
+
+  .tab-rentang-wrap button,
+  .tab-rentang-wrap .tab,
+  .tab-rentang-wrap [role="tab"] {
+    background: transparent !important;
+    color: #334155 !important;
+    border: none !important;
+    box-shadow: none !important;
+  }
+
+  .tab-rentang-wrap [aria-selected="true"],
+  .tab-rentang-wrap .aktif,
+  .tab-rentang-wrap .active {
+    background: var(--accent) !important;
+    color: #ffffff !important;
+    font-weight: 600 !important;
   }
 </style>
 
