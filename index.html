@@ -1386,11 +1386,17 @@ bukaDetail = function(id) {
           cntSpan.className = "chip-cnt";
           chip.appendChild(cntSpan);
         }
-        cntSpan.textContent = `?${cnt}`;
+        cntSpan.textContent = `(${cnt})`;
         chip.classList.toggle("kosong", cnt === 0);
       } else if (cntSpan) {
         cntSpan.remove();
       }
+    });
+
+    
+    document.querySelectorAll("#panel-wilayah .chip-cnt").forEach(s => {
+      const m = (s.textContent || "").match(/\d+/);
+      if (m) s.textContent = `(${m[0]})`;
     });
 
     const badge = document.getElementById("wilayah-aktif-badge");
