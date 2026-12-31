@@ -334,9 +334,9 @@ render = function() {
   const base = urutkan(dataTampil());
   const rows = kota ? base.filter(r => r.kota === kota) : base;
   if (document.getElementById("stat-total")) document.getElementById("stat-total").textContent = rows.length;
-  document.getElementById("stat-hari").textContent = rows.filter(r => r.tanggal === hi).length;
+  if (document.getElementById("stat-hari")) document.getElementById("stat-hari").textContent = rows.filter(r => r.tanggal === hi).length;
   if (document.getElementById("stat-besok")) document.getElementById("stat-besok").textContent = rows.filter(r => r.tanggal === bs).length;
-  document.getElementById("stat-online").textContent = rows.filter(r => r.link_online.startsWith("http")).length;
+  if (document.getElementById("stat-online")) document.getElementById("stat-online").textContent = rows.filter(r => (r.link_online || "").startsWith("http")).length;
   _renderAsli();
 };
 function salinWA(id) {
@@ -461,7 +461,8 @@ bukaDetail = function(id) {
   function syncKartuLusa() {
     const stats = document.querySelectorAll(".stats .stat");
     if (stats.length < 4) return;
-    const card4 = stats[3];
+    const card4 = stats && stats[3];
+    if (!card4) return;
     const lbl = card4.querySelector(".lbl");
     const val = card4.querySelector(".val");
     if (lbl) lbl.textContent = "Lusa";
