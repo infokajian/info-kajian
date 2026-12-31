@@ -77,6 +77,91 @@
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js">
 
 </script>
+
+<style id="patch-mobile-filter">
+  #pilih-kota { display: none !important; }
+
+  #pilih-kota-radio {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    margin: 6px 0 10px;
+  }
+  .kota-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 4px 8px;
+    border: 1px solid #cbd5e1;
+    border-radius: 999px;
+    background: #fff;
+    color: #334155;
+    font-size: .72rem;
+    line-height: 1.15;
+    cursor: pointer;
+    user-select: none;
+    white-space: nowrap;
+  }
+  .kota-chip input[type="radio"] {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+  }
+  .kota-chip.aktif {
+    background: #0f172a;
+    border-color: #0f172a;
+    color: #fff;
+    font-weight: 600;
+  }
+
+  /* Baris tab kategori & rentang waktu agar muat 1 baris di HP */
+  #pilih-sumber,
+  .tabs,
+  .tab-bar,
+  [role="tablist"] {
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 5px;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+  #pilih-sumber::-webkit-scrollbar,
+  .tabs::-webkit-scrollbar,
+  .tab-bar::-webkit-scrollbar { display: none; }
+
+  #pilih-sumber button,
+  #pilih-sumber .tab,
+  .tabs button,
+  .tabs .tab,
+  .tab-bar button,
+  .tab-bar .tab,
+  .filter-tabs button,
+  .filter-tabs .tab {
+    font-size: .72rem !important;
+    padding: 5px 8px !important;
+    line-height: 1.15 !important;
+    white-space: nowrap !important;
+    flex: 0 0 auto;
+  }
+
+  @media (min-width: 768px) {
+    #pilih-kota-radio { gap: 6px; }
+    .kota-chip { font-size: .78rem; padding: 5px 10px; }
+    #pilih-sumber button,
+    #pilih-sumber .tab,
+    .tabs button,
+    .tabs .tab,
+    .tab-bar button,
+    .tab-bar .tab,
+    .filter-tabs button,
+    .filter-tabs .tab {
+      font-size: .82rem !important;
+      padding: 6px 11px !important;
+    }
+  }
+</style>
+
 </head>
 <body>
 <h1>📖 Agenda Kajian Islam</h1>
@@ -681,6 +766,115 @@ bukaDetail = function(id) {
   } else {
     jalankan();
   }
+})();
+</script>
+
+
+<script>
+(function initWilayahRadio() {
+  const DAFTAR_WILAYAH = [
+    { label: "semua",          aliases: [""] },
+    { label: "Jakut",          aliases: ["jakarta utara", "jakut"] },
+    { label: "Jakbar",         aliases: ["jakarta barat", "jakbar"] },
+    { label: "Jaktim",         aliases: ["jakarta timur", "jaktim"] },
+    { label: "Jaksel",         aliases: ["jakarta selatan", "jaksel"] },
+    { label: "Jakpus",         aliases: ["jakarta pusat", "jakpus"] },
+    { label: "Bekasi",         aliases: ["kota bekasi", "bekasi"] },
+    { label: "Bogor",          aliases: ["kota bogor", "bogor"] },
+    { label: "Depok",          aliases: ["kota depok", "depok"] },
+    { label: "Tangerang",      aliases: ["kota tangerang", "tangerang"] },
+    { label: "Tangsel",        aliases: ["tangerang selatan", "tangsel"] },
+    { label: "Kab Bekasi",     aliases: ["kabupaten bekasi", "kab. bekasi", "kab bekasi"] },
+    { label: "Kab Tangerang",  aliases: ["kabupaten tangerang", "kab. tangerang", "kab tangerang"] },
+    { label: "Kab Bogor",      aliases: ["kabupaten bogor", "kab. bogor", "kab bogor"] }
+  ];
+
+  function norm(s) {
+    return String(s || "").toLowerCase().replace(/\./g, " ").replace(/\s+/g, " ").trim();
+  }
+
+  function cariOptionValue(sel, aliases) {
+    if (!sel) return "";
+    if (aliases.length === 1 && aliases[0] === "") return "";
+    const opts = Array.from(sel.options || []);
+    for (const al of aliases) {
+      const hit = opts.find(o => norm(o.value) === al || norm(o.textContent) === al);
+      if (hit) return hit.value;
+    }
+    for (const al of aliases) {
+      const hit = opts.find(o => norm(o.value).includes(al) || norm(o.textContent).includes(al));
+      if (hit) return hit.value;
+    }
+    return aliases[0];
+  }
+
+  function sinkronKeSelect(sel, val) {
+    if (!sel) return;
+    sel.value = val;
+    sel.dispatchEvent(new Event("change", { bubbles: true }));
+    sel.dispatchEvent(new Event("input", { bubbles: true }));
+  }
+
+  function bangunRadio() {
+    const sel = document.getElementById("pilih-kota");
+    if (!sel) return;
+
+    let wrap = document.getElementById("pilih-kota-radio");
+    if (!wrap) {
+      wrap = document.createElement("div");
+      wrap.id = "pilih-kota-radio";
+      wrap.setAttribute("role", "radiogroup");
+      wrap.setAttribute("aria-label", "Pilih wilayah");
+      sel.insertAdjacentElement("afterend", wrap);
+    }
+
+    const currentVal = sel.value || "";
+    wrap.innerHTML = "";
+
+    DAFTAR_WILAYAH.forEach((item, idx) => {
+      const mappedVal = cariOptionValue(sel, item.aliases);
+      const isChecked = idx === 0 ? currentVal === "" : (currentVal !== "" && norm(currentVal) === norm(mappedVal));
+
+      const lbl = document.createElement("label");
+      lbl.className = "kota-chip" + (isChecked ? " aktif" : "");
+
+      const inp = document.createElement("input");
+      inp.type = "radio";
+      inp.name = "radio_wilayah";
+      inp.value = mappedVal;
+      inp.checked = isChecked;
+
+      inp.addEventListener("change", () => {
+        wrap.querySelectorAll(".kota-chip").forEach(c => c.classList.remove("aktif"));
+        lbl.classList.add("aktif");
+        sinkronKeSelect(sel, mappedVal);
+      });
+
+      lbl.appendChild(inp);
+      lbl.appendChild(document.createTextNode(item.label));
+      wrap.appendChild(lbl);
+    });
+  }
+
+  function pasangHook() {
+    bangunRadio();
+    if (typeof bangunPilihan === "function" && !bangunPilihan._radioHooked) {
+      const orig = bangunPilihan;
+      bangunPilihan = function() {
+        const res = orig.apply(this, arguments);
+        bangunRadio();
+        return res;
+      };
+      bangunPilihan._radioHooked = true;
+    }
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", pasangHook, { once: true });
+  } else {
+    pasangHook();
+  }
+  setTimeout(bangunRadio, 800);
 })();
 </script>
 
