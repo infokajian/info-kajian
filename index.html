@@ -1256,29 +1256,46 @@ bukaDetail = function(id) {
     return String(s || "").toLowerCase().replace(/\./g, " ").replace(/\s+/g, " ").trim();
   }
 
-  function hitungPerLabel(label) {
-    if (typeof SEMUA === "undefined" || !Array.isArray(SEMUA) || !SEMUA.length) return null;
-    if (label === "semua") return SEMUA.length;
+  function sumberDataHitung() {
+    if (typeof dataTampil === "function") {
+      try {
+        const aktif = dataTampil();
+        if (Array.isArray(aktif) && aktif.length) return aktif;
+      } catch (_) {}
+    }
+    return (typeof SEMUA !== "undefined" && Array.isArray(SEMUA)) ? SEMUA : [];
+  }
 
-    const mapAlias = {
-      "jakut": ["jakarta utara", "jakut"],
-      "jakbar": ["jakarta barat", "jakbar"],
-      "jaktim": ["jakarta timur", "jaktim"],
-      "jaksel": ["jakarta selatan", "jaksel"],
-      "jakpus": ["jakarta pusat", "jakpus"],
-      "bekasi": ["kota bekasi", "bekasi"],
-      "bogor": ["kota bogor", "bogor"],
-      "depok": ["kota depok", "depok"],
-      "tangerang": ["kota tangerang", "tangerang"],
-      "tangsel": ["tangerang selatan", "tangsel"],
-      "kab bekasi": ["kabupaten bekasi", "kab bekasi"],
-      "kab tangerang": ["kabupaten tangerang", "kab tangerang"],
-      "kab bogor": ["kabupaten bogor", "kab bogor"]
+  function hitungPerLabel(label) {
+    const rows = sumberDataHitung();
+    if (!rows.length) return null;
+    const key = normKota(label);
+    if (key === "semua") return rows.length;
+
+    const aturan = {
+      "jakut": { exact: ["jakarta utara", "kota adm jakarta utara", "jakut"], includes: ["jakarta utara"] },
+      "jakbar": { exact: ["jakarta barat", "kota adm jakarta barat", "jakbar"], includes: ["jakarta barat"] },
+      "jaktim": { exact: ["jakarta timur", "kota adm jakarta timur", "jaktim"], includes: ["jakarta timur"] },
+      "jaksel": { exact: ["jakarta selatan", "kota adm jakarta selatan", "jaksel"], includes: ["jakarta selatan"] },
+      "jakpus": { exact: ["jakarta pusat", "kota adm jakarta pusat", "jakpus"], includes: ["jakarta pusat"] },
+      "bekasi": { exact: ["kota bekasi", "bekasi"], exclude: ["kabupaten", "kab "], includes: ["kota bekasi"] },
+      "bogor": { exact: ["kota bogor", "bogor"], exclude: ["kabupaten", "kab "], includes: ["kota bogor"] },
+      "depok": { exact: ["kota depok", "depok"], includes: ["depok"] },
+      "tangerang": { exact: ["kota tangerang", "tangerang"], exclude: ["selatan", "kabupaten", "kab "], includes: ["kota tangerang"] },
+      "tangsel": { exact: ["kota tangerang selatan", "tangerang selatan", "tangsel"], includes: ["tangerang selatan", "tangsel"] },
+      "kab bekasi": { exact: ["kabupaten bekasi", "kab bekasi"], includes: ["kabupaten bekasi", "kab bekasi"] },
+      "kab tangerang": { exact: ["kabupaten tangerang", "kab tangerang"], includes: ["kabupaten tangerang", "kab tangerang"] },
+      "kab bogor": { exact: ["kabupaten bogor", "kab bogor"], includes: ["kabupaten bogor", "kab bogor"] }
     };
-    const aliases = mapAlias[normKota(label)] || [normKota(label)];
-    return SEMUA.filter(r => {
+
+    const cfg = aturan[key];
+    return rows.filter(r => {
       const k = normKota(r && r.kota);
-      return aliases.some(a => k === a || k.includes(a));
+      if (!k) return false;
+      if (!cfg) return k === key || k.includes(key);
+      if (cfg.exclude && cfg.exclude.some(ex => k.includes(ex))) return false;
+      if (cfg.exact && cfg.exact.includes(k)) return true;
+      return (cfg.includes || []).some(inc => k.includes(inc));
     }).length;
   }
 
