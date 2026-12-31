@@ -1192,6 +1192,27 @@ bukaDetail = function(id) {
   }
 
   function jalankan() {
+
+    const temaPanel = document.getElementById("panel-tema") || document.getElementById("pilih-sumber");
+    if (temaPanel && !temaPanel.dataset.chipSyncBound) {
+      temaPanel.addEventListener("click", () => {
+        setTimeout(perbaruiHeaderDanGrup, 0);
+        setTimeout(perbaruiHeaderDanGrup, 120);
+      });
+      const obs = new MutationObserver(() => setTimeout(perbaruiHeaderDanGrup, 0));
+      obs.observe(temaPanel, { subtree: true, attributes: true, attributeFilter: ["class", "aria-selected", "aria-pressed"] });
+      temaPanel.dataset.chipSyncBound = "1";
+    }
+    if (typeof render === "function" && !render._chipGroupedHooked) {
+      const _origRender = render;
+      render = function() {
+        const res = _origRender.apply(this, arguments);
+        setTimeout(perbaruiHeaderDanGrup, 0);
+        return res;
+      };
+      render._chipGroupedHooked = true;
+    }
+
     rapikanJudulWilayah();
     bungkusPanelWilayah();
     bungkusPanelTema();
@@ -1256,14 +1277,50 @@ bukaDetail = function(id) {
     return String(s || "").toLowerCase().replace(/\./g, " ").replace(/\s+/g, " ").trim();
   }
 
-  function sumberDataHitung() {
-    if (typeof dataTampil === "function") {
-      try {
-        const aktif = dataTampil();
-        if (Array.isArray(aktif) && aktif.length) return aktif;
-      } catch (_) {}
+  function deteksiTemaAktif() {
+    const panel = document.getElementById("panel-tema");
+    const sumber = document.getElementById("pilih-sumber") || panel;
+    if (sumber) {
+      const aktifEl = sumber.querySelector(
+        '.aktif, .active, [aria-selected="true"], [aria-pressed="true"], button.selected, .chip.aktif'
+      );
+      if (aktifEl) {
+        const t = normKota(aktifEl.textContent).replace(/\([^)]*\)/g, "").trim();
+        if (t.includes("semua")) return "semua";
+        if (t.includes("umum")) return "umum";
+        if (t.includes("salaf") || t.includes("sunnah")) return "salaf";
+      }
     }
-    return (typeof SEMUA !== "undefined" && Array.isArray(SEMUA)) ? SEMUA : [];
+    if (typeof KATEGORI_AKTIF === "string" && KATEGORI_AKTIF.trim()) {
+      const k = normKota(KATEGORI_AKTIF);
+      if (k.includes("semua")) return "semua";
+      if (k.includes("umum")) return "umum";
+      if (k.includes("salaf") || k.includes("sunnah")) return "salaf";
+    }
+    return "semua";
+  }
+
+  function cocokTema(row, tema) {
+    if (!tema || tema === "semua") return true;
+    const raw = normKota(
+      (row && (row.kategori || row.tema || row.jenis || row.sumber_kategori || row.tipe)) || ""
+    );
+    if (tema === "umum") {
+      return raw.includes("umum") || raw.includes("general");
+    }
+    if (tema === "salaf") {
+      if (raw.includes("umum")) return false;
+      return raw.includes("salaf") || raw.includes("sunnah") || raw === "";
+    }
+    return true;
+  }
+
+  function sumberDataHitung() {
+    const semua = (typeof SEMUA !== "undefined" && Array.isArray(SEMUA)) ? SEMUA : [];
+    if (!semua.length) return [];
+    const tema = deteksiTemaAktif();
+    const filtered = semua.filter(r => cocokTema(r, tema));
+    return filtered.length || tema === "semua" ? filtered : semua;
   }
 
   function hitungPerLabel(label) {
