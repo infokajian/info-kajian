@@ -428,8 +428,8 @@ function bangunPilihan() {
     kota.map(k => `<option>${esc(k)}</option>`).join("");
   document.getElementById("pilih-kota").value = kotaTerpilih;
   const nSelain = SEMUA.filter(selainSunnah).length;
-  const pilihan = [["sunnah", `Kajian Sunnah (${SEMUA.length - nSelain})`],
-                   ["selain", `Kajian Umum (${nSelain})`],
+  const pilihan = [["sunnah", `Salaf (${SEMUA.length - nSelain})`],
+                   ["selain", `Umum (${nSelain})`],
                    ["semua", `Semua (${SEMUA.length})`]];
   document.getElementById("pilih-sumber").innerHTML = pilihan.map(p =>
     `<button data-s="${p[0]}" class="${p[0] === sumberAktif ? "aktif" : ""}"
