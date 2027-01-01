@@ -1974,6 +1974,39 @@ bukaDetail = function(id) {
             throw new Error("Nama kecamatan/kota tidak ditemukan dari koordinat Anda.");
           }
 
+          const teksCekJabo = [
+            json.display_name || "",
+            kecLabel,
+            kotaLabel,
+            (json.address && json.address.state) || "",
+            (json.address && json.address.county) || "",
+          ].join(" ").toLowerCase();
+
+          const adalahJabodetabek = /\b(jakarta|bogor|depok|tangerang|bekasi|tangsel|kepulauan seribu)\b/.test(teksCekJabo);
+          if (!adalahJabodetabek) {
+            LOKASI_USER = null;
+            if (btnReset) btnReset.style.display = "none";
+            const infoWil = [kecLabel, kotaLabel].filter(Boolean).join(", ") || "wilayah Anda";
+            setStatus(`Lokasi terdeteksi: <b>${esc(infoWil)}</b> &mdash; saat ini di luar cakupan <b>Jabodetabek</b>.`);
+
+            const modal = document.getElementById("modal-luar-jabodetabek");
+            const pesanEl = document.getElementById("popup-jabo-pesan");
+            const btnTutup = document.getElementById("btn-tutup-jabo");
+            if (pesanEl) {
+              pesanEl.innerHTML = `Lokasi Anda terdeteksi di <b>${esc(infoWil)}</b> (di luar wilayah <b>Jabodetabek</b>).<br><br>Saat ini fitur lokasi kajian terdekat hanya mencakup area Jakarta, Bogor, Depok, Tangerang, dan Bekasi.`;
+            }
+            if (modal) {
+              modal.classList.add("tampil");
+              if (btnTutup) {
+                btnTutup.onclick = () => modal.classList.remove("tampil");
+              }
+              modal.onclick = (e) => {
+                if (e.target === modal) modal.classList.remove("tampil");
+              };
+            }
+            return;
+          }
+
           LOKASI_USER = {
             lat,
             lng,
@@ -2128,8 +2161,8 @@ bukaDetail = function(id) {
     gap: 8px !important;
     align-items: center !important;
   }
-  .tema-btn-semua-first { order: 1 !important; }
-  .tema-btn-salaf-second { order: 2 !important; }
+  .tema-btn-semua-first { order: 1 !important; font-size: .86rem !important; font-weight: 600 !important; }
+  .tema-btn-salaf-second { order: 2 !important; font-size: .86rem !important; font-weight: 600 !important; }
   .tema-btn-hide-umum { display: none !important; }
 </style>
 
@@ -2212,6 +2245,66 @@ bukaDetail = function(id) {
   [300, 900, 1800, 3000].forEach(ms => setTimeout(mulai, ms));
 })();
 </script>
+
+
+<style id="css-popup-jabodetabek">
+  #modal-luar-jabodetabek {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    background: rgba(15, 23, 42, 0.55);
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+  }
+  #modal-luar-jabodetabek.tampil {
+    display: flex;
+  }
+  .popup-jabo-box {
+    background: #ffffff;
+    color: #0f172a;
+    width: 100%;
+    max-width: 360px;
+    border-radius: 16px;
+    padding: 18px 18px 16px;
+    box-shadow: 0 20px 45px rgba(15, 23, 42, 0.35);
+    text-align: center;
+  }
+  .popup-jabo-title {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #b45309;
+    margin-bottom: 8px;
+  }
+  .popup-jabo-desc {
+    font-size: .88rem;
+    color: #334155;
+    line-height: 1.5;
+    margin-bottom: 14px;
+  }
+  .popup-jabo-btn {
+    border: none;
+    border-radius: 999px;
+    background: #0284c7;
+    color: #ffffff;
+    font: inherit;
+    font-size: .86rem;
+    font-weight: 600;
+    padding: 8px 20px;
+    cursor: pointer;
+  }
+  .popup-jabo-btn:hover { background: #0369a1; }
+</style>
+<div id="modal-luar-jabodetabek" role="dialog" aria-modal="true">
+  <div class="popup-jabo-box">
+    <div class="popup-jabo-title">Lokasi di Luar Jabodetabek</div>
+    <div class="popup-jabo-desc" id="popup-jabo-pesan">
+      Mohon maaf, saat ini layanan lokasi kajian terdekat hanya mencakup wilayah Jabodetabek.
+    </div>
+    <button type="button" class="popup-jabo-btn" id="btn-tutup-jabo">Mengerti</button>
+  </div>
+</div>
 
 </body>
 </html>
