@@ -1864,6 +1864,8 @@ bukaDetail = function(id) {
     const ta = tipeWilayah(a);
     const tb = tipeWilayah(b);
     if (ta && tb && ta !== tb) return false;
+    // Antisipasi: jika user jelas berada di "Kota X" dan data DB tidak pakai kata Kota/Kab,
+    // tetap izinkan "X" biasa, tapi tolak "Kabupaten X" (dan sebaliknya).
     return na === nb || na.includes(nb) || nb.includes(na);
   }
 
@@ -1879,14 +1881,16 @@ bukaDetail = function(id) {
     ].map(v => String(v || "").trim()).filter(Boolean);
 
     const kecLabel = kandidatKec[0] || "";
-    const kotaLabel =
-      addr.city ||
-      addr.municipality ||
-      addr.county ||
-      addr.state_district ||
-      addr.region ||
-      addr.state ||
-      "";
+    let kotaLabel = "";
+    if (addr.city) {
+      kotaLabel = /^kota\b/i.test(addr.city) ? addr.city : "Kota " + addr.city;
+    } else if (addr.municipality) {
+      kotaLabel = /^kota\b/i.test(addr.municipality) ? addr.municipality : "Kota " + addr.municipality;
+    } else if (addr.county) {
+      kotaLabel = /^(kabupaten|kab\.?)\b/i.test(addr.county) ? addr.county : "Kabupaten " + addr.county;
+    } else {
+      kotaLabel = addr.state_district || addr.region || addr.state || "";
+    }
     return {
       kecLabel: String(kecLabel).trim(),
       kotaLabel: String(kotaLabel).trim(),
