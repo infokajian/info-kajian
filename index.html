@@ -2163,7 +2163,7 @@ bukaDetail = function(id) {
   }
   .tema-btn-semua-first { order: 1 !important; font-size: .86rem !important; font-weight: 600 !important; }
   .tema-btn-salaf-second { order: 2 !important; font-size: .86rem !important; font-weight: 600 !important; }
-  .tema-btn-hide-umum { display: none !important; }
+  .tema-btn-umum-third { order: 3 !important; font-size: .86rem !important; font-weight: 600 !important; }
 </style>
 
 <script id="js-tema-2tab">
@@ -2215,8 +2215,11 @@ bukaDetail = function(id) {
         btn.classList.remove("tema-btn-semua-first", "tema-btn-hide-umum");
         const target = "Kajian Salaf" + jumlah;
         if (raw !== target) btn.textContent = target;
-      } else if (/^umum\b/i.test(raw)) {
-        btn.classList.add("tema-btn-hide-umum");
+      } else if (/^(kajian umum|umum)\b/i.test(raw)) {
+        btn.classList.add("tema-btn-umum-third");
+        btn.classList.remove("tema-btn-semua-first", "tema-btn-salaf-second", "tema-btn-hide-umum");
+        const target = "Kajian Umum" + jumlah;
+        if (raw !== target) btn.textContent = target;
       }
     }
 
