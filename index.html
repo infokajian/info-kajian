@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="id">
 <head>
 <meta charset="utf-8">
@@ -696,13 +696,38 @@ function kartu(r) {
     ${baris.map(b => `<div class="baris">${esc(b)}</div>`).join("")}
     ${tautan}</button>`;
 }
-function daftarKelompok(rows) {
+function getMenitWIB() {
+  const parts = new Intl.DateTimeFormat("en-GB", {
+    timeZone: "Asia/Jakarta",
+    hour: "2-digit",
+    minute: "2-digit",
+    hour12: false,
+  }).formatToParts(new Date());
+  const jam = Number(parts.find(p => p.type === "hour").value) % 24;
+  const mnt = Number(parts.find(p => p.type === "minute").value);
+  return jam * 60 + mnt;
+}
+function apakahKelompokTerbuka(nama, isHariIni) {
+  if (!isHariIni) return false;
+  const sekarang = getMenitWIB();
+  const batasTutup = {
+    "Ba'da Subuh":   6 * 60 + 30,  // 06:30 WIB
+    "Pagi / Dhuha":  11 * 60 + 30, // 11:30 WIB
+    "Ba'da Dzuhur":  13 * 60,      // 13:00 WIB
+    "Ba'da Ashar":   17 * 60 + 30, // 17:30 WIB
+    "Ba'da Maghrib": 19 * 60,      // 19:00 WIB
+    "Ba'da Isya":    22 * 60,      // 22:00 WIB
+  };
+  const batas = batasTutup[nama];
+  return batas ? sekarang < batas : true;
+}
+function daftarKelompok(rows, isHariIni = false) {
   if (!rows.length) return "<p>Tidak ada jadwal.</p>";
   return KELOMPOK.map(nama => {
     const grup = rows.filter(r => kelompokWaktu(r.jam) === nama);
     if (!grup.length) return "";
-    return `<details open><summary>${nama} (${grup.length} kajian)</summary>
-      ${grup.map(r => `<p>${kartu(r)}</p>`).join("")}</details>`;
+    const openAttr = apakahKelompokTerbuka(nama, isHariIni) ? " open" : "";
+    return `<details${openAttr}><summary>${nama} (${grup.length} kajian)</summary>${grup.map(r => `<p>${kartu(r)}</p>`).join("")}</details>`;
   }).join("");
 }
 function gridKartu(rows) {
@@ -745,9 +770,9 @@ function render() {
       jadwal hari ini dan besok.</p><hr>
       <div class="dua-kolom">
         <section><h2>Hari Ini (${data.filter(r => r.tanggal === hariIni).length})</h2>
-          ${daftarKelompok(data.filter(r => r.tanggal === hariIni))}</section>
+          ${daftarKelompok(data.filter(r => r.tanggal === hariIni), true)}</section>
         <section><h2>Besok (${data.filter(r => r.tanggal === besok).length})</h2>
-          ${daftarKelompok(data.filter(r => r.tanggal === besok))}</section>
+          ${daftarKelompok(data.filter(r => r.tanggal === besok), false)}</section>
       </div>`;
   }
 }
