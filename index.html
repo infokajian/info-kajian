@@ -2120,5 +2120,98 @@ bukaDetail = function(id) {
 })();
 </script>
 
+
+<style id="patch-tema-2tab">
+  .tema-btn-wrap-2tab {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    gap: 8px !important;
+    align-items: center !important;
+  }
+  .tema-btn-semua-first { order: 1 !important; }
+  .tema-btn-salaf-second { order: 2 !important; }
+  .tema-btn-hide-umum { display: none !important; }
+</style>
+
+<script id="js-tema-2tab">
+(function initTema2Tab() {
+  let sudahDefaultSemua = false;
+
+  function cariPanelTema() {
+    const byId = document.getElementById("panel-tema") || document.getElementById("pilih-tema");
+    if (byId) return byId;
+
+    // Fallback: cari berdasarkan teks judul "Pilih Tema Kajian"
+    const kandidat = document.querySelectorAll("div, section, fieldset");
+    for (const el of kandidat) {
+      if (el.children.length <= 6 && /pilih tema kajian/i.test(el.textContent || "")) {
+        const btns = el.querySelectorAll("button");
+        if (btns.length >= 2 && btns.length <= 5) return el;
+      }
+    }
+    return null;
+  }
+
+  function rapikanTab() {
+    const panel = cariPanelTema();
+    if (!panel) return;
+
+    const btns = Array.from(panel.querySelectorAll("button"));
+    if (btns.length === 0) return;
+
+    const parent = btns[0].parentElement;
+    if (parent && !parent.classList.contains("tema-btn-wrap-2tab")) {
+      parent.classList.add("tema-btn-wrap-2tab");
+    }
+
+    let btnSemua = null;
+
+    for (const btn of btns) {
+      const raw = (btn.textContent || "").trim();
+      const matchJumlah = raw.match(/\(\d+\)/);
+      const jumlah = matchJumlah ? " " + matchJumlah[0] : "";
+
+      if (/^(semua kajian|semua)\b/i.test(raw)) {
+        btnSemua = btn;
+        btn.classList.add("tema-btn-semua-first");
+        btn.classList.remove("tema-btn-salaf-second", "tema-btn-hide-umum");
+        const target = "Semua Kajian" + jumlah;
+        if (raw !== target) btn.textContent = target;
+      } else if (/^(kajian salaf|salaf)\b/i.test(raw)) {
+        btn.classList.add("tema-btn-salaf-second");
+        btn.classList.remove("tema-btn-semua-first", "tema-btn-hide-umum");
+        const target = "Kajian Salaf" + jumlah;
+        if (raw !== target) btn.textContent = target;
+      } else if (/^umum\b/i.test(raw)) {
+        btn.classList.add("tema-btn-hide-umum");
+      }
+    }
+
+    // Jadikan "Semua Kajian" sebagai pilihan default sekali saat load awal
+    if (!sudahDefaultSemua && btnSemua) {
+      sudahDefaultSemua = true;
+      btnSemua.click();
+    }
+  }
+
+  function mulai() {
+    rapikanTab();
+    const panel = cariPanelTema();
+    if (panel && !panel._obsTema2Tab) {
+      const obs = new MutationObserver(() => rapikanTab());
+      obs.observe(panel, { childList: true, subtree: true, characterData: true });
+      panel._obsTema2Tab = obs;
+    }
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", mulai, { once: true });
+  } else {
+    mulai();
+  }
+  [300, 900, 1800, 3000].forEach(ms => setTimeout(mulai, ms));
+})();
+</script>
+
 </body>
 </html>
