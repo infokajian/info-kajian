@@ -2236,12 +2236,12 @@ bukaDetail = function(id) {
       } else if (/^(kajian salaf|salaf)\b/i.test(raw)) {
         btn.classList.add("tema-btn-salaf-second");
         btn.classList.remove("tema-btn-semua-first", "tema-btn-hide-umum");
-        const target = "Kajian Salaf" + jumlah;
+        const target = "Salaf" + jumlah;
         if (raw !== target) btn.textContent = target;
       } else if (/^(kajian umum|umum)\b/i.test(raw)) {
         btn.classList.add("tema-btn-umum-third");
         btn.classList.remove("tema-btn-semua-first", "tema-btn-salaf-second", "tema-btn-hide-umum");
-        const target = "Kajian Umum" + jumlah;
+        const target = "Umum" + jumlah;
         if (raw !== target) btn.textContent = target;
       }
     }
@@ -2384,6 +2384,45 @@ bukaDetail = function(id) {
   [300, 900, 1800].forEach(ms => setTimeout(pasangHookUrutkan, ms));
 })();
 </script>
+
+
+<style id="patch-tema-center-1baris">
+  .tema-btn-wrap-2tab {
+    display: flex !important;
+    flex-wrap: nowrap !important;
+    justify-content: center !important;
+    align-items: center !important;
+    gap: 8px !important;
+    width: 100% !important;
+  }
+  .tema-btn-semua-first,
+  .tema-btn-salaf-second,
+  .tema-btn-umum-third {
+    white-space: nowrap !important;
+    flex: 1 1 0 !important;
+    min-width: 0 !important;
+    text-align: center !important;
+    justify-content: center !important;
+    font-weight: 600 !important;
+    font-size: .86rem !important;
+    padding: 8px 10px !important;
+  }
+  .tema-btn-semua-first { order: 1 !important; }
+  .tema-btn-salaf-second { order: 2 !important; }
+  .tema-btn-umum-third { order: 3 !important; }
+
+  @media (max-width: 480px) {
+    .tema-btn-wrap-2tab {
+      gap: 6px !important;
+    }
+    .tema-btn-semua-first,
+    .tema-btn-salaf-second,
+    .tema-btn-umum-third {
+      font-size: .80rem !important;
+      padding: 8px 6px !important;
+    }
+  }
+</style>
 
 </body>
 </html>
