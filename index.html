@@ -2306,5 +2306,58 @@ bukaDetail = function(id) {
   </div>
 </div>
 
+
+<script id="js-sort-default-kec-kota">
+(function initSortDefaultKecKota() {
+  function isModeTerdekatAktif() {
+    const btnReset = document.getElementById("btn-reset-terdekat");
+    return !!(btnReset && btnReset.style.display && btnReset.style.display !== "none");
+  }
+
+  function normTeksSort(v) {
+    return String(v || "").trim().toLowerCase();
+  }
+
+  function pasangHookUrutkan() {
+    if (typeof urutkan !== "function" || urutkan._kecKotaHooked) return;
+    const origUrutkan = urutkan;
+
+    urutkan = function(arr) {
+      const hasil = origUrutkan.apply(this, arguments);
+      if (!Array.isArray(hasil) || isModeTerdekatAktif()) return hasil;
+
+      return hasil.slice().sort((a, b) => {
+        const ka = normTeksSort(a && a.kecamatan);
+        const kb = normTeksSort(b && b.kecamatan);
+        if (ka !== kb) {
+          if (!ka) return 1;
+          if (!kb) return -1;
+          return ka.localeCompare(kb, "id");
+        }
+
+        const oa = normTeksSort(a && a.kota);
+        const ob = normTeksSort(b && b.kota);
+        if (oa !== ob) {
+          if (!oa) return 1;
+          if (!ob) return -1;
+          return oa.localeCompare(ob, "id");
+        }
+
+        return 0; // jika kecamatan & kota sama, pertahankan urutan asli (jam/tanggal)
+      });
+    };
+    urutkan._kecKotaHooked = true;
+    if (typeof render === "function") render();
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", pasangHookUrutkan, { once: true });
+  } else {
+    pasangHookUrutkan();
+  }
+  [300, 900, 1800].forEach(ms => setTimeout(pasangHookUrutkan, ms));
+})();
+</script>
+
 </body>
 </html>
