@@ -766,8 +766,8 @@ function render() {
       <p class="kecil">Kosongkan filter kota untuk kembali ke jadwal
       hari ini dan besok.</p>`;
   } else {
-    isi.innerHTML = `<p class="kecil">Belum ada kota dipilih, menampilkan
-      jadwal hari ini dan besok.</p><hr>
+    isi.innerHTML = `<p class="kecil">Tombol Cari Lokasi Kajian Terdekat belum di Klik, menampilkan
+      Semua jadwal.</p><hr>
       <div class="dua-kolom">
         <section><h2>Hari Ini (${data.filter(r => r.tanggal === hariIni).length})</h2>
           ${daftarKelompok(data.filter(r => r.tanggal === hariIni), true)}</section>
