@@ -1749,5 +1749,348 @@ bukaDetail = function(id) {
 })();
 </script>
 
+
+<style id="patch-lokasi-terdekat">
+  /* Sembunyikan panel Pilih Wilayah lama (select tetap ada di DOM agar kode lama aman) */
+  #panel-wilayah,
+  #pilih-kota-radio {
+    display: none !important;
+  }
+
+  #panel-lokasi-terdekat {
+    background: #ffffff;
+    color: #0f172a;
+    border: 1px solid #dbeafe;
+    border-radius: 14px;
+    padding: 10px 12px;
+    margin: 8px 0 10px;
+    box-shadow: 0 8px 22px rgba(15, 23, 42, 0.14);
+  }
+  .lokasi-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-bottom: 8px;
+  }
+  .lokasi-judul {
+    font-size: .82rem;
+    font-weight: 700;
+    color: #1d4ed8;
+    letter-spacing: 0.02em;
+  }
+  .lokasi-aksi {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    align-items: center;
+  }
+  #btn-cari-terdekat {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 14px;
+    border-radius: 999px;
+    border: none;
+    background: #0284c7;
+    color: #ffffff;
+    font: inherit;
+    font-size: .86rem;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 3px 10px rgba(2, 132, 199, 0.28);
+  }
+  #btn-cari-terdekat:hover { background: #0369a1; }
+  #btn-cari-terdekat:disabled { opacity: .65; cursor: wait; }
+
+  #btn-reset-terdekat {
+    display: none;
+    padding: 7px 12px;
+    border-radius: 999px;
+    border: 1px solid #cbd5e1;
+    background: #f8fafc;
+    color: #334155;
+    font: inherit;
+    font-size: .82rem;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  #btn-reset-terdekat:hover { background: #e2e8f0; }
+
+  #status-lokasi-terdekat {
+    margin-top: 8px;
+    font-size: .8rem;
+    color: #475569;
+    line-height: 1.4;
+  }
+  #status-lokasi-terdekat b { color: #0f172a; }
+  .lokasi-badge {
+    display: inline-block;
+    font-size: .72rem;
+    font-weight: 700;
+    padding: 2px 8px;
+    border-radius: 999px;
+    background: #e0f2fe;
+    color: #0369a1;
+    margin-left: 4px;
+  }
+</style>
+
+<script id="js-lokasi-terdekat">
+(function initLokasiTerdekat() {
+  let LOKASI_USER = null; // { kecLabel, kotaLabel, kecNorm, kotaNorm, lat, lng }
+  let TAB_TERDEKAT = 0;   // 0=Hari Ini, 1=Besok, 2=2 Hari Lagi ke Atas
+
+  function normWilayah(s) {
+    return String(s || "")
+      .toLowerCase()
+      .replace(/\b(kecamatan|kec|kelurahan|kel|kota administrasi|kota adm|adm|kota|kabupaten|kab)\b\.?/g, " ")
+      .replace(/[^a-z0-9\s]/g, " ")
+      .replace(/\s+/g, " ")
+      .trim();
+  }
+
+  function tipeWilayah(s) {
+    const low = String(s || "").toLowerCase();
+    if (/\b(kabupaten|kab\.?)/i.test(low)) return "kab";
+    if (/\bkota\b/i.test(low)) return "kota";
+    return "";
+  }
+  function cocokNama(a, b) {
+    const na = normWilayah(a);
+    const nb = normWilayah(b);
+    if (!na || !nb) return false;
+    const ta = tipeWilayah(a);
+    const tb = tipeWilayah(b);
+    if (ta && tb && ta !== tb) return false;
+    return na === nb || na.includes(nb) || nb.includes(na);
+  }
+
+  function ekstrakWilayahDariNominatim(addr) {
+    if (!addr) return { kecLabel: "", kotaLabel: "" };
+    const kecLabel =
+      addr.city_district ||
+      addr.suburb ||
+      addr.district ||
+      addr.town ||
+      addr.village ||
+      "";
+    const kotaLabel =
+      addr.city ||
+      addr.municipality ||
+      addr.county ||
+      addr.state_district ||
+      addr.region ||
+      addr.state ||
+      "";
+    return {
+      kecLabel: String(kecLabel).trim(),
+      kotaLabel: String(kotaLabel).trim(),
+    };
+  }
+
+  function setStatus(html) {
+    const el = document.getElementById("status-lokasi-terdekat");
+    if (el) el.innerHTML = html;
+  }
+
+  function buatPanel() {
+    if (document.getElementById("panel-lokasi-terdekat")) return;
+    const anchor =
+      document.getElementById("panel-wilayah") ||
+      document.getElementById("panel-tema") ||
+      document.getElementById("pilih-sumber") ||
+      document.getElementById("pilih-kota");
+    if (!anchor || !anchor.parentNode) return;
+
+    const panel = document.createElement("div");
+    panel.id = "panel-lokasi-terdekat";
+    panel.innerHTML = `
+      <div class="lokasi-head">
+        <div class="lokasi-judul">Lokasi Kajian Terdekat</div>
+        <div class="lokasi-aksi">
+          <button type="button" id="btn-cari-terdekat">&#128205; Cari Lokasi Kajian Terdekat</button>
+          <button type="button" id="btn-reset-terdekat">Reset</button>
+        </div>
+      </div>
+      <div id="status-lokasi-terdekat">
+        Tekan tombol di atas untuk mencari kajian di <b>kecamatan</b> Anda (atau otomatis satu <b>kota</b> jika kecamatan kosong).
+      </div>
+    `;
+    anchor.parentNode.insertBefore(panel, anchor);
+
+    document.getElementById("btn-cari-terdekat").addEventListener("click", cariLokasiUser);
+    document.getElementById("btn-reset-terdekat").addEventListener("click", resetLokasi);
+  }
+
+  function resetLokasi() {
+    LOKASI_USER = null;
+    TAB_TERDEKAT = 0;
+    const sel = document.getElementById("pilih-kota");
+    if (sel) sel.value = "";
+    const btnReset = document.getElementById("btn-reset-terdekat");
+    if (btnReset) btnReset.style.display = "none";
+    setStatus("Tekan tombol di atas untuk mencari kajian di <b>kecamatan</b> Anda (atau otomatis satu <b>kota</b> jika kecamatan kosong).");
+    if (typeof render === "function") render();
+  }
+
+  async function cariLokasiUser() {
+    const btn = document.getElementById("btn-cari-terdekat");
+    const btnReset = document.getElementById("btn-reset-terdekat");
+    if (!navigator.geolocation) {
+      setStatus("Browser ini tidak mendukung deteksi lokasi (Geolocation).");
+      return;
+    }
+
+    if (btn) {
+      btn.disabled = true;
+      btn.textContent = "&#9203; Mencari lokasi Anda...";
+    }
+    setStatus("Meminta izin lokasi perangkat...");
+
+    navigator.geolocation.getCurrentPosition(
+      async (pos) => {
+        try {
+          const lat = pos.coords.latitude;
+          const lng = pos.coords.longitude;
+          setStatus("Mendeteksi kecamatan &amp; kota Anda...");
+
+          const url = `https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=${encodeURIComponent(lat)}&lon=${encodeURIComponent(lng)}&zoom=18&addressdetails=1&accept-language=id`;
+          const res = await fetch(url);
+          if (!res.ok) throw new Error("Gagal mendeteksi nama wilayah (HTTP " + res.status + ")");
+          const json = await res.json();
+          const { kecLabel, kotaLabel } = ekstrakWilayahDariNominatim(json.address || {});
+
+          if (!kecLabel && !kotaLabel) {
+            throw new Error("Nama kecamatan/kota tidak ditemukan dari koordinat Anda.");
+          }
+
+          LOKASI_USER = {
+            lat,
+            lng,
+            kecLabel,
+            kotaLabel,
+            kecNorm: normWilayah(kecLabel),
+            kotaNorm: normWilayah(kotaLabel),
+          };
+          TAB_TERDEKAT = 0;
+
+          // Kosongkan filter kota lama agar tidak bentrok
+          const sel = document.getElementById("pilih-kota");
+          if (sel) sel.value = "";
+
+          if (btnReset) btnReset.style.display = "inline-flex";
+          if (typeof render === "function") render();
+        } catch (err) {
+          setStatus(`Gagal menentukan wilayah: <b>${esc(err.message || err)}</b>`);
+        } finally {
+          if (btn) {
+            btn.disabled = false;
+            btn.textContent = "&#128205; Cari Lokasi Kajian Terdekat";
+          }
+        }
+      },
+      (err) => {
+        let pesan = "Gagal mengakses lokasi perangkat.";
+        if (err && err.code === 1) pesan = "Izin lokasi ditolak. Aktifkan izin lokasi di browser lalu coba lagi.";
+        else if (err && err.code === 2) pesan = "Sinyal lokasi tidak tersedia.";
+        else if (err && err.code === 3) pesan = "Waktu deteksi lokasi habis (timeout). Silakan coba lagi.";
+        setStatus(`?? ${pesan}`);
+        if (btn) {
+          btn.disabled = false;
+          btn.textContent = "&#128205; Cari Lokasi Kajian Terdekat";
+        }
+      },
+      { enableHighAccuracy: true, timeout: 12000, maximumAge: 60000 }
+    );
+  }
+
+  function renderHasilTerdekat() {
+    if (!LOKASI_USER) return;
+    const isi = document.getElementById("isi");
+    if (!isi || typeof dataTampil !== "function" || typeof urutkan !== "function") return;
+
+    const hariIni = hariIniWIB();
+    const besok = geserTanggal(hariIni, 1);
+    const data = urutkan(dataTampil());
+
+    // 1. Cari satu kecamatan
+    let hasilKec = [];
+    if (LOKASI_USER.kecNorm) {
+      hasilKec = data.filter(r =>
+        r.kecamatan && cocokNama(r.kecamatan, LOKASI_USER.kecLabel)
+      );
+    }
+
+    let hasil = hasilKec;
+    let mode = "kecamatan";
+
+    // 2. Fallback: jika kecamatan = 0, cari satu kota
+    if (hasilKec.length === 0 && LOKASI_USER.kotaNorm) {
+      hasil = data.filter(r => r.kota && cocokNama(r.kota, LOKASI_USER.kotaLabel));
+      mode = "kota";
+    }
+
+    const labelLokasi = [LOKASI_USER.kecLabel, LOKASI_USER.kotaLabel].filter(Boolean).join(", ");
+    if (mode === "kecamatan") {
+      setStatus(
+        `Lokasi terdeteksi: <b>${esc(labelLokasi)}</b> ` +
+        `<span class="lokasi-badge">Kecamatan</span> &mdash; ditemukan <b>${hasil.length}</b> jadwal di kecamatan Anda.`
+      );
+    } else {
+      setStatus(
+        `Lokasi terdeteksi: <b>${esc(labelLokasi)}</b> ` +
+        `<span class="lokasi-badge">Fallback Kota</span> &mdash; belum ada jadwal di kecamatan Anda, menampilkan <b>${hasil.length}</b> jadwal satu kota.`
+      );
+    }
+
+    const tabs = [
+      ["Hari Ini", hasil.filter(r => r.tanggal === hariIni)],
+      ["Besok", hasil.filter(r => r.tanggal === besok)],
+      ["2 Hari Lagi ke Atas", hasil.filter(r => r.tanggal > besok)],
+    ];
+
+    window.__setTabTerdekat = function(i) {
+      TAB_TERDEKAT = i;
+      renderHasilTerdekat();
+    };
+
+    isi.innerHTML =
+      `<p>Ditemukan <b>${hasil.length}</b> jadwal di <b>${esc(mode === "kecamatan" ? LOKASI_USER.kecLabel : LOKASI_USER.kotaLabel)}</b></p>` +
+      `<div class="tab">` +
+      tabs.map((t, i) =>
+        `<button type="button" class="${i === TAB_TERDEKAT ? "aktif" : ""}" onclick="window.__setTabTerdekat(${i})">${t[0]} (${t[1].length})</button>`
+      ).join("") +
+      `</div>` +
+      (TAB_TERDEKAT === 2 ? gridPerTanggal(tabs[2][1]) : gridKartu(tabs[TAB_TERDEKAT][1])) +
+      `<p class="kecil">Tekan tombol <b>Reset</b> pada panel lokasi di atas untuk kembali ke jadwal semua wilayah hari ini dan besok.</p>`;
+  }
+
+  function pasangHookRender() {
+    if (typeof render === "function" && !render._lokasiHooked) {
+      const orig = render;
+      render = function() {
+        orig.apply(this, arguments);
+        if (LOKASI_USER) renderHasilTerdekat();
+      };
+      render._lokasiHooked = true;
+    }
+  }
+
+  function mulai() {
+    buatPanel();
+    pasangHookRender();
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", mulai, { once: true });
+  } else {
+    mulai();
+  }
+  [300, 900, 1800].forEach(ms => setTimeout(mulai, ms));
+})();
+</script>
+
 </body>
 </html>
