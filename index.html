@@ -2157,13 +2157,36 @@ bukaDetail = function(id) {
 <style id="patch-tema-2tab">
   .tema-btn-wrap-2tab {
     display: flex !important;
-    flex-wrap: wrap !important;
-    gap: 8px !important;
+    flex-wrap: nowrap !important;
+    gap: 6px !important;
     align-items: center !important;
+    overflow-x: auto !important;
+    -webkit-overflow-scrolling: touch;
   }
-  .tema-btn-semua-first { order: 1 !important; font-size: .86rem !important; font-weight: 600 !important; }
-  .tema-btn-salaf-second { order: 2 !important; font-size: .86rem !important; font-weight: 600 !important; }
-  .tema-btn-umum-third { order: 3 !important; font-size: .86rem !important; font-weight: 600 !important; }
+  .tema-btn-semua-first,
+  .tema-btn-salaf-second,
+  .tema-btn-umum-third {
+    white-space: nowrap !important;
+    flex: 1 1 auto !important;
+    text-align: center !important;
+    font-weight: 600 !important;
+    font-size: .86rem !important;
+    padding: 8px 10px !important;
+  }
+  .tema-btn-semua-first { order: 1 !important; }
+  .tema-btn-salaf-second { order: 2 !important; }
+  .tema-btn-umum-third { order: 3 !important; }
+  @media (max-width: 480px) {
+    .tema-btn-wrap-2tab {
+      gap: 4px !important;
+    }
+    .tema-btn-semua-first,
+    .tema-btn-salaf-second,
+    .tema-btn-umum-third {
+      font-size: .74rem !important;
+      padding: 7px 6px !important;
+    }
+  }
 </style>
 
 <script id="js-tema-2tab">
@@ -2208,7 +2231,7 @@ bukaDetail = function(id) {
         btnSemua = btn;
         btn.classList.add("tema-btn-semua-first");
         btn.classList.remove("tema-btn-salaf-second", "tema-btn-hide-umum");
-        const target = "Semua Kajian" + jumlah;
+        const target = "Semua" + jumlah;
         if (raw !== target) btn.textContent = target;
       } else if (/^(kajian salaf|salaf)\b/i.test(raw)) {
         btn.classList.add("tema-btn-salaf-second");
