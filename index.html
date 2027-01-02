@@ -2572,7 +2572,30 @@ bukaDetail = function(id) {
   let recognition = null;
   let sedangDengar = false;
 
-  const STOPWORDS = new Set(["ustad", "ustadz", "ust", "kh", "habib", "masjid", "di", "kajian", "cari", "yang", "dan"]);
+  const STOPWORDS = new Set(["ustad", "ustadz", "ust", "kh", "habib", "masjid", "di", "kajian", "cari", "yang", "dan", "kota", "kabupaten", "kab", "wilayah", "daerah", "area"]);
+
+  // Pemetaan alias wilayah (otomatis memperluas pencarian)
+  const WILAYAH_ALIAS = [
+    {
+      pemicu: "cempaka putih",
+      target: ["cempaka putih", "jakarta pusat", "jakpus"],
+      label: "Jakarta Pusat"
+    },
+    {
+      pemicu: "bekasi",
+      target: ["bekasi", "kota bekasi", "kabupaten bekasi", "kab bekasi"],
+      label: "Kota & Kabupaten Bekasi"
+    },
+    {
+      pemicu: "jakarta",
+      target: [
+        "jakarta", "dki jakarta",
+        "jakarta pusat", "jakarta selatan", "jakarta timur", "jakarta barat", "jakarta utara",
+        "jakpus", "jaksel", "jaktim", "jakbar", "jakut", "kepulauan seribu"
+      ],
+      label: "Seluruh DKI Jakarta"
+    }
+  ];
 
   function normTeks(s) {
     return (s || "")
@@ -2589,8 +2612,35 @@ bukaDetail = function(id) {
     return bersih.length ? bersih : raw;
   }
 
+  function cariAliasWilayah(qNorm) {
+    if (!qNorm) return null;
+    for (const item of WILAYAH_ALIAS) {
+      if (qNorm === item.pemicu || qNorm.includes(item.pemicu)) {
+        return item;
+      }
+    }
+    return null;
+  }
+
   function cocokBaris(r) {
     if (!KATA_CARI.trim()) return true;
+
+    const qNorm = normTeks(KATA_CARI);
+    const wilayahTeks = normTeks(`${r.kota || ""} ${r.kecamatan || ""} ${r.nama_masjid || ""}`);
+
+    // Jika pengguna memilih "Semua" dan ucapan/ketikan cocok dengan alias wilayah
+    if (KATEGORI === "semua") {
+      const alias = cariAliasWilayah(qNorm);
+      if (alias) {
+        const sisaToken = tokenUtama(qNorm.replace(alias.pemicu, " "));
+        const cocokWilayah = alias.target.some(t => wilayahTeks.includes(t));
+        if (!cocokWilayah) return false;
+        if (!sisaToken.length) return true;
+        const sumberLain = normTeks(`${r.nama_masjid || ""} ${r.pengisi_kajian || ""} ${r.judul_kajian || ""}`);
+        return sisaToken.every(t => sumberLain.includes(t));
+      }
+    }
+
     const tokens = tokenUtama(KATA_CARI);
     if (!tokens.length) return true;
 
@@ -2598,7 +2648,7 @@ bukaDetail = function(id) {
     if (KATEGORI === "masjid") sumber = r.nama_masjid || "";
     else if (KATEGORI === "pengisi") sumber = r.pengisi_kajian || "";
     else if (KATEGORI === "judul") sumber = r.judul_kajian || "";
-    else sumber = `${r.nama_masjid || ""} ${r.pengisi_kajian || ""} ${r.judul_kajian || ""}`;
+    else sumber = `${r.nama_masjid || ""} ${r.pengisi_kajian || ""} ${r.judul_kajian || ""} ${r.kota || ""} ${r.kecamatan || ""}`;
 
     const teksNorm = normTeks(sumber);
     return tokens.every(t => teksNorm.includes(t));
@@ -2633,15 +2683,18 @@ bukaDetail = function(id) {
 
     if (KATA_CARI) {
       const total = typeof window.dataTampil === "function" ? window.dataTampil().length : 0;
-      const labelKat = {
-        semua: "Masjid / Pengisi / Judul",
-        masjid: "Masjid",
-        pengisi: "Pengisi",
-        judul: "Judul"
-      }[KATEGORI];
+      const alias = KATEGORI === "semua" ? cariAliasWilayah(normTeks(KATA_CARI)) : null;
+      const labelKat = alias
+        ? alias.label
+        : {
+            semua: "Masjid / Pengisi / Judul / Wilayah",
+            masjid: "Masjid",
+            pengisi: "Pengisi",
+            judul: "Judul"
+          }[KATEGORI];
       updateStatus(`Menampilkan <b>${total}</b> kajian untuk "<b>${KATA_CARI}</b>" (${labelKat}).`);
     } else {
-      updateStatus('Tekan tombol <b>🎤 Mic</b> lalu ucapkan nama masjid atau ustadz, misalnya <i>"al ittihad"</i> atau <i>"ustad bawazier"</i>.');
+      updateStatus('Tekan tombol <b>🎤 Mic</b> lalu ucapkan nama masjid, ustadz, atau wilayah, misalnya <i>"bekasi"</i>, <i>"jakarta"</i>, atau <i>"cempaka putih"</i>.');
     }
   }
 
@@ -2663,14 +2716,13 @@ bukaDetail = function(id) {
         </div>
       </div>
       <div class="cs-bar">
-        <input type="search" id="input-cari-suara" placeholder="Ketik atau ucapkan nama masjid / ustadz / judul..." autocomplete="off">
+        <input type="search" id="input-cari-suara" placeholder="Ketik atau ucapkan nama masjid / ustadz / wilayah..." autocomplete="off">
         <button type="button" id="btn-mic-cari" title="Cari dengan suara">🎤 Mic</button>
         <button type="button" id="btn-reset-cari" title="Hapus pencarian">✕ Reset</button>
       </div>
-      <div id="status-cari-suara">Tekan tombol <b>🎤 Mic</b> lalu ucapkan nama masjid atau ustadz, misalnya <i>"al ittihad"</i> atau <i>"ustad bawazier"</i>.</div>
+      <div id="status-cari-suara">Tekan tombol <b>🎤 Mic</b> lalu ucapkan nama masjid, ustadz, atau wilayah, misalnya <i>"bekasi"</i>, <i>"jakarta"</i>, atau <i>"cempaka putih"</i>.</div>
     `;
 
-    // Tempatkan tepat di atas panel "Pilih Tema Kajian" (di bawah "Lokasi Kajian Terdekat")
     temaPanel.parentNode.insertBefore(panel, temaPanel);
 
     const input = document.getElementById("input-cari-suara");
@@ -2711,7 +2763,7 @@ bukaDetail = function(id) {
       sedangDengar = true;
       btnMic.classList.add("listening");
       btnMic.textContent = "⏹ Stop";
-      updateStatus("🎙 Mendengarkan... silakan ucapkan nama masjid, ustadz, atau judul kajian.");
+      updateStatus("🎙 Mendengarkan... silakan ucapkan nama masjid, ustadz, judul, atau wilayah.");
     };
 
     recognition.onresult = (event) => {
@@ -2753,7 +2805,6 @@ bukaDetail = function(id) {
     buatPanel();
   }
 
-  // Tunggu sampai panel tema selesai dibuat oleh skrip bawaan
   if (document.readyState === "loading") {
     document.addEventListener("DOMContentLoaded", () => {
       init();
@@ -2769,5 +2820,6 @@ bukaDetail = function(id) {
 </script>
 </body>
 </html>
+
 
 
