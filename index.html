@@ -2455,6 +2455,319 @@ bukaDetail = function(id) {
     .tab-utama button { font-size: 1rem !important; padding: 9px 16px !important; }
   }
 </style>
+<style id="cari-suara-css">
+  #panel-cari-suara {
+    background: rgba(255, 255, 255, 0.96);
+    border: 1px solid #cbd5e1;
+    border-radius: 12px;
+    padding: 10px 12px;
+    margin: 8px 0 10px;
+    color: #0f172a;
+  }
+  #panel-cari-suara .cs-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-bottom: 8px;
+  }
+  #panel-cari-suara .cs-judul {
+    font-size: 0.82rem;
+    font-weight: 700;
+    color: #0b4fa8;
+  }
+  #panel-cari-suara .cs-kat {
+    display: flex;
+    gap: 6px;
+    flex-wrap: wrap;
+  }
+  #panel-cari-suara .cs-kat button {
+    border: 1px solid #cbd5e1;
+    background: #fff;
+    color: #334155;
+    border-radius: 999px;
+    padding: 4px 10px;
+    font: inherit;
+    font-size: 0.78rem;
+    cursor: pointer;
+  }
+  #panel-cari-suara .cs-kat button.aktif {
+    background: #0b63ce;
+    border-color: #0b63ce;
+    color: #fff;
+    font-weight: 600;
+  }
+  #panel-cari-suara .cs-bar {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+  }
+  #panel-cari-suara input[type="search"] {
+    flex: 1;
+    min-width: 0;
+    padding: 8px 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 999px;
+    font: inherit;
+    font-size: 0.9rem;
+    outline: none;
+  }
+  #panel-cari-suara input[type="search"]:focus {
+    border-color: #0b63ce;
+    box-shadow: 0 0 0 2px rgba(11, 99, 206, 0.15);
+  }
+  #btn-mic-cari {
+    border: 1px solid #0b63ce;
+    background: #0b63ce;
+    color: #fff;
+    border-radius: 999px;
+    padding: 8px 14px;
+    font: inherit;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    white-space: nowrap;
+  }
+  #btn-mic-cari.listening {
+    background: #dc2626;
+    border-color: #dc2626;
+    animation: cs-pulse 1s infinite;
+  }
+  #btn-reset-cari {
+    border: 1px solid #cbd5e1;
+    background: #f1f5f9;
+    color: #334155;
+    border-radius: 999px;
+    padding: 8px 12px;
+    font: inherit;
+    font-size: 0.85rem;
+    cursor: pointer;
+    display: none;
+  }
+  #status-cari-suara {
+    margin-top: 6px;
+    font-size: 0.78rem;
+    color: #475569;
+  }
+  @keyframes cs-pulse {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.7; }
+  }
+  @media (min-width: 900px) {
+    #panel-cari-suara { padding: 12px 14px; }
+    #panel-cari-suara .cs-judul { font-size: 1rem; }
+    #panel-cari-suara .cs-kat button { font-size: 0.88rem; padding: 5px 12px; }
+    #panel-cari-suara input[type="search"],
+    #btn-mic-cari,
+    #btn-reset-cari { font-size: 0.96rem; }
+    #status-cari-suara { font-size: 0.9rem; }
+  }
+</style>
+
+<script id="cari-suara-js">
+(function () {
+  let KATA_CARI = "";
+  let KATEGORI = "semua"; // semua | masjid | pengisi | judul
+  let recognition = null;
+  let sedangDengar = false;
+
+  const STOPWORDS = new Set(["ustad", "ustadz", "ust", "kh", "habib", "masjid", "di", "kajian", "cari", "yang", "dan"]);
+
+  function normTeks(s) {
+    return (s || "")
+      .toLowerCase()
+      .replace(/['"`-]/g, " ")
+      .replace(/[^a-z0-9\s]/g, " ")
+      .replace(/\s+/g, " ")
+      .trim();
+  }
+
+  function tokenUtama(q) {
+    const raw = normTeks(q).split(" ").filter(Boolean);
+    const bersih = raw.filter(t => !STOPWORDS.has(t));
+    return bersih.length ? bersih : raw;
+  }
+
+  function cocokBaris(r) {
+    if (!KATA_CARI.trim()) return true;
+    const tokens = tokenUtama(KATA_CARI);
+    if (!tokens.length) return true;
+
+    let sumber = "";
+    if (KATEGORI === "masjid") sumber = r.nama_masjid || "";
+    else if (KATEGORI === "pengisi") sumber = r.pengisi_kajian || "";
+    else if (KATEGORI === "judul") sumber = r.judul_kajian || "";
+    else sumber = `${r.nama_masjid || ""} ${r.pengisi_kajian || ""} ${r.judul_kajian || ""}`;
+
+    const teksNorm = normTeks(sumber);
+    return tokens.every(t => teksNorm.includes(t));
+  }
+
+  function pasangHookData() {
+    if (typeof window.dataTampil === "function" && !window.dataTampil._csWrapped) {
+      const asli = window.dataTampil;
+      const baru = function () {
+        const rows = asli.apply(this, arguments) || [];
+        return KATA_CARI.trim() ? rows.filter(cocokBaris) : rows;
+      };
+      baru._csWrapped = true;
+      window.dataTampil = baru;
+    }
+  }
+
+  function updateStatus(teks) {
+    const el = document.getElementById("status-cari-suara");
+    if (el) el.innerHTML = teks;
+  }
+
+  function jalankanCari(nilai) {
+    KATA_CARI = (nilai || "").trim();
+    const input = document.getElementById("input-cari-suara");
+    const btnReset = document.getElementById("btn-reset-cari");
+    if (input && input.value !== nilai) input.value = nilai;
+    if (btnReset) btnReset.style.display = KATA_CARI ? "inline-block" : "none";
+
+    pasangHookData();
+    if (typeof window.render === "function") window.render();
+
+    if (KATA_CARI) {
+      const total = typeof window.dataTampil === "function" ? window.dataTampil().length : 0;
+      const labelKat = {
+        semua: "Masjid / Pengisi / Judul",
+        masjid: "Masjid",
+        pengisi: "Pengisi",
+        judul: "Judul"
+      }[KATEGORI];
+      updateStatus(`Menampilkan <b>${total}</b> kajian untuk "<b>${KATA_CARI}</b>" (${labelKat}).`);
+    } else {
+      updateStatus('Tekan tombol <b>🎤 Mic</b> lalu ucapkan nama masjid atau ustadz, misalnya <i>"al ittihad"</i> atau <i>"ustad bawazier"</i>.');
+    }
+  }
+
+  function buatPanel() {
+    if (document.getElementById("panel-cari-suara")) return;
+    const temaPanel = document.getElementById("panel-tema") || document.getElementById("pilih-sumber");
+    if (!temaPanel || !temaPanel.parentNode) return;
+
+    const panel = document.createElement("div");
+    panel.id = "panel-cari-suara";
+    panel.innerHTML = `
+      <div class="cs-head">
+        <div class="cs-judul">Cari Kajian (Suara / Ketik)</div>
+        <div class="cs-kat" id="cs-kat-group">
+          <button type="button" data-kat="semua" class="aktif">Semua</button>
+          <button type="button" data-kat="masjid">Masjid</button>
+          <button type="button" data-kat="pengisi">Pengisi</button>
+          <button type="button" data-kat="judul">Judul</button>
+        </div>
+      </div>
+      <div class="cs-bar">
+        <input type="search" id="input-cari-suara" placeholder="Ketik atau ucapkan nama masjid / ustadz / judul..." autocomplete="off">
+        <button type="button" id="btn-mic-cari" title="Cari dengan suara">🎤 Mic</button>
+        <button type="button" id="btn-reset-cari" title="Hapus pencarian">✕ Reset</button>
+      </div>
+      <div id="status-cari-suara">Tekan tombol <b>🎤 Mic</b> lalu ucapkan nama masjid atau ustadz, misalnya <i>"al ittihad"</i> atau <i>"ustad bawazier"</i>.</div>
+    `;
+
+    // Tempatkan tepat di atas panel "Pilih Tema Kajian" (di bawah "Lokasi Kajian Terdekat")
+    temaPanel.parentNode.insertBefore(panel, temaPanel);
+
+    const input = document.getElementById("input-cari-suara");
+    const btnMic = document.getElementById("btn-mic-cari");
+    const btnReset = document.getElementById("btn-reset-cari");
+    const katGroup = document.getElementById("cs-kat-group");
+
+    input.addEventListener("input", () => jalankanCari(input.value));
+    btnReset.addEventListener("click", () => {
+      input.value = "";
+      jalankanCari("");
+    });
+
+    katGroup.addEventListener("click", (e) => {
+      const btn = e.target.closest("button[data-kat]");
+      if (!btn) return;
+      KATEGORI = btn.dataset.kat;
+      katGroup.querySelectorAll("button").forEach(b => b.classList.toggle("aktif", b === btn));
+      jalankanCari(input.value);
+    });
+
+    const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+    if (!SR) {
+      btnMic.disabled = true;
+      btnMic.title = "Browser ini belum mendukung pencarian suara";
+      btnMic.style.opacity = "0.55";
+      btnMic.textContent = "🎤 N/A";
+      updateStatus("Browser ini belum mendukung fitur mic suara. Gunakan kotak ketik di atas (paling baik di Chrome/Edge).");
+      return;
+    }
+
+    recognition = new SR();
+    recognition.lang = "id-ID";
+    recognition.interimResults = false;
+    recognition.maxAlternatives = 1;
+
+    recognition.onstart = () => {
+      sedangDengar = true;
+      btnMic.classList.add("listening");
+      btnMic.textContent = "⏹ Stop";
+      updateStatus("🎙 Mendengarkan... silakan ucapkan nama masjid, ustadz, atau judul kajian.");
+    };
+
+    recognition.onresult = (event) => {
+      const hasil = event.results?.[0]?.[0]?.transcript || "";
+      if (hasil) {
+        input.value = hasil;
+        jalankanCari(hasil);
+      }
+    };
+
+    recognition.onerror = (event) => {
+      if (event.error === "not-allowed") {
+        updateStatus("Izin mikrofon ditolak browser. Aktifkan izin mic di ikon gembok/setelan address bar.");
+      } else if (event.error === "no-speech") {
+        updateStatus("Suara belum terdengar. Coba tekan <b>🎤 Mic</b> lagi dan ucapkan lebih jelas.");
+      } else {
+        updateStatus("Pencarian suara terhenti (" + event.error + "). Silakan coba lagi atau ketik manual.");
+      }
+    };
+
+    recognition.onend = () => {
+      sedangDengar = false;
+      btnMic.classList.remove("listening");
+      btnMic.textContent = "🎤 Mic";
+    };
+
+    btnMic.addEventListener("click", () => {
+      if (!recognition) return;
+      if (sedangDengar) {
+        recognition.stop();
+      } else {
+        try { recognition.start(); } catch (_) {}
+      }
+    });
+  }
+
+  function init() {
+    pasangHookData();
+    buatPanel();
+  }
+
+  // Tunggu sampai panel tema selesai dibuat oleh skrip bawaan
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", () => {
+      init();
+      setTimeout(init, 250);
+      setTimeout(init, 800);
+    });
+  } else {
+    init();
+    setTimeout(init, 250);
+    setTimeout(init, 800);
+  }
+})();
+</script>
 </body>
 </html>
+
 
