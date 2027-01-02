@@ -1,7 +1,20 @@
 {
- "dibuat_pada": "2027-01-02T14:47:22+07:00",
- "total": 578,
+ "dibuat_pada": "2027-01-02T22:23:50+07:00",
+ "total": 667,
  "kajian": [
+  {
+   "id": "1231",
+   "judul_kajian": "FATHUL MAJID",
+   "pengisi_kajian": "Ustadz Zen Yusuf Choudry",
+   "nama_masjid": "Masjid Al Ahdhar",
+   "kecamatan": "Jatimekar",
+   "kota": "Kota Bekasi",
+   "tanggal": "2027-01-02",
+   "hari": "Sabtu",
+   "jam": "04:29",
+   "sumber": "ihrish.app",
+   "link_online": "https://ihrish.app/kajian/2027-01-02-zen-yusuf-choudry-masjid-al-ahdhar/"
+  },
   {
    "id": "1281",
    "judul_kajian": "EMPAT KAIDAH MEMAHAMI TAUHID",
@@ -16,17 +29,17 @@
    "link_online": "https://ihrish.app/kajian/2027-01-02-nizar-sa-ad-jabal-masjid-salman-al-farisi/"
   },
   {
-   "id": "1241",
-   "judul_kajian": "ENSIKLOPEDI ADAB",
-   "pengisi_kajian": "Ustadz Fauzi Junaidi",
-   "nama_masjid": "Masjid Asy-Syakirin Depok",
-   "kecamatan": "Mekarsari",
-   "kota": "Kota Depok",
+   "id": "1279",
+   "judul_kajian": "Syarah Kitab Tauhid Untuk Penuntut Ilmu Pemula",
+   "pengisi_kajian": "Ustadz Reno Ardiyan",
+   "nama_masjid": "Masjid Al Jannah GCC",
+   "kecamatan": "Sukaraja",
+   "kota": "Kabupaten Bogor",
    "tanggal": "2027-01-02",
    "hari": "Sabtu",
    "jam": "04:29",
    "sumber": "ihrish.app",
-   "link_online": "https://ihrish.app/kajian/2027-01-02-fauzi-junaidi-masjid-asy-syakirin-depok/"
+   "link_online": "https://ihrish.app/kajian/2027-01-02-reno-ardiyan-masjid-al-jannah-gcc/"
   },
   {
    "id": "1277",
@@ -55,43 +68,17 @@
    "link_online": "https://ihrish.app/kajian/2027-01-02-azhar-khalid-bin-seff-masjid-nurullah/"
   },
   {
-   "id": "1231",
-   "judul_kajian": "FATHUL MAJID",
-   "pengisi_kajian": "Ustadz Zen Yusuf Choudry",
-   "nama_masjid": "Masjid Al Ahdhar",
-   "kecamatan": "Jatimekar",
-   "kota": "Kota Bekasi",
+   "id": "1241",
+   "judul_kajian": "ENSIKLOPEDI ADAB",
+   "pengisi_kajian": "Ustadz Fauzi Junaidi",
+   "nama_masjid": "Masjid Asy-Syakirin Depok",
+   "kecamatan": "Mekarsari",
+   "kota": "Kota Depok",
    "tanggal": "2027-01-02",
    "hari": "Sabtu",
    "jam": "04:29",
    "sumber": "ihrish.app",
-   "link_online": "https://ihrish.app/kajian/2027-01-02-zen-yusuf-choudry-masjid-al-ahdhar/"
-  },
-  {
-   "id": "1279",
-   "judul_kajian": "Syarah Kitab Tauhid Untuk Penuntut Ilmu Pemula",
-   "pengisi_kajian": "Ustadz Reno Ardiyan",
-   "nama_masjid": "Masjid Al Jannah GCC",
-   "kecamatan": "Sukaraja",
-   "kota": "Kabupaten Bogor",
-   "tanggal": "2027-01-02",
-   "hari": "Sabtu",
-   "jam": "04:29",
-   "sumber": "ihrish.app",
-   "link_online": "https://ihrish.app/kajian/2027-01-02-reno-ardiyan-masjid-al-jannah-gcc/"
-  },
-  {
-   "id": "1253",
-   "judul_kajian": "MEMBACA AL-FATIHAH DAN AYAT ATAU SURAT",
-   "pengisi_kajian": "Ustadz Afdhallul Ziqri",
-   "nama_masjid": "Masjid Ash Shaff",
-   "kecamatan": "Pondok Aren",
-   "kota": "Kota Tangerang Selatan",
-   "tanggal": "2027-01-02",
-   "hari": "Sabtu",
-   "jam": "04:30",
-   "sumber": "ihrish.app",
-   "link_online": "https://ihrish.app/kajian/2027-01-02-afdhallul-ziqri-masjid-ash-shaff/"
+   "link_online": "https://ihrish.app/kajian/2027-01-02-fauzi-junaidi-masjid-asy-syakirin-depok/"
   },
   {
    "id": "1248",
@@ -120,6 +107,19 @@
    "link_online": "https://ihrish.app/kajian/2027-01-02-syuban-bashthotah-masjid-ar-rohman-serpong-garden-2/"
   },
   {
+   "id": "1236",
+   "judul_kajian": "Abu Dzar Al Ghifari #2",
+   "pengisi_kajian": "Ustadz Atori Husen",
+   "nama_masjid": "Masjid Al Amanah",
+   "kecamatan": "Sarua",
+   "kota": "Kota Tangerang Selatan",
+   "tanggal": "2027-01-02",
+   "hari": "Sabtu",
+   "jam": "04:30",
+   "sumber": "ihrish.app",
+   "link_online": "https://ihrish.app/kajian/2027-01-02-atori-husen-masjid-al-amanah/"
+  },
+  {
    "id": "1244",
    "judul_kajian": "Rukun Islam Pertama: Memahami Makna Syahadatain",
    "pengisi_kajian": "Ustadz Mukhlis Abu Dzar",
@@ -133,6 +133,19 @@
    "link_online": "https://ihrish.app/kajian/2027-01-02-mukhlis-abu-dzar-masjid-nurul-iman-valencia/"
   },
   {
+   "id": "1253",
+   "judul_kajian": "MEMBACA AL-FATIHAH DAN AYAT ATAU SURAT",
+   "pengisi_kajian": "Ustadz Afdhallul Ziqri",
+   "nama_masjid": "Masjid Ash Shaff",
+   "kecamatan": "Pondok Aren",
+   "kota": "Kota Tangerang Selatan",
+   "tanggal": "2027-01-02",
+   "hari": "Sabtu",
+   "jam": "04:30",
+   "sumber": "ihrish.app",
+   "link_online": "https://ihrish.app/kajian/2027-01-02-afdhallul-ziqri-masjid-ash-shaff/"
+  },
+  {
    "id": "1245",
    "judul_kajian": "Syarah AL-ARBA'IN AN-NAWAWIYAH",
    "pengisi_kajian": "Ustadz Ahmad Ali Rozaq",
@@ -144,19 +157,6 @@
    "jam": "04:30",
    "sumber": "ihrish.app",
    "link_online": "https://ihrish.app/kajian/2027-01-02-ahmad-ali-rozaq-masjid-al-hasanah-bintaro/"
-  },
-  {
-   "id": "1236",
-   "judul_kajian": "Abu Dzar Al Ghifari #2",
-   "pengisi_kajian": "Ustadz Atori Husen",
-   "nama_masjid": "Masjid Al Amanah",
-   "kecamatan": "Sarua",
-   "kota": "Kota Tangerang Selatan",
-   "tanggal": "2027-01-02",
-   "hari": "Sabtu",
-   "jam": "04:30",
-   "sumber": "ihrish.app",
-   "link_online": "https://ihrish.app/kajian/2027-01-02-atori-husen-masjid-al-amanah/"
   },
   {
    "id": "1250",
@@ -198,6 +198,19 @@
    "link_online": "https://www.instagram.com/p/DhmPCHYKktR/"
   },
   {
+   "id": "1256",
+   "judul_kajian": "Kelas Bahasa Arab (Khusus Ikhwan)",
+   "pengisi_kajian": "Ustadz Agil Pradana",
+   "nama_masjid": "Masjid Jami Al Jihad",
+   "kecamatan": "Ciledug",
+   "kota": "Kota Tangerang",
+   "tanggal": "2027-01-02",
+   "hari": "Sabtu",
+   "jam": "05:00",
+   "sumber": "ihrish.app",
+   "link_online": "https://ihrish.app/kajian/2027-01-02-agil-pradana-masjid-jami-al-jihad/"
+  },
+  {
    "id": "1276",
    "judul_kajian": "10 PERKARA YANG MENYELAMATKAN BAG.7",
    "pengisi_kajian": "Ustadz Heykal Muhammad Anwar Zein",
@@ -224,19 +237,6 @@
    "link_online": "https://ihrish.app/kajian/2027-01-02-ibnu-awwaliansyah-masjid-al-ukhuwah/"
   },
   {
-   "id": "1256",
-   "judul_kajian": "Kelas Bahasa Arab (Khusus Ikhwan)",
-   "pengisi_kajian": "Ustadz Agil Pradana",
-   "nama_masjid": "Masjid Jami Al Jihad",
-   "kecamatan": "Ciledug",
-   "kota": "Kota Tangerang",
-   "tanggal": "2027-01-02",
-   "hari": "Sabtu",
-   "jam": "05:00",
-   "sumber": "ihrish.app",
-   "link_online": "https://ihrish.app/kajian/2027-01-02-agil-pradana-masjid-jami-al-jihad/"
-  },
-  {
    "id": "1132",
    "judul_kajian": "Berislam Yang Tangguh Bag. 2",
    "pengisi_kajian": "Ust Farid Ahmad Okbah, MA",
@@ -250,19 +250,6 @@
    "link_online": "https://www.instagram.com/p/DhpOCVupXTR/"
   },
   {
-   "id": "427",
-   "judul_kajian": "MT. Sabtu Pagi",
-   "pengisi_kajian": "",
-   "nama_masjid": "Masjid Agung Al Azhar (Ruang Kelas ABH)",
-   "kecamatan": "Kebayoran Baru",
-   "kota": "Jakarta Selatan",
-   "tanggal": "2027-01-02",
-   "hari": "Sabtu",
-   "jam": "08:00-10:00 WIB",
-   "sumber": "https://masjidagungalazhar.com",
-   "link_online": ""
-  },
-  {
    "id": "107",
    "judul_kajian": "MT. Sabtu Pagi (Ruang Kelas ABH)",
    "pengisi_kajian": "tidak ada info",
@@ -274,6 +261,19 @@
    "jam": "08:00-10:00 WIB",
    "sumber": "https://masjidagungalazhar.com/program/majelis-taklim-kajian-rutin-masjid-agung-al-azhar",
    "link_online": "tidak ada info"
+  },
+  {
+   "id": "427",
+   "judul_kajian": "MT. Sabtu Pagi",
+   "pengisi_kajian": "",
+   "nama_masjid": "Masjid Agung Al Azhar (Ruang Kelas ABH)",
+   "kecamatan": "Kebayoran Baru",
+   "kota": "Jakarta Selatan",
+   "tanggal": "2027-01-02",
+   "hari": "Sabtu",
+   "jam": "08:00-10:00 WIB",
+   "sumber": "https://masjidagungalazhar.com",
+   "link_online": ""
   },
   {
    "id": "1243",
@@ -328,19 +328,6 @@
    "link_online": ""
   },
   {
-   "id": "1275",
-   "judul_kajian": "Hukum-Hukum Khusus Wanita",
-   "pengisi_kajian": "Ustadz Abu Nabil Asriadi",
-   "nama_masjid": "Masjid Nur Ilahi",
-   "kecamatan": "Ciawi",
-   "kota": "Kabupaten Bogor",
-   "tanggal": "2027-01-02",
-   "hari": "Sabtu",
-   "jam": "09:00",
-   "sumber": "ihrish.app",
-   "link_online": "https://ihrish.app/kajian/2027-01-02-abu-nabil-asriadi-masjid-nur-ilahi/"
-  },
-  {
    "id": "1262",
    "judul_kajian": "Kitab Jinayat (6)",
    "pengisi_kajian": "Ustadz Haryanto Abdul Hadi",
@@ -354,6 +341,19 @@
    "link_online": "https://ihrish.app/kajian/2027-01-02-haryanto-abdul-hadi-masjid-imam-asy-syafi-i/"
   },
   {
+   "id": "1275",
+   "judul_kajian": "Hukum-Hukum Khusus Wanita",
+   "pengisi_kajian": "Ustadz Abu Nabil Asriadi",
+   "nama_masjid": "Masjid Nur Ilahi",
+   "kecamatan": "Ciawi",
+   "kota": "Kabupaten Bogor",
+   "tanggal": "2027-01-02",
+   "hari": "Sabtu",
+   "jam": "09:00",
+   "sumber": "ihrish.app",
+   "link_online": "https://ihrish.app/kajian/2027-01-02-abu-nabil-asriadi-masjid-nur-ilahi/"
+  },
+  {
    "id": "1274",
    "judul_kajian": "MENATA ULANG GAYA HIDUP 2027",
    "pengisi_kajian": "Ustadz Abdurrahman Dani",
@@ -365,6 +365,19 @@
    "jam": "09:00",
    "sumber": "ihrish.app",
    "link_online": "https://ihrish.app/kajian/2027-01-02-abdurrahman-dani-masjid-istiqomah-ikea-sentul-city/"
+  },
+  {
+   "id": "1582",
+   "judul_kajian": "Mukhtasar Minhajjul Qasidin",
+   "pengisi_kajian": "",
+   "nama_masjid": "Mukhtasar Minhajjul Qasidin — Ustadz Fadil Mulyono. Sabtu, 2 Januari 2027, 09.45 WIB. Masjid Ar Rahman Discovery Lumina, Tangerang Selatan.",
+   "kecamatan": "Pondok Aren",
+   "kota": "Kota Tangerang Selatan",
+   "tanggal": "2027-01-02",
+   "hari": "Sabtu",
+   "jam": "09:45",
+   "sumber": "ihrish.app",
+   "link_online": "https://ihrish.app/kajian/2027-01-02-fadil-mulyono-masjid-ar-rahman-discovery-lumina/"
   },
   {
    "id": "1148",
@@ -430,6 +443,19 @@
    "jam": "10.00 WIB - Selesai",
    "sumber": "https://t.me/jadwalkajianID/390744",
    "link_online": ""
+  },
+  {
+   "id": "1549",
+   "judul_kajian": "AL KABA'IR",
+   "pengisi_kajian": "",
+   "nama_masjid": "AL KABA'IR — Ustadz Abdul Hamid. Sabtu, 2 Januari 2027, sekitar 12.09 WIB, setelah salat Zuhur. Masjid Umar Bin Khaththab, Jakarta Pusat.",
+   "kecamatan": "Senen",
+   "kota": "Jakarta Pusat",
+   "tanggal": "2027-01-02",
+   "hari": "Sabtu",
+   "jam": "12:09",
+   "sumber": "ihrish.app",
+   "link_online": "https://ihrish.app/kajian/2027-01-02-abdul-hamid-masjid-umar-bin-khaththab/"
   },
   {
    "id": "1266",
@@ -536,6 +562,19 @@
    "link_online": ""
   },
   {
+   "id": "1550",
+   "judul_kajian": "Tawaqufan Majelis Rouhah",
+   "pengisi_kajian": "Al Habib Ahmad bin Novel bin Salim bin Jindan",
+   "nama_masjid": "Majelis Ta’lim Daarussalafie, Jl. Menteng Atas Selatan Gg. 8 RT. 006/05 No. 11 Jakarta Selatan",
+   "kecamatan": "",
+   "kota": "Jakarta Selatan",
+   "tanggal": "2027-01-02",
+   "hari": "Sabtu",
+   "jam": "16.45 WIB s/d Selesai",
+   "sumber": "https://majelis.info/event/tawaqufan-majelis-rouhah-al-habib-ahmad-bin-novel-bin-salim-bin-jindan-02-01-202/",
+   "link_online": ""
+  },
+  {
    "id": "1234",
    "judul_kajian": "Al-Bidayah Wan-Nihayah",
    "pengisi_kajian": "Ustadz Sofyan Thoha",
@@ -560,6 +599,32 @@
    "jam": "18:23",
    "sumber": "ihrish.app",
    "link_online": "https://ihrish.app/kajian/2027-01-02-sulam-mustareja-masjid-asy-syakirin-depok/"
+  },
+  {
+   "id": "1258",
+   "judul_kajian": "Nur Taqwa Wa Zhulumatil Maashi",
+   "pengisi_kajian": "Ustadz Umar Lathif",
+   "nama_masjid": "Masjid Nurul Iman Blok M",
+   "kecamatan": "Jakarta Selatan",
+   "kota": "Jakarta Selatan",
+   "tanggal": "2027-01-02",
+   "hari": "Sabtu",
+   "jam": "18:23",
+   "sumber": "ihrish.app",
+   "link_online": "https://ihrish.app/kajian/2027-01-02-umar-lathif-masjid-nurul-iman-blok-m/"
+  },
+  {
+   "id": "1227",
+   "judul_kajian": "Pembahasan Kitab Tauhid (Lanjutan)",
+   "pengisi_kajian": "Ustadz Muammar Attamimy",
+   "nama_masjid": "Masjid Raya Al Fatah",
+   "kecamatan": "Jakarta Timur",
+   "kota": "Jakarta Timur",
+   "tanggal": "2027-01-02",
+   "hari": "Sabtu",
+   "jam": "18:23",
+   "sumber": "ihrish.app",
+   "link_online": "https://ihrish.app/kajian/2027-01-02-muammar-attamimy-masjid-raya-al-fatah/"
   },
   {
    "id": "1226",
@@ -588,19 +653,6 @@
    "link_online": "https://ihrish.app/kajian/2027-01-02-emha-hasan-nasrullah-masjid-al-barkah-cileungsi/"
   },
   {
-   "id": "1227",
-   "judul_kajian": "Pembahasan Kitab Tauhid (Lanjutan)",
-   "pengisi_kajian": "Ustadz Muammar Attamimy",
-   "nama_masjid": "Masjid Raya Al Fatah",
-   "kecamatan": "Jakarta Timur",
-   "kota": "Jakarta Timur",
-   "tanggal": "2027-01-02",
-   "hari": "Sabtu",
-   "jam": "18:23",
-   "sumber": "ihrish.app",
-   "link_online": "https://ihrish.app/kajian/2027-01-02-muammar-attamimy-masjid-raya-al-fatah/"
-  },
-  {
    "id": "1228",
    "judul_kajian": "Riyadhus Shalihin Kitab Fadhilah Amal",
    "pengisi_kajian": "Ustadz Nizar Sa'ad Jabal",
@@ -612,6 +664,19 @@
    "jam": "18:23",
    "sumber": "ihrish.app",
    "link_online": "https://ihrish.app/kajian/2027-01-02-nizar-sa-ad-jabal-masjid-kubah-9-al-muhajirin/"
+  },
+  {
+   "id": "1578",
+   "judul_kajian": "Talbis Iblis kepada Pelaku Zuhud & Ahli Ibadah Part 2",
+   "pengisi_kajian": "",
+   "nama_masjid": "Talbis Iblis kepada Pelaku Zuhud & Ahli Ibadah Part 2 — Ustadz Rafael Afrianto. Sabtu, 2 Januari 2027, sekitar 18.23 WIB, setelah salat Maghrib. Masjid Al Mizan, Jakarta Timur.",
+   "kecamatan": "Jakarta Timur",
+   "kota": "Jakarta Timur",
+   "tanggal": "2027-01-02",
+   "hari": "Sabtu",
+   "jam": "18:23",
+   "sumber": "ihrish.app",
+   "link_online": "https://ihrish.app/kajian/2027-01-02-rafael-afrianto-masjid-al-mizan/"
   },
   {
    "id": "1273",
@@ -627,32 +692,6 @@
    "link_online": "https://ihrish.app/kajian/2027-01-02-abu-ya-la-hizbul-majid-masjid-muadz-bin-jabal/"
   },
   {
-   "id": "1258",
-   "judul_kajian": "Nur Taqwa Wa Zhulumatil Maashi",
-   "pengisi_kajian": "Ustadz Umar Lathif",
-   "nama_masjid": "Masjid Nurul Iman Blok M",
-   "kecamatan": "Jakarta Selatan",
-   "kota": "Jakarta Selatan",
-   "tanggal": "2027-01-02",
-   "hari": "Sabtu",
-   "jam": "18:23",
-   "sumber": "ihrish.app",
-   "link_online": "https://ihrish.app/kajian/2027-01-02-umar-lathif-masjid-nurul-iman-blok-m/"
-  },
-  {
-   "id": "1268",
-   "judul_kajian": "Hikmah Kematian Abu Thalib",
-   "pengisi_kajian": "Ustadz Haryanto",
-   "nama_masjid": "Masjid Raya Rahmatan Lil'alamin",
-   "kecamatan": "Tangerang",
-   "kota": "Kota Tangerang",
-   "tanggal": "2027-01-02",
-   "hari": "Sabtu",
-   "jam": "18:24",
-   "sumber": "ihrish.app",
-   "link_online": "https://ihrish.app/kajian/2027-01-02-haryanto-masjid-raya-rahmatan-lil-alamin/"
-  },
-  {
    "id": "1259",
    "judul_kajian": "Fikih Doa dan Dzikir",
    "pengisi_kajian": "Ustadz Abdul Barr Kaisinda",
@@ -664,58 +703,6 @@
    "jam": "18:24",
    "sumber": "ihrish.app",
    "link_online": "https://ihrish.app/kajian/2027-01-02-abdul-barr-kaisinda-masjid-al-hikmah-ddn-2/"
-  },
-  {
-   "id": "1269",
-   "judul_kajian": "Mendulang Faidah Seputar Bulan Sya'ban",
-   "pengisi_kajian": "Ustadz Sandi Abu Hudzaifah",
-   "nama_masjid": "Masjid Abu Bakar Ash Shiddiq Tangerang",
-   "kecamatan": "Ciledug",
-   "kota": "Kota Tangerang",
-   "tanggal": "2027-01-02",
-   "hari": "Sabtu",
-   "jam": "18:24",
-   "sumber": "ihrish.app",
-   "link_online": "https://ihrish.app/kajian/2027-01-02-sandi-abu-hudzaifah-masjid-abu-bakar-ash-shiddiq-tangerang/"
-  },
-  {
-   "id": "1270",
-   "judul_kajian": "Golongan Orang Yang Selamat",
-   "pengisi_kajian": "Ustadz Ishom Aini",
-   "nama_masjid": "Masjid Asy Syarifah Cibinong",
-   "kecamatan": "Cibinong",
-   "kota": "Kabupaten Bogor",
-   "tanggal": "2027-01-02",
-   "hari": "Sabtu",
-   "jam": "18:24",
-   "sumber": "ihrish.app",
-   "link_online": "https://ihrish.app/kajian/2027-01-02-ishom-aini-masjid-asy-syarifah-cibinong/"
-  },
-  {
-   "id": "1260",
-   "judul_kajian": "PENGHANCUR SELURUH AMAL",
-   "pengisi_kajian": "Ustadz Masykur Abu Mawaddah",
-   "nama_masjid": "Masjid Darussalam Kebayoran",
-   "kecamatan": "Jakarta Selatan",
-   "kota": "Jakarta Selatan",
-   "tanggal": "2027-01-02",
-   "hari": "Sabtu",
-   "jam": "18:24",
-   "sumber": "ihrish.app",
-   "link_online": "https://ihrish.app/kajian/2027-01-02-masykur-abu-mawaddah-masjid-darussalam-kebayoran/"
-  },
-  {
-   "id": "1240",
-   "judul_kajian": "Kitab Riyadhus Shalihin",
-   "pengisi_kajian": "Ustadz Chandra Abbas Doumoti",
-   "nama_masjid": "Masjid Al Ukhuwah",
-   "kecamatan": "BSD City",
-   "kota": "Kabupaten Tangerang",
-   "tanggal": "2027-01-02",
-   "hari": "Sabtu",
-   "jam": "18:24",
-   "sumber": "ihrish.app",
-   "link_online": "https://ihrish.app/kajian/2027-01-02-chandra-abbas-doumoti-masjid-al-ukhuwah/"
   },
   {
    "id": "1242",
@@ -731,6 +718,19 @@
    "link_online": "https://ihrish.app/kajian/2027-01-02-rizki-nasution-masjid-ash-shaff/"
   },
   {
+   "id": "1240",
+   "judul_kajian": "Kitab Riyadhus Shalihin",
+   "pengisi_kajian": "Ustadz Chandra Abbas Doumoti",
+   "nama_masjid": "Masjid Al Ukhuwah",
+   "kecamatan": "BSD City",
+   "kota": "Kabupaten Tangerang",
+   "tanggal": "2027-01-02",
+   "hari": "Sabtu",
+   "jam": "18:24",
+   "sumber": "ihrish.app",
+   "link_online": "https://ihrish.app/kajian/2027-01-02-chandra-abbas-doumoti-masjid-al-ukhuwah/"
+  },
+  {
    "id": "1238",
    "judul_kajian": "Biografi Abdullah bin Mas'ud Radhiyallahu 'Anhu",
    "pengisi_kajian": "Ustadz Muhammad Setiawan",
@@ -742,6 +742,32 @@
    "jam": "18:24",
    "sumber": "ihrish.app",
    "link_online": "https://ihrish.app/kajian/2027-01-02-muhammad-setiawan-masjid-al-adhim/"
+  },
+  {
+   "id": "1271",
+   "judul_kajian": "Tafsir As Sa'di",
+   "pengisi_kajian": "Ustadz Ja'far Shodiq",
+   "nama_masjid": "Masjid Al Jannah GCC",
+   "kecamatan": "Sukaraja",
+   "kota": "Kabupaten Bogor",
+   "tanggal": "2027-01-02",
+   "hari": "Sabtu",
+   "jam": "18:24",
+   "sumber": "ihrish.app",
+   "link_online": "https://ihrish.app/kajian/2027-01-02-ja-far-shodiq-masjid-al-jannah-gcc/"
+  },
+  {
+   "id": "1270",
+   "judul_kajian": "Golongan Orang Yang Selamat",
+   "pengisi_kajian": "Ustadz Ishom Aini",
+   "nama_masjid": "Masjid Asy Syarifah Cibinong",
+   "kecamatan": "Cibinong",
+   "kota": "Kabupaten Bogor",
+   "tanggal": "2027-01-02",
+   "hari": "Sabtu",
+   "jam": "18:24",
+   "sumber": "ihrish.app",
+   "link_online": "https://ihrish.app/kajian/2027-01-02-ishom-aini-masjid-asy-syarifah-cibinong/"
   },
   {
    "id": "1237",
@@ -757,17 +783,82 @@
    "link_online": "https://ihrish.app/kajian/2027-01-02-abu-zakariya-m-thamrin-masjid-al-muhajirin-wal-anshar/"
   },
   {
-   "id": "1271",
-   "judul_kajian": "Tafsir As Sa'di",
-   "pengisi_kajian": "Ustadz Ja'far Shodiq",
-   "nama_masjid": "Masjid Al Jannah GCC",
-   "kecamatan": "Sukaraja",
+   "id": "1579",
+   "judul_kajian": "Intisari Aqidah AHLUS SUNNAH Wal Jama'ah",
+   "pengisi_kajian": "",
+   "nama_masjid": "Intisari Aqidah AHLUS SUNNAH Wal Jama'ah — Ustadz Feri Abu Hasan. Sabtu, 2 Januari 2027, sekitar 18.24 WIB, setelah salat Maghrib. Masjid Nur Ilahi, Kabupaten Bogor.",
+   "kecamatan": "Ciawi",
    "kota": "Kabupaten Bogor",
    "tanggal": "2027-01-02",
    "hari": "Sabtu",
    "jam": "18:24",
    "sumber": "ihrish.app",
-   "link_online": "https://ihrish.app/kajian/2027-01-02-ja-far-shodiq-masjid-al-jannah-gcc/"
+   "link_online": "https://ihrish.app/kajian/2027-01-02-feri-abu-hasan-masjid-nur-ilahi/"
+  },
+  {
+   "id": "1268",
+   "judul_kajian": "Hikmah Kematian Abu Thalib",
+   "pengisi_kajian": "Ustadz Haryanto",
+   "nama_masjid": "Masjid Raya Rahmatan Lil'alamin",
+   "kecamatan": "Tangerang",
+   "kota": "Kota Tangerang",
+   "tanggal": "2027-01-02",
+   "hari": "Sabtu",
+   "jam": "18:24",
+   "sumber": "ihrish.app",
+   "link_online": "https://ihrish.app/kajian/2027-01-02-haryanto-masjid-raya-rahmatan-lil-alamin/"
+  },
+  {
+   "id": "1580",
+   "judul_kajian": "Kitab Al Kaba'ir lidz-Dzahabiy",
+   "pengisi_kajian": "",
+   "nama_masjid": "Kitab Al Kaba'ir lidz-Dzahabiy — Ustadz Amrullah Tekko. Sabtu, 2 Januari 2027, sekitar 18.24 WIB, setelah salat Maghrib. Masjid Ar-Riyadh, Kota Depok.",
+   "kecamatan": "Mekar Jaya",
+   "kota": "Kota Depok",
+   "tanggal": "2027-01-02",
+   "hari": "Sabtu",
+   "jam": "18:24",
+   "sumber": "ihrish.app",
+   "link_online": "https://ihrish.app/kajian/2027-01-02-amrullah-tekko-masjid-ar-riyadh/"
+  },
+  {
+   "id": "1260",
+   "judul_kajian": "PENGHANCUR SELURUH AMAL",
+   "pengisi_kajian": "Ustadz Masykur Abu Mawaddah",
+   "nama_masjid": "Masjid Darussalam Kebayoran",
+   "kecamatan": "Jakarta Selatan",
+   "kota": "Jakarta Selatan",
+   "tanggal": "2027-01-02",
+   "hari": "Sabtu",
+   "jam": "18:24",
+   "sumber": "ihrish.app",
+   "link_online": "https://ihrish.app/kajian/2027-01-02-masykur-abu-mawaddah-masjid-darussalam-kebayoran/"
+  },
+  {
+   "id": "1581",
+   "judul_kajian": "Kemuliaan Generasi Pembela Sunnah",
+   "pengisi_kajian": "",
+   "nama_masjid": "Kemuliaan Generasi Pembela Sunnah — Ustadz Yovin Abu Hammam. Sabtu, 2 Januari 2027, sekitar 18.24 WIB, setelah salat Maghrib. Masjid An Naba', Kota Tangerang.",
+   "kecamatan": "Pinang",
+   "kota": "Kota Tangerang",
+   "tanggal": "2027-01-02",
+   "hari": "Sabtu",
+   "jam": "18:24",
+   "sumber": "ihrish.app",
+   "link_online": "https://ihrish.app/kajian/2027-01-02-yovin-abu-hammam-masjid-an-naba/"
+  },
+  {
+   "id": "1269",
+   "judul_kajian": "Mendulang Faidah Seputar Bulan Sya'ban",
+   "pengisi_kajian": "Ustadz Sandi Abu Hudzaifah",
+   "nama_masjid": "Masjid Abu Bakar Ash Shiddiq Tangerang",
+   "kecamatan": "Ciledug",
+   "kota": "Kota Tangerang",
+   "tanggal": "2027-01-02",
+   "hari": "Sabtu",
+   "jam": "18:24",
+   "sumber": "ihrish.app",
+   "link_online": "https://ihrish.app/kajian/2027-01-02-sandi-abu-hudzaifah-masjid-abu-bakar-ash-shiddiq-tangerang/"
   },
   {
    "id": "1246",
@@ -796,6 +887,19 @@
    "link_online": "https://ihrish.app/kajian/2027-01-02-abdul-rohman-masjid-ar-rohman-serpong-garden-2/"
   },
   {
+   "id": "1552",
+   "judul_kajian": "Majelis Rutin Mingguan sekaligus Tasyakuran Majelis Ta’lim Nurul Ilmi",
+   "pengisi_kajian": "",
+   "nama_masjid": "Kediaman Bpk Adik Imam Santoso & Ibu Erning Susanti, Jl. Palbatu 6 RT 14/04, Menteng Dalam, Tebet, Jakarta Selatan",
+   "kecamatan": "",
+   "kota": "Jakarta Selatan",
+   "tanggal": "2027-01-02",
+   "hari": "Sabtu",
+   "jam": "19.30 WIB s/d Selesai",
+   "sumber": "https://majelis.info/event/tasyakuran-majelis-talim-nurul-ilmi-tebet-02-01-2027/",
+   "link_online": ""
+  },
+  {
    "id": "351",
    "judul_kajian": "Isra Mi’raj Nabi Muhammad SAW",
    "pengisi_kajian": "",
@@ -806,6 +910,19 @@
    "hari": "Sabtu",
    "jam": "20.00 WIB – Selesai",
    "sumber": "https://majelis.info/event/isra-miraj-majelis-talim-nurul-musthofa-jakarta-selatan-02-01-2027/",
+   "link_online": ""
+  },
+  {
+   "id": "1548",
+   "judul_kajian": "Isra Mi’raj Sekaligus Tawaqufan Ta’lim Malam Ahad Pertama",
+   "pengisi_kajian": "Al Habib Hanif bin Abdurrahman Al Atthos",
+   "nama_masjid": "Masjid Kramat Kampung Bandan, Jl. Lodan Raya No. 99 RT. 08/02 Ancol Kec. Pademangan, Jakarta Utara",
+   "kecamatan": "",
+   "kota": "Jakarta Utara",
+   "tanggal": "2027-01-02",
+   "hari": "Sabtu",
+   "jam": "20.00 WIB s.d Selesai",
+   "sumber": "https://majelis.info/event/isra-miraj-tawaqufan-masjid-kramat-kampung-bandan-02-01-2027/",
    "link_online": ""
   },
   {
@@ -835,6 +952,32 @@
    "link_online": ""
   },
   {
+   "id": "1551",
+   "judul_kajian": "Majlis Ta’lim Ratibul Haddad wa Asmaul Husna",
+   "pengisi_kajian": "",
+   "nama_masjid": "Kp. Pulo RT 001/035, Desa Sumberjaya, Kec. Tambun Selatan, Kab. Bekasi",
+   "kecamatan": "",
+   "kota": "Kota Bekasi",
+   "tanggal": "2027-01-02",
+   "hari": "Sabtu",
+   "jam": "Ba’da Isya s/d Selesai",
+   "sumber": "https://majelis.info/event/majlis-talim-ratibul-haddad-wa-asmaul-husna-tambun-selatan-02-01-2027-02-01-2027/",
+   "link_online": ""
+  },
+  {
+   "id": "304",
+   "judul_kajian": "Kitab Fiqih Muyassar",
+   "pengisi_kajian": "Ustadz Abu Bakar Al Akhdhory, Lc, M.Pd",
+   "nama_masjid": "Masjid Al Jannah GCC",
+   "kecamatan": "tidak ada info",
+   "kota": "Kabupaten Bogor",
+   "tanggal": "2027-01-02",
+   "hari": "Sabtu",
+   "jam": "Ba'da Maghrib",
+   "sumber": "https://kajiansunnah.info/kajian/kitab-fiqih-muyassar-ustadz-abu-bakar-al-akhdhory-lc-m-pd-3/",
+   "link_online": "tidak ada info"
+  },
+  {
    "id": "1033",
    "judul_kajian": "Terorisme Bukan Dari Islam",
    "pengisi_kajian": "Al Ustadz Abu Hamzah Yusuf",
@@ -861,42 +1004,29 @@
    "link_online": ""
   },
   {
-   "id": "304",
-   "judul_kajian": "Kitab Fiqih Muyassar",
-   "pengisi_kajian": "Ustadz Abu Bakar Al Akhdhory, Lc, M.Pd",
-   "nama_masjid": "Masjid Al Jannah GCC",
-   "kecamatan": "tidak ada info",
-   "kota": "Kabupaten Bogor",
-   "tanggal": "2027-01-02",
-   "hari": "Sabtu",
-   "jam": "Ba'da Maghrib",
-   "sumber": "https://kajiansunnah.info/kajian/kitab-fiqih-muyassar-ustadz-abu-bakar-al-akhdhory-lc-m-pd-3/",
-   "link_online": "tidak ada info"
-  },
-  {
-   "id": "1008",
-   "judul_kajian": "Kelas Bahasa Arab (Khusus Akhwat)",
-   "pengisi_kajian": "Ustadzah Ummu Zafeer, B.A.",
-   "nama_masjid": "Masjid Al Jihad Paninggilin Utara",
-   "kecamatan": "",
-   "kota": "Kota Tangerang",
+   "id": "873",
+   "judul_kajian": "Ensiklopedi Kesalahan Dalam Shalat",
+   "pengisi_kajian": "Ustadz Ahmad Kamil, Lc.",
+   "nama_masjid": "Masjid Nurul Falah Meruya Utara",
+   "kecamatan": "Kembangan",
+   "kota": "Jakarta Barat",
    "tanggal": "2027-01-02",
    "hari": "Sabtu",
    "jam": "Ba'Da Maghrib - Selesai",
-   "sumber": "https://kajiansunnah.info/kajian/kelas-bahasa-arab-khusus-akhwat-ustadzah-ummu-zafeer-b-a/",
+   "sumber": "https://kajiansunnah.info/kajian/ensiklopedi-kesalahan-dalam-shalat-ustadz-ahmad-kamil-lc/",
    "link_online": ""
   },
   {
-   "id": "1007",
-   "judul_kajian": "Shiroh Nabawiyah",
-   "pengisi_kajian": "Ustadz Rijalul Huda, M.Pd.i",
-   "nama_masjid": "Masjid Al Jihad Paninggilin Utara",
+   "id": "951",
+   "judul_kajian": "Pola Beragama yang Lurus",
+   "pengisi_kajian": "Ustadz Abu Thohir Jones Vendra, Lc., M.A.",
+   "nama_masjid": "Masjid Al Nasmar",
    "kecamatan": "",
-   "kota": "Kota Tangerang",
+   "kota": "Kota Tangerang Selatan",
    "tanggal": "2027-01-02",
    "hari": "Sabtu",
    "jam": "Ba'Da Maghrib - Selesai",
-   "sumber": "https://kajiansunnah.info/kajian/shiroh-nabawiyah-ustadz-rijalul-huda-m-pd-i/",
+   "sumber": "https://kajiansunnah.info/kajian/pola-beragama-yang-lurus-ustadz-abu-thohir-jones-vendra-lc-m-a/",
    "link_online": ""
   },
   {
@@ -913,16 +1043,16 @@
    "link_online": ""
   },
   {
-   "id": "1145",
-   "judul_kajian": "Ada Apa Dengan Bulan Haram?",
-   "pengisi_kajian": "Ustadz Derma Permana, Lc Hafizhahullah",
-   "nama_masjid": "Masjid Al Ahdhar Green Park Residence",
-   "kecamatan": "Pd. Melati",
-   "kota": "Kota Bekasi",
+   "id": "1042",
+   "judul_kajian": "Keutamaan Seseorang Yang Menanggung Hidup 3 Saudarinya",
+   "pengisi_kajian": "Ustadz Muhammad Yahya, Lc.",
+   "nama_masjid": "Masjid Nurul Iman Blok M Square",
+   "kecamatan": "Kby. Baru",
+   "kota": "Jakarta Selatan",
    "tanggal": "2027-01-02",
    "hari": "Sabtu",
    "jam": "Ba'Da Maghrib - Selesai",
-   "sumber": "https://kajiansunnah.info/kajian/ada-apa-dengan-bulan-haram-ustadz-derma-permana-lc-hafizhahullah/",
+   "sumber": "https://kajiansunnah.info/kajian/keutamaan-seseorang-yang-menanggung-hidup-3-saudarinya-ustadz-muhammad-yahya-lc/",
    "link_online": ""
   },
   {
@@ -952,6 +1082,32 @@
    "link_online": ""
   },
   {
+   "id": "1010",
+   "judul_kajian": "Kitab Nur Taqwa Wa Zhulumatil Maashi karya Syaikh Ali Al-Qahtani",
+   "pengisi_kajian": "Ustadz Umar Lathif",
+   "nama_masjid": "Masjid Nurul Iman Blok M Square",
+   "kecamatan": "Kby. Baru",
+   "kota": "Jakarta Selatan",
+   "tanggal": "2027-01-02",
+   "hari": "Sabtu",
+   "jam": "Ba'Da Maghrib - Selesai",
+   "sumber": "https://kajiansunnah.info/kajian/kitab-nur-taqwa-wa-zhulumatil-maashi-karya-syaikh-ali-al-qahtani-ustadz-umar-lathif/",
+   "link_online": ""
+  },
+  {
+   "id": "871",
+   "judul_kajian": "Kitab Al Qoulul Mufid 'ala Kitabit Tauhid - Pembahasan: Bab (Dalil-dalil) yang membahas tentang jampi-jampi dan jimat",
+   "pengisi_kajian": "Ustadz Mahfudz Umri, Lc.",
+   "nama_masjid": "Masjid Riyadhus Shalihin Pedurenan",
+   "kecamatan": "Mustika Jaya",
+   "kota": "Kota Bekasi",
+   "tanggal": "2027-01-02",
+   "hari": "Sabtu",
+   "jam": "Ba'Da Maghrib - Selesai",
+   "sumber": "https://kajiansunnah.info/kajian/kitab-al-qoulul-mufid-ala-kitabit-tauhid-pembahasan-bab-dalil-dalil-yang-membahas-tentang-jampi-jampi-dan-jimat-ustadz-mahfudz-umri-lc/",
+   "link_online": ""
+  },
+  {
    "id": "952",
    "judul_kajian": "Minhajul Qashidin",
    "pengisi_kajian": "Ustadz Zaid Susanto, Lc.",
@@ -965,42 +1121,29 @@
    "link_online": ""
   },
   {
-   "id": "951",
-   "judul_kajian": "Pola Beragama yang Lurus",
-   "pengisi_kajian": "Ustadz Abu Thohir Jones Vendra, Lc., M.A.",
-   "nama_masjid": "Masjid Al Nasmar",
+   "id": "1145",
+   "judul_kajian": "Ada Apa Dengan Bulan Haram?",
+   "pengisi_kajian": "Ustadz Derma Permana, Lc Hafizhahullah",
+   "nama_masjid": "Masjid Al Ahdhar Green Park Residence",
+   "kecamatan": "Pd. Melati",
+   "kota": "Kota Bekasi",
+   "tanggal": "2027-01-02",
+   "hari": "Sabtu",
+   "jam": "Ba'Da Maghrib - Selesai",
+   "sumber": "https://kajiansunnah.info/kajian/ada-apa-dengan-bulan-haram-ustadz-derma-permana-lc-hafizhahullah/",
+   "link_online": ""
+  },
+  {
+   "id": "1008",
+   "judul_kajian": "Kelas Bahasa Arab (Khusus Akhwat)",
+   "pengisi_kajian": "Ustadzah Ummu Zafeer, B.A.",
+   "nama_masjid": "Masjid Al Jihad Paninggilin Utara",
    "kecamatan": "",
-   "kota": "Kota Tangerang Selatan",
+   "kota": "Kota Tangerang",
    "tanggal": "2027-01-02",
    "hari": "Sabtu",
    "jam": "Ba'Da Maghrib - Selesai",
-   "sumber": "https://kajiansunnah.info/kajian/pola-beragama-yang-lurus-ustadz-abu-thohir-jones-vendra-lc-m-a/",
-   "link_online": ""
-  },
-  {
-   "id": "1042",
-   "judul_kajian": "Keutamaan Seseorang Yang Menanggung Hidup 3 Saudarinya",
-   "pengisi_kajian": "Ustadz Muhammad Yahya, Lc.",
-   "nama_masjid": "Masjid Nurul Iman Blok M Square",
-   "kecamatan": "Kby. Baru",
-   "kota": "Jakarta Selatan",
-   "tanggal": "2027-01-02",
-   "hari": "Sabtu",
-   "jam": "Ba'Da Maghrib - Selesai",
-   "sumber": "https://kajiansunnah.info/kajian/keutamaan-seseorang-yang-menanggung-hidup-3-saudarinya-ustadz-muhammad-yahya-lc/",
-   "link_online": ""
-  },
-  {
-   "id": "1010",
-   "judul_kajian": "Kitab Nur Taqwa Wa Zhulumatil Maashi karya Syaikh Ali Al-Qahtani",
-   "pengisi_kajian": "Ustadz Umar Lathif",
-   "nama_masjid": "Masjid Nurul Iman Blok M Square",
-   "kecamatan": "Kby. Baru",
-   "kota": "Jakarta Selatan",
-   "tanggal": "2027-01-02",
-   "hari": "Sabtu",
-   "jam": "Ba'Da Maghrib - Selesai",
-   "sumber": "https://kajiansunnah.info/kajian/kitab-nur-taqwa-wa-zhulumatil-maashi-karya-syaikh-ali-al-qahtani-ustadz-umar-lathif/",
+   "sumber": "https://kajiansunnah.info/kajian/kelas-bahasa-arab-khusus-akhwat-ustadzah-ummu-zafeer-b-a/",
    "link_online": ""
   },
   {
@@ -1040,6 +1183,19 @@
    "hari": "Sabtu",
    "jam": "Ba'Da Maghrib - Selesai",
    "sumber": "https://kajiansunnah.info/kajian/kitab-fikih-doa-dan-dzikir-pertemuan-ke-29-ustadz-abdul-barr-kaisinda/",
+   "link_online": ""
+  },
+  {
+   "id": "1007",
+   "judul_kajian": "Shiroh Nabawiyah",
+   "pengisi_kajian": "Ustadz Rijalul Huda, M.Pd.i",
+   "nama_masjid": "Masjid Al Jihad Paninggilin Utara",
+   "kecamatan": "",
+   "kota": "Kota Tangerang",
+   "tanggal": "2027-01-02",
+   "hari": "Sabtu",
+   "jam": "Ba'Da Maghrib - Selesai",
+   "sumber": "https://kajiansunnah.info/kajian/shiroh-nabawiyah-ustadz-rijalul-huda-m-pd-i/",
    "link_online": ""
   },
   {
@@ -1095,32 +1251,6 @@
    "link_online": ""
   },
   {
-   "id": "871",
-   "judul_kajian": "Kitab Al Qoulul Mufid 'ala Kitabit Tauhid - Pembahasan: Bab (Dalil-dalil) yang membahas tentang jampi-jampi dan jimat",
-   "pengisi_kajian": "Ustadz Mahfudz Umri, Lc.",
-   "nama_masjid": "Masjid Riyadhus Shalihin Pedurenan",
-   "kecamatan": "Mustika Jaya",
-   "kota": "Kota Bekasi",
-   "tanggal": "2027-01-02",
-   "hari": "Sabtu",
-   "jam": "Ba'Da Maghrib - Selesai",
-   "sumber": "https://kajiansunnah.info/kajian/kitab-al-qoulul-mufid-ala-kitabit-tauhid-pembahasan-bab-dalil-dalil-yang-membahas-tentang-jampi-jampi-dan-jimat-ustadz-mahfudz-umri-lc/",
-   "link_online": ""
-  },
-  {
-   "id": "873",
-   "judul_kajian": "Ensiklopedi Kesalahan Dalam Shalat",
-   "pengisi_kajian": "Ustadz Ahmad Kamil, Lc.",
-   "nama_masjid": "Masjid Nurul Falah Meruya Utara",
-   "kecamatan": "Kembangan",
-   "kota": "Jakarta Barat",
-   "tanggal": "2027-01-02",
-   "hari": "Sabtu",
-   "jam": "Ba'Da Maghrib - Selesai",
-   "sumber": "https://kajiansunnah.info/kajian/ensiklopedi-kesalahan-dalam-shalat-ustadz-ahmad-kamil-lc/",
-   "link_online": ""
-  },
-  {
    "id": "1136",
    "judul_kajian": "Kitab Tanbihul Ghafilin",
    "pengisi_kajian": "Ust. Muhammad Taslim, MA",
@@ -1160,19 +1290,6 @@
    "link_online": ""
   },
   {
-   "id": "1061",
-   "judul_kajian": "Al Ubudiyah (Penghambaan Diri)",
-   "pengisi_kajian": "Ust. Dr. Emha Hasan Nasrullah, M.A",
-   "nama_masjid": "Masjid Al Ikhlas Dukuh Bima",
-   "kecamatan": "Tambun Selatan",
-   "kota": "Kabupaten Bekasi",
-   "tanggal": "2027-01-02",
-   "hari": "Sabtu",
-   "jam": "Ba'da Subuh - Selesai",
-   "sumber": "https://t.me/jadwalkajianID/390995",
-   "link_online": ""
-  },
-  {
    "id": "1034",
    "judul_kajian": "Ilmu Membuatmu Berkelas",
    "pengisi_kajian": "Al-Ustadz Abu Hamzah Yusuf Al-Atsary",
@@ -1186,94 +1303,16 @@
    "link_online": ""
   },
   {
-   "id": "1009",
-   "judul_kajian": "Lembaran dari Kisah Kehidupan Seorang Mualaf",
-   "pengisi_kajian": "Ustadz Ahmad Van Der Pool, Lc., M.A.",
-   "nama_masjid": "Masjid Al Hikmah DDN 2",
-   "kecamatan": "",
-   "kota": "Jakarta Selatan",
-   "tanggal": "2027-01-02",
-   "hari": "Sabtu",
-   "jam": "Ba'Da Subuh - Selesai",
-   "sumber": "https://kajiansunnah.info/kajian/lembaran-dari-kisah-kehidupan-seorang-mualaf-ustadz-ahmad-van-der-pool-lc-m-a/",
-   "link_online": ""
-  },
-  {
-   "id": "953",
-   "judul_kajian": "Ringkasan Fiqih Puasa Ramadhan",
-   "pengisi_kajian": "Ustadz Abdullah Syaroni",
-   "nama_masjid": "Masjid Raudhatul Hakim Villa Serpong",
-   "kecamatan": "Serpong Utara",
-   "kota": "Kota Tangerang Selatan",
-   "tanggal": "2027-01-02",
-   "hari": "Sabtu",
-   "jam": "Ba'Da Subuh - Selesai",
-   "sumber": "https://kajiansunnah.info/kajian/ringkasan-fiqih-puasa-ramadhan-ustadz-abdullah-syaroni/",
-   "link_online": ""
-  },
-  {
-   "id": "1152",
-   "judul_kajian": "Sirah Nabawiyah: Kisah Dakwah Thaif",
-   "pengisi_kajian": "Ustadz. Abu Ya'la Hizbul Madjid",
-   "nama_masjid": "Masjid At Taubah De Sanctuary Jatimakmur",
-   "kecamatan": "Pd. Gede",
-   "kota": "Kota Bekasi",
-   "tanggal": "2027-01-02",
-   "hari": "Sabtu",
-   "jam": "Ba'Da Subuh - Selesai",
-   "sumber": "https://kajiansunnah.info/kajian/sirah-nabawiyah-kisah-dakwah-thaif-ustadz-abu-yala-hizbul-madjid/",
-   "link_online": ""
-  },
-  {
-   "id": "1149",
-   "judul_kajian": "Tafsir Surat At-Takwir (Tafsir Juz 'Amma)",
-   "pengisi_kajian": "Ustadz Irfan Halim, Lc., M.H.",
-   "nama_masjid": "Masjid Al-Ikhlas",
-   "kecamatan": "Cikarang Pusat",
+   "id": "1061",
+   "judul_kajian": "Al Ubudiyah (Penghambaan Diri)",
+   "pengisi_kajian": "Ust. Dr. Emha Hasan Nasrullah, M.A",
+   "nama_masjid": "Masjid Al Ikhlas Dukuh Bima",
+   "kecamatan": "Tambun Selatan",
    "kota": "Kabupaten Bekasi",
    "tanggal": "2027-01-02",
    "hari": "Sabtu",
-   "jam": "Ba'Da Subuh - Selesai",
-   "sumber": "https://kajiansunnah.info/kajian/tafsir-surat-at-takwir-tafsir-juz-amma-ustadz-irfan-halim-lc-m-h/",
-   "link_online": ""
-  },
-  {
-   "id": "1146",
-   "judul_kajian": "Syarah Kitab Tauhid Al Qoulul Mufid (karya Muhammad bin Shalih al-Utsaimin)",
-   "pengisi_kajian": "Ustadz Muhammad Shoim LC",
-   "nama_masjid": "Masjid Ar Risalah Pejuang",
-   "kecamatan": "",
-   "kota": "Kota Bekasi",
-   "tanggal": "2027-01-02",
-   "hari": "Sabtu",
-   "jam": "Ba'Da Subuh - Selesai",
-   "sumber": "https://kajiansunnah.info/kajian/syarah-kitab-tauhid-al-qoulul-mufid-karya-muhammad-bin-shalih-al-utsaimin-ustadz-muhammad-shoim-lc-4/",
-   "link_online": ""
-  },
-  {
-   "id": "860",
-   "judul_kajian": "Kitab Al-Aqidah Al-Wasithiyah",
-   "pengisi_kajian": "Ustadz Syujan Ridho Siregar, Lc., M.Pd.",
-   "nama_masjid": "Masjid Jami' Al-Iman Narogong",
-   "kecamatan": "Rawalumbu",
-   "kota": "Kota Bekasi",
-   "tanggal": "2027-01-02",
-   "hari": "Sabtu",
-   "jam": "Ba'Da Subuh - Selesai",
-   "sumber": "https://kajiansunnah.info/kajian/kitab-al-aqidah-al-wasithiyah-ustadz-syujan-ridho-siregar-lc-m-pd/",
-   "link_online": ""
-  },
-  {
-   "id": "870",
-   "judul_kajian": "Mukhtashar Zaadul Ma'ad",
-   "pengisi_kajian": "Ustadz Ali Basuki, Lc.",
-   "nama_masjid": "Masjid Al Muhajirin Wal Anshar",
-   "kecamatan": "Limo",
-   "kota": "Kota Depok",
-   "tanggal": "2027-01-02",
-   "hari": "Sabtu",
-   "jam": "Ba'Da Subuh - Selesai",
-   "sumber": "https://kajiansunnah.info/kajian/mukhtashar-zaadul-maad-ustadz-ali-basuki-lc/",
+   "jam": "Ba'da Subuh - Selesai",
+   "sumber": "https://t.me/jadwalkajianID/390995",
    "link_online": ""
   },
   {
@@ -1287,6 +1326,19 @@
    "hari": "Sabtu",
    "jam": "Ba'Da Subuh - Selesai",
    "sumber": "https://kajiansunnah.info/kajian/prinsip-aqidah-ahlussunnah-wal-jamaah-ustadz-sulam-mustareja-2/",
+   "link_online": ""
+  },
+  {
+   "id": "1146",
+   "judul_kajian": "Syarah Kitab Tauhid Al Qoulul Mufid (karya Muhammad bin Shalih al-Utsaimin)",
+   "pengisi_kajian": "Ustadz Muhammad Shoim LC",
+   "nama_masjid": "Masjid Ar Risalah Pejuang",
+   "kecamatan": "",
+   "kota": "Kota Bekasi",
+   "tanggal": "2027-01-02",
+   "hari": "Sabtu",
+   "jam": "Ba'Da Subuh - Selesai",
+   "sumber": "https://kajiansunnah.info/kajian/syarah-kitab-tauhid-al-qoulul-mufid-karya-muhammad-bin-shalih-al-utsaimin-ustadz-muhammad-shoim-lc-4/",
    "link_online": ""
   },
   {
@@ -1316,6 +1368,84 @@
    "link_online": ""
   },
   {
+   "id": "870",
+   "judul_kajian": "Mukhtashar Zaadul Ma'ad",
+   "pengisi_kajian": "Ustadz Ali Basuki, Lc.",
+   "nama_masjid": "Masjid Al Muhajirin Wal Anshar",
+   "kecamatan": "Limo",
+   "kota": "Kota Depok",
+   "tanggal": "2027-01-02",
+   "hari": "Sabtu",
+   "jam": "Ba'Da Subuh - Selesai",
+   "sumber": "https://kajiansunnah.info/kajian/mukhtashar-zaadul-maad-ustadz-ali-basuki-lc/",
+   "link_online": ""
+  },
+  {
+   "id": "860",
+   "judul_kajian": "Kitab Al-Aqidah Al-Wasithiyah",
+   "pengisi_kajian": "Ustadz Syujan Ridho Siregar, Lc., M.Pd.",
+   "nama_masjid": "Masjid Jami' Al-Iman Narogong",
+   "kecamatan": "Rawalumbu",
+   "kota": "Kota Bekasi",
+   "tanggal": "2027-01-02",
+   "hari": "Sabtu",
+   "jam": "Ba'Da Subuh - Selesai",
+   "sumber": "https://kajiansunnah.info/kajian/kitab-al-aqidah-al-wasithiyah-ustadz-syujan-ridho-siregar-lc-m-pd/",
+   "link_online": ""
+  },
+  {
+   "id": "953",
+   "judul_kajian": "Ringkasan Fiqih Puasa Ramadhan",
+   "pengisi_kajian": "Ustadz Abdullah Syaroni",
+   "nama_masjid": "Masjid Raudhatul Hakim Villa Serpong",
+   "kecamatan": "Serpong Utara",
+   "kota": "Kota Tangerang Selatan",
+   "tanggal": "2027-01-02",
+   "hari": "Sabtu",
+   "jam": "Ba'Da Subuh - Selesai",
+   "sumber": "https://kajiansunnah.info/kajian/ringkasan-fiqih-puasa-ramadhan-ustadz-abdullah-syaroni/",
+   "link_online": ""
+  },
+  {
+   "id": "1009",
+   "judul_kajian": "Lembaran dari Kisah Kehidupan Seorang Mualaf",
+   "pengisi_kajian": "Ustadz Ahmad Van Der Pool, Lc., M.A.",
+   "nama_masjid": "Masjid Al Hikmah DDN 2",
+   "kecamatan": "",
+   "kota": "Jakarta Selatan",
+   "tanggal": "2027-01-02",
+   "hari": "Sabtu",
+   "jam": "Ba'Da Subuh - Selesai",
+   "sumber": "https://kajiansunnah.info/kajian/lembaran-dari-kisah-kehidupan-seorang-mualaf-ustadz-ahmad-van-der-pool-lc-m-a/",
+   "link_online": ""
+  },
+  {
+   "id": "1152",
+   "judul_kajian": "Sirah Nabawiyah: Kisah Dakwah Thaif",
+   "pengisi_kajian": "Ustadz. Abu Ya'la Hizbul Madjid",
+   "nama_masjid": "Masjid At Taubah De Sanctuary Jatimakmur",
+   "kecamatan": "Pd. Gede",
+   "kota": "Kota Bekasi",
+   "tanggal": "2027-01-02",
+   "hari": "Sabtu",
+   "jam": "Ba'Da Subuh - Selesai",
+   "sumber": "https://kajiansunnah.info/kajian/sirah-nabawiyah-kisah-dakwah-thaif-ustadz-abu-yala-hizbul-madjid/",
+   "link_online": ""
+  },
+  {
+   "id": "1149",
+   "judul_kajian": "Tafsir Surat At-Takwir (Tafsir Juz 'Amma)",
+   "pengisi_kajian": "Ustadz Irfan Halim, Lc., M.H.",
+   "nama_masjid": "Masjid Al-Ikhlas",
+   "kecamatan": "Cikarang Pusat",
+   "kota": "Kabupaten Bekasi",
+   "tanggal": "2027-01-02",
+   "hari": "Sabtu",
+   "jam": "Ba'Da Subuh - Selesai",
+   "sumber": "https://kajiansunnah.info/kajian/tafsir-surat-at-takwir-tafsir-juz-amma-ustadz-irfan-halim-lc-m-h/",
+   "link_online": ""
+  },
+  {
    "id": "1046",
    "judul_kajian": "Majelis Subuh",
    "pengisi_kajian": "Habib husen bin ja’far Alhadad",
@@ -1342,6 +1472,58 @@
    "link_online": ""
   },
   {
+   "id": "1589",
+   "judul_kajian": "Pertemuan Ke-1 Qudum Syahri Ramadhan",
+   "pengisi_kajian": "Al-Ustadz Abu Irbadh Abdul Malik",
+   "nama_masjid": "Masjid Al-I'tisham",
+   "kecamatan": "Tanah Abang",
+   "kota": "Jakarta Pusat",
+   "tanggal": "2027-01-02",
+   "hari": "Sabtu",
+   "jam": "",
+   "sumber": "https://t.me/salafyjabodetabek_karawang/2504",
+   "link_online": ""
+  },
+  {
+   "id": "1633",
+   "judul_kajian": "Talim Rutinan",
+   "pengisi_kajian": "Al Habib Zaky bin Abdurrahman Alaydrus",
+   "nama_masjid": "Aula Majelis Rudhatul Asyiqin (Kediaman Ncang Apoy), Jl. Telkom No.81, Harjamukti, Cimanggis, Depok, Jawa Barat",
+   "kecamatan": "",
+   "kota": "Kota Depok",
+   "tanggal": "2027-01-02",
+   "hari": "Sabtu",
+   "jam": "",
+   "sumber": "https://majelis.info/event/talim-rutinan-al-habib-zaky-bin-abdurrahman-alaydrus-depok-02-01-2027/",
+   "link_online": ""
+  },
+  {
+   "id": "1590",
+   "judul_kajian": "Pertemuan Ke-9 Mengenal Nabi Shallallahu Alaihi Wasallam Lebih Dekat",
+   "pengisi_kajian": "Al-Ustadz Abu Hamzah Yusuf",
+   "nama_masjid": "Masjid Al-I'tisham",
+   "kecamatan": "Tanah Abang",
+   "kota": "Jakarta Pusat",
+   "tanggal": "2027-01-02",
+   "hari": "Sabtu",
+   "jam": "",
+   "sumber": "https://t.me/salafyjabodetabek_karawang/2505",
+   "link_online": ""
+  },
+  {
+   "id": "1554",
+   "judul_kajian": "Peringatan Isra Mi’raj Masjid Assaadah Poltangan",
+   "pengisi_kajian": "Dr. Al Habib Hanif bin Abdurrahman Alatas, Lc., MA dan KH. Drs. Munawwir Aselih, MA",
+   "nama_masjid": "Masjid Assaadah Poltangan, Jl. Poltangan Raya, Tanjung Barat, Jagakarsa, Jakarta Selatan",
+   "kecamatan": "",
+   "kota": "Jakarta Selatan",
+   "tanggal": "2027-01-03",
+   "hari": "Ahad",
+   "jam": "03.30 WIB hingga selesai",
+   "sumber": "https://majelis.info/event/peringatan-isra-miraj-masjid-assaadah-poltangan-03-01-2027/",
+   "link_online": ""
+  },
+  {
    "id": "1307",
    "judul_kajian": "Kitab Al Kabair",
    "pengisi_kajian": "Ustadz Ali Hasan Bawazier",
@@ -1353,6 +1535,19 @@
    "jam": "04:29",
    "sumber": "ihrish.app",
    "link_online": "https://ihrish.app/kajian/2027-01-03-ali-hasan-bawazier-masjid-baiturrahman-mrc/"
+  },
+  {
+   "id": "1583",
+   "judul_kajian": "Perkara Yang Banyak Ditanyakan Sahabat",
+   "pengisi_kajian": "",
+   "nama_masjid": "Perkara Yang Banyak Ditanyakan Sahabat — Ustadz Abu Ayman Sila. Minggu, 3 Januari 2027, sekitar 04.29 WIB, setelah salat Subuh. Masjid Al Ahdhar, Kota Bekasi.",
+   "kecamatan": "Jatimekar",
+   "kota": "Kota Bekasi",
+   "tanggal": "2027-01-03",
+   "hari": "Ahad",
+   "jam": "04:29",
+   "sumber": "ihrish.app",
+   "link_online": "https://ihrish.app/kajian/2027-01-03-abu-ayman-sila-masjid-al-ahdhar/"
   },
   {
    "id": "1316",
@@ -1368,19 +1563,6 @@
    "link_online": "https://ihrish.app/kajian/2027-01-03-erwandi-tarmizi-masjid-muadz-bin-jabal/"
   },
   {
-   "id": "1317",
-   "judul_kajian": "SHOLATUL MUKMIN",
-   "pengisi_kajian": "Ustadz Ishom Aini",
-   "nama_masjid": "Masjid Ad Daulah Cibinong",
-   "kecamatan": "Cibinong",
-   "kota": "Kabupaten Bogor",
-   "tanggal": "2027-01-03",
-   "hari": "Ahad",
-   "jam": "04:30",
-   "sumber": "ihrish.app",
-   "link_online": "https://ihrish.app/kajian/2027-01-03-ishom-aini-masjid-ad-daulah-cibinong/"
-  },
-  {
    "id": "1319",
    "judul_kajian": "Kitabut Tauhid",
    "pengisi_kajian": "Ustadz Ruslan Nurhadi",
@@ -1392,45 +1574,6 @@
    "jam": "04:30",
    "sumber": "ihrish.app",
    "link_online": "https://ihrish.app/kajian/2027-01-03-ruslan-nurhadi-masjid-al-ikhlas-nirwana-2/"
-  },
-  {
-   "id": "1318",
-   "judul_kajian": "Riyadhush Shalihin",
-   "pengisi_kajian": "Ustadz Shoffan Nizhomi",
-   "nama_masjid": "Masjid Al Jannah GCC",
-   "kecamatan": "Sukaraja",
-   "kota": "Kabupaten Bogor",
-   "tanggal": "2027-01-03",
-   "hari": "Ahad",
-   "jam": "04:30",
-   "sumber": "ihrish.app",
-   "link_online": "https://ihrish.app/kajian/2027-01-03-shoffan-nizhomi-masjid-al-jannah-gcc/"
-  },
-  {
-   "id": "1285",
-   "judul_kajian": "Kaidah Kaidah dalam Bertauhid",
-   "pengisi_kajian": "Ustadz Abu Faris Yudi Kurnia",
-   "nama_masjid": "Masjid Al Hikmah DDN 2",
-   "kecamatan": "Jakarta Selatan",
-   "kota": "Jakarta Selatan",
-   "tanggal": "2027-01-03",
-   "hari": "Ahad",
-   "jam": "04:30",
-   "sumber": "ihrish.app",
-   "link_online": "https://ihrish.app/kajian/2027-01-03-abu-faris-yudi-kurnia-masjid-al-hikmah-ddn-2/"
-  },
-  {
-   "id": "1326",
-   "judul_kajian": "HADITS TEMATIK",
-   "pengisi_kajian": "Ustadz Misbakhul Anam",
-   "nama_masjid": "Masjid Asy-Syakirin Depok",
-   "kecamatan": "Mekarsari",
-   "kota": "Kota Depok",
-   "tanggal": "2027-01-03",
-   "hari": "Ahad",
-   "jam": "04:30",
-   "sumber": "ihrish.app",
-   "link_online": "https://ihrish.app/kajian/2027-01-03-misbakhul-anam-masjid-asy-syakirin-depok/"
   },
   {
    "id": "1308",
@@ -1446,17 +1589,56 @@
    "link_online": "https://ihrish.app/kajian/2027-01-03-imam-faiz-masjid-aminussalam/"
   },
   {
-   "id": "1295",
-   "judul_kajian": "Syarah Hadis ke-23 : Alqur'an akan menjadi pembela atau penghujat",
-   "pengisi_kajian": "Ustadz Didi Jimansyah",
-   "nama_masjid": "Masjid As Sunnah VCM",
-   "kecamatan": "Ciputat Timur",
+   "id": "1326",
+   "judul_kajian": "HADITS TEMATIK",
+   "pengisi_kajian": "Ustadz Misbakhul Anam",
+   "nama_masjid": "Masjid Asy-Syakirin Depok",
+   "kecamatan": "Mekarsari",
+   "kota": "Kota Depok",
+   "tanggal": "2027-01-03",
+   "hari": "Ahad",
+   "jam": "04:30",
+   "sumber": "ihrish.app",
+   "link_online": "https://ihrish.app/kajian/2027-01-03-misbakhul-anam-masjid-asy-syakirin-depok/"
+  },
+  {
+   "id": "1557",
+   "judul_kajian": "Kesyirikan dalam Niat, Perkataan dan Amal Perbuatan",
+   "pengisi_kajian": "",
+   "nama_masjid": "Kesyirikan dalam Niat, Perkataan dan Amal Perbuatan — Ustadz Amirul Mukminin. Minggu, 3 Januari 2027, sekitar 04.30 WIB, setelah salat Subuh. Masjid Istiqomah Kavling Pengadilan, Jakarta Timur.",
+   "kecamatan": "Jakarta Timur",
+   "kota": "Jakarta Timur",
+   "tanggal": "2027-01-03",
+   "hari": "Ahad",
+   "jam": "04:30",
+   "sumber": "ihrish.app",
+   "link_online": "https://ihrish.app/kajian/2027-01-03-amirul-mukminin-masjid-istiqomah-kavling-pengadilan/"
+  },
+  {
+   "id": "1285",
+   "judul_kajian": "Kaidah Kaidah dalam Bertauhid",
+   "pengisi_kajian": "Ustadz Abu Faris Yudi Kurnia",
+   "nama_masjid": "Masjid Al Hikmah DDN 2",
+   "kecamatan": "Jakarta Selatan",
+   "kota": "Jakarta Selatan",
+   "tanggal": "2027-01-03",
+   "hari": "Ahad",
+   "jam": "04:30",
+   "sumber": "ihrish.app",
+   "link_online": "https://ihrish.app/kajian/2027-01-03-abu-faris-yudi-kurnia-masjid-al-hikmah-ddn-2/"
+  },
+  {
+   "id": "1560",
+   "judul_kajian": "Tidak Puas Dengan Sumpah Bisa Merusak Tauhid",
+   "pengisi_kajian": "",
+   "nama_masjid": "Tidak Puas Dengan Sumpah Bisa Merusak Tauhid — Ustadz Muhaimin Azis. Minggu, 3 Januari 2027, sekitar 04.30 WIB, setelah salat Subuh. Masjid Al-Muhajirin Villa Gunung Lestari, Tangerang Selatan.",
+   "kecamatan": "Ciputat",
    "kota": "Kota Tangerang Selatan",
    "tanggal": "2027-01-03",
    "hari": "Ahad",
    "jam": "04:30",
    "sumber": "ihrish.app",
-   "link_online": "https://ihrish.app/kajian/2027-01-03-didi-jimansyah-masjid-as-sunnah-vcm/"
+   "link_online": "https://ihrish.app/kajian/2027-01-03-muhaimin-azis-masjid-al-muhajirin-villa-gunung-lestari/"
   },
   {
    "id": "1296",
@@ -1472,6 +1654,58 @@
    "link_online": "https://ihrish.app/kajian/2027-01-03-ahmad-ridwan-masjid-ash-shaff/"
   },
   {
+   "id": "1318",
+   "judul_kajian": "Riyadhush Shalihin",
+   "pengisi_kajian": "Ustadz Shoffan Nizhomi",
+   "nama_masjid": "Masjid Al Jannah GCC",
+   "kecamatan": "Sukaraja",
+   "kota": "Kabupaten Bogor",
+   "tanggal": "2027-01-03",
+   "hari": "Ahad",
+   "jam": "04:30",
+   "sumber": "ihrish.app",
+   "link_online": "https://ihrish.app/kajian/2027-01-03-shoffan-nizhomi-masjid-al-jannah-gcc/"
+  },
+  {
+   "id": "1317",
+   "judul_kajian": "SHOLATUL MUKMIN",
+   "pengisi_kajian": "Ustadz Ishom Aini",
+   "nama_masjid": "Masjid Ad Daulah Cibinong",
+   "kecamatan": "Cibinong",
+   "kota": "Kabupaten Bogor",
+   "tanggal": "2027-01-03",
+   "hari": "Ahad",
+   "jam": "04:30",
+   "sumber": "ihrish.app",
+   "link_online": "https://ihrish.app/kajian/2027-01-03-ishom-aini-masjid-ad-daulah-cibinong/"
+  },
+  {
+   "id": "1295",
+   "judul_kajian": "Syarah Hadis ke-23 : Alqur'an akan menjadi pembela atau penghujat",
+   "pengisi_kajian": "Ustadz Didi Jimansyah",
+   "nama_masjid": "Masjid As Sunnah VCM",
+   "kecamatan": "Ciputat Timur",
+   "kota": "Kota Tangerang Selatan",
+   "tanggal": "2027-01-03",
+   "hari": "Ahad",
+   "jam": "04:30",
+   "sumber": "ihrish.app",
+   "link_online": "https://ihrish.app/kajian/2027-01-03-didi-jimansyah-masjid-as-sunnah-vcm/"
+  },
+  {
+   "id": "1556",
+   "judul_kajian": "Fikih Ringkas Puasa (Bagian 2)",
+   "pengisi_kajian": "",
+   "nama_masjid": "Fikih Ringkas Puasa (Bagian 2) — Ustadz Chia Rangga Gunawan. Minggu, 3 Januari 2027, sekitar 04.30 WIB, setelah salat Subuh. Masjid Al Azhar CPB, Jakarta Pusat.",
+   "kecamatan": "Cempaka Putih",
+   "kota": "Jakarta Pusat",
+   "tanggal": "2027-01-03",
+   "hari": "Ahad",
+   "jam": "04:30",
+   "sumber": "ihrish.app",
+   "link_online": "https://ihrish.app/kajian/2027-01-03-chia-rangga-gunawan-masjid-al-azhar-cpb/"
+  },
+  {
    "id": "1313",
    "judul_kajian": "Kitab Bulughul Maram",
    "pengisi_kajian": "Ustadz Muhammad Anwar",
@@ -1483,6 +1717,32 @@
    "jam": "04:45",
    "sumber": "ihrish.app",
    "link_online": "https://ihrish.app/kajian/2027-01-03-muhammad-anwar-masjid-al-ikhlas-dukuh-bima/"
+  },
+  {
+   "id": "1563",
+   "judul_kajian": "KAJIAN KITAB AL HIKAM: Musyahadah: Alam Representasi Jejak Al-Haq",
+   "pengisi_kajian": "Dr. K.H. Akhmad Sodiq, M.Ag.",
+   "nama_masjid": "Masjid Jami' Bintaro Jaya",
+   "kecamatan": "",
+   "kota": "Kota Tangerang Selatan",
+   "tanggal": "2027-01-03",
+   "hari": "Ahad",
+   "jam": "04.45 s.d. Selesai",
+   "sumber": "ig:mjbj.id:Dhpc7zlq30K",
+   "link_online": "https://www.instagram.com/p/Dhpc7zlq30K/"
+  },
+  {
+   "id": "1305",
+   "judul_kajian": "Kitab Al Jami",
+   "pengisi_kajian": "Ustadz Ahmad Burhani Al Jawin",
+   "nama_masjid": "Masjid Ar-Rohman Serpong Garden 2",
+   "kecamatan": "Suradita",
+   "kota": "Kabupaten Tangerang",
+   "tanggal": "2027-01-03",
+   "hari": "Ahad",
+   "jam": "05:00",
+   "sumber": "ihrish.app",
+   "link_online": "https://ihrish.app/kajian/2027-01-03-ahmad-burhani-al-jawin-masjid-ar-rohman-serpong-garden-2/"
   },
   {
    "id": "1306",
@@ -1498,17 +1758,17 @@
    "link_online": "https://ihrish.app/kajian/2027-01-03-haryanto-masjid-al-ukhuwah/"
   },
   {
-   "id": "1305",
-   "judul_kajian": "Kitab Al Jami",
-   "pengisi_kajian": "Ustadz Ahmad Burhani Al Jawin",
-   "nama_masjid": "Masjid Ar-Rohman Serpong Garden 2",
-   "kecamatan": "Suradita",
-   "kota": "Kabupaten Tangerang",
+   "id": "1562",
+   "judul_kajian": "Fikih Shalat Dalam Safar: Hukum Rukshah dan Problematikanya (Bag. 2)",
+   "pengisi_kajian": "Ust Ahmad Taqiyuddin, Lc",
+   "nama_masjid": "Masjid Al Aqsha De Latinos BSD",
+   "kecamatan": "",
+   "kota": "Kota Tangerang Selatan",
    "tanggal": "2027-01-03",
    "hari": "Ahad",
-   "jam": "05:00",
-   "sumber": "ihrish.app",
-   "link_online": "https://ihrish.app/kajian/2027-01-03-ahmad-burhani-al-jawin-masjid-ar-rohman-serpong-garden-2/"
+   "jam": "05.00-06.00 WIB",
+   "sumber": "ig:alaqshadelatinos:DhrUwhXOkxF",
+   "link_online": "https://www.instagram.com/p/DhrUwhXOkxF/"
   },
   {
    "id": "1133",
@@ -1563,17 +1823,17 @@
    "link_online": ""
   },
   {
-   "id": "1035",
-   "judul_kajian": "Menjauhi Akhlak Buruk, Dan Berhias Dengan Akhlak Mulia",
-   "pengisi_kajian": "Ustadz Abdullah bughury",
-   "nama_masjid": "TA Aulaadunaa Al-Islamiyyah",
-   "kecamatan": "Cimanggis",
-   "kota": "Kota Depok",
+   "id": "1561",
+   "judul_kajian": "Kajian Rutin Ahad Dhuha",
+   "pengisi_kajian": "Dr. Wahid Rahman, M.A.",
+   "nama_masjid": "Masjid Raya Al-Ittihaad Tebet",
+   "kecamatan": "",
+   "kota": "Jakarta Selatan",
    "tanggal": "2027-01-03",
    "hari": "Ahad",
-   "jam": "08.00 - Selesai",
-   "sumber": "https://t.me/salafyjabodetabek_karawang/2503",
-   "link_online": ""
+   "jam": "07.30 WIB",
+   "sumber": "ig:masjid_ittihaad:Dhq2QwmTqgM",
+   "link_online": "https://www.instagram.com/p/Dhq2QwmTqgM/"
   },
   {
    "id": "1037",
@@ -1589,30 +1849,17 @@
    "link_online": ""
   },
   {
-   "id": "1314",
-   "judul_kajian": "Riyadush Shalihin & Kitab Tauhid",
-   "pengisi_kajian": "Ustadz Fathi Jawas",
-   "nama_masjid": "Masjid Nurut Tauhid",
-   "kecamatan": "Bogor Utara",
-   "kota": "Kota Bogor",
-   "tanggal": "2027-01-03",
-   "hari": "Ahad",
-   "jam": "09:00",
-   "sumber": "ihrish.app",
-   "link_online": "https://ihrish.app/kajian/2027-01-03-fathi-jawas-masjid-nurut-tauhid/"
-  },
-  {
-   "id": "1327",
-   "judul_kajian": "Keshahihan Hadits Iftiraqul Ummah",
-   "pengisi_kajian": "Ustadz Arman Amri",
-   "nama_masjid": "Masjid Imam Asy-Syafi'i",
-   "kecamatan": "Sukmajaya",
+   "id": "1035",
+   "judul_kajian": "Menjauhi Akhlak Buruk, Dan Berhias Dengan Akhlak Mulia",
+   "pengisi_kajian": "Ustadz Abdullah bughury",
+   "nama_masjid": "TA Aulaadunaa Al-Islamiyyah",
+   "kecamatan": "Cimanggis",
    "kota": "Kota Depok",
    "tanggal": "2027-01-03",
    "hari": "Ahad",
-   "jam": "09:00",
-   "sumber": "ihrish.app",
-   "link_online": "https://ihrish.app/kajian/2027-01-03-arman-amri-masjid-imam-asy-syafi-i/"
+   "jam": "08.00 - Selesai",
+   "sumber": "https://t.me/salafyjabodetabek_karawang/2503",
+   "link_online": ""
   },
   {
    "id": "1321",
@@ -1654,6 +1901,58 @@
    "link_online": "https://ihrish.app/kajian/2027-01-03-abdullah-amir-maretan-masjid-al-amanah/"
   },
   {
+   "id": "1314",
+   "judul_kajian": "Riyadush Shalihin & Kitab Tauhid",
+   "pengisi_kajian": "Ustadz Fathi Jawas",
+   "nama_masjid": "Masjid Nurut Tauhid",
+   "kecamatan": "Bogor Utara",
+   "kota": "Kota Bogor",
+   "tanggal": "2027-01-03",
+   "hari": "Ahad",
+   "jam": "09:00",
+   "sumber": "ihrish.app",
+   "link_online": "https://ihrish.app/kajian/2027-01-03-fathi-jawas-masjid-nurut-tauhid/"
+  },
+  {
+   "id": "1327",
+   "judul_kajian": "Keshahihan Hadits Iftiraqul Ummah",
+   "pengisi_kajian": "Ustadz Arman Amri",
+   "nama_masjid": "Masjid Imam Asy-Syafi'i",
+   "kecamatan": "Sukmajaya",
+   "kota": "Kota Depok",
+   "tanggal": "2027-01-03",
+   "hari": "Ahad",
+   "jam": "09:00",
+   "sumber": "ihrish.app",
+   "link_online": "https://ihrish.app/kajian/2027-01-03-arman-amri-masjid-imam-asy-syafi-i/"
+  },
+  {
+   "id": "1558",
+   "judul_kajian": "TOLONG-MENOLONG DALAM KEBAJIKAN DAN TAKWA",
+   "pengisi_kajian": "",
+   "nama_masjid": "TOLONG-MENOLONG DALAM KEBAJIKAN DAN TAKWA — Ustadz Muhammad Yasir. Minggu, 3 Januari 2027, 09.30 WIB. Masjid Asy-Syakirin Citeureup, Kabupaten Bogor.",
+   "kecamatan": "Citeureup",
+   "kota": "Kabupaten Bogor",
+   "tanggal": "2027-01-03",
+   "hari": "Ahad",
+   "jam": "09:30",
+   "sumber": "ihrish.app",
+   "link_online": "https://ihrish.app/kajian/2027-01-03-muhammad-yasir-masjid-asy-syakirin-citeureup/"
+  },
+  {
+   "id": "1577",
+   "judul_kajian": "PILAR PILAR AQIDAH Ahlusunnah Waljamaah",
+   "pengisi_kajian": "Ustadz Mukhlis Abu Dzar",
+   "nama_masjid": "Masjid Madinatus Sunnah",
+   "kecamatan": "Sarakan",
+   "kota": "Kabupaten Tangerang",
+   "tanggal": "2027-01-03",
+   "hari": "Ahad",
+   "jam": "09:30",
+   "sumber": "ihrish.app",
+   "link_online": "https://ihrish.app/kajian/2027-01-03-mukhlis-abu-dzar-masjid-madinatus-sunnah/"
+  },
+  {
    "id": "1325",
    "judul_kajian": "Ensiklopedi Adab Islam: Bab Adab Shalat Malam Nabi",
    "pengisi_kajian": "Ustadz Fachruddin Nu'man",
@@ -1677,19 +1976,6 @@
    "hari": "Ahad",
    "jam": "09.00 - Selesai",
    "sumber": "https://kajiansunnah.info/kajian/tabligh-akbar-10-tips-sukses-di-bulan-ramadhan-ustadz-yusuf-abu-ubaidah-as-sidawi/",
-   "link_online": ""
-  },
-  {
-   "id": "1013",
-   "judul_kajian": "Ensiklopedi Adab Islam",
-   "pengisi_kajian": "Ustadz Dr. (hc). Fachrudin Nu'man, Lc., M.Pd.",
-   "nama_masjid": "Masjid Al Hakim Tanah Tinggi",
-   "kecamatan": "Tangerang",
-   "kota": "Kota Tangerang",
-   "tanggal": "2027-01-03",
-   "hari": "Ahad",
-   "jam": "09.30 - Selesai",
-   "sumber": "https://kajiansunnah.info/kajian/ensiklopedi-adab-islam-ustadz-dr-hc-fachrudin-numan-lc-m-pd/",
    "link_online": ""
   },
   {
@@ -1719,6 +2005,19 @@
    "link_online": ""
   },
   {
+   "id": "1013",
+   "judul_kajian": "Ensiklopedi Adab Islam",
+   "pengisi_kajian": "Ustadz Dr. (hc). Fachrudin Nu'man, Lc., M.Pd.",
+   "nama_masjid": "Masjid Al Hakim Tanah Tinggi",
+   "kecamatan": "Tangerang",
+   "kota": "Kota Tangerang",
+   "tanggal": "2027-01-03",
+   "hari": "Ahad",
+   "jam": "09.30 - Selesai",
+   "sumber": "https://kajiansunnah.info/kajian/ensiklopedi-adab-islam-ustadz-dr-hc-fachrudin-numan-lc-m-pd/",
+   "link_online": ""
+  },
+  {
    "id": "887",
    "judul_kajian": "Pilar Pilar Aqidah Ahlusunnah Waljama'ah",
    "pengisi_kajian": "Ustadz Mukhlis Abu Dzar",
@@ -1730,19 +2029,6 @@
    "jam": "09.30 - Selesai",
    "sumber": "https://kajiansunnah.info/kajian/pilar-pilar-aqidah-ahlusunnah-waljamaah-ustadz-mukhlis-abu-dzar/",
    "link_online": ""
-  },
-  {
-   "id": "1286",
-   "judul_kajian": "Hunian Abadi Di Surga Part 2",
-   "pengisi_kajian": "Ustadz Yovin Abu Hammam",
-   "nama_masjid": "Masjid Nurul Iman Blok M",
-   "kecamatan": "Jakarta Selatan",
-   "kota": "Jakarta Selatan",
-   "tanggal": "2027-01-03",
-   "hari": "Ahad",
-   "jam": "10:00",
-   "sumber": "ihrish.app",
-   "link_online": "https://ihrish.app/kajian/2027-01-03-yovin-abu-hammam-masjid-nurul-iman-blok-m/"
   },
   {
    "id": "1303",
@@ -1758,17 +2044,17 @@
    "link_online": "https://ihrish.app/kajian/2027-01-03-aep-saepullah-masjid-al-ukhuwah/"
   },
   {
-   "id": "109",
-   "judul_kajian": "MT. Ahad Pagi (Ruang Utama Masjid)",
-   "pengisi_kajian": "tidak ada info",
-   "nama_masjid": "Masjid Agung Al Azhar",
-   "kecamatan": "Kebayoran Baru",
+   "id": "1286",
+   "judul_kajian": "Hunian Abadi Di Surga Part 2",
+   "pengisi_kajian": "Ustadz Yovin Abu Hammam",
+   "nama_masjid": "Masjid Nurul Iman Blok M",
+   "kecamatan": "Jakarta Selatan",
    "kota": "Jakarta Selatan",
    "tanggal": "2027-01-03",
    "hari": "Ahad",
-   "jam": "10:00-11:30 WIB",
-   "sumber": "https://masjidagungalazhar.com/program/majelis-taklim-kajian-rutin-masjid-agung-al-azhar",
-   "link_online": "tidak ada info"
+   "jam": "10:00",
+   "sumber": "ihrish.app",
+   "link_online": "https://ihrish.app/kajian/2027-01-03-yovin-abu-hammam-masjid-nurul-iman-blok-m/"
   },
   {
    "id": "421",
@@ -1782,6 +2068,19 @@
    "jam": "10:00-11:30 WIB",
    "sumber": "https://masjidagungalazhar.com",
    "link_online": ""
+  },
+  {
+   "id": "109",
+   "judul_kajian": "MT. Ahad Pagi (Ruang Utama Masjid)",
+   "pengisi_kajian": "tidak ada info",
+   "nama_masjid": "Masjid Agung Al Azhar",
+   "kecamatan": "Kebayoran Baru",
+   "kota": "Jakarta Selatan",
+   "tanggal": "2027-01-03",
+   "hari": "Ahad",
+   "jam": "10:00-11:30 WIB",
+   "sumber": "https://masjidagungalazhar.com/program/majelis-taklim-kajian-rutin-masjid-agung-al-azhar",
+   "link_online": "tidak ada info"
   },
   {
    "id": "786",
@@ -1849,17 +2148,17 @@
    "link_online": ""
   },
   {
-   "id": "1322",
-   "judul_kajian": "Riyadhus Shalihin",
-   "pengisi_kajian": "Ustadz Cecep Nurohman",
-   "nama_masjid": "Masjid Muadz Bin Jabal",
-   "kecamatan": "Gunung Putri",
-   "kota": "Kabupaten Bogor",
+   "id": "1564",
+   "judul_kajian": "Tawaquf Sementara Pengajian Bulanan Khusus Muslimah",
+   "pengisi_kajian": "Al Habib Salim Bin Abdurrahman Al – Jufri",
+   "nama_masjid": "MUSHOLLA AL-KAMAL, Jl Pupan, gg Bahagia, Rt 10/08, Pondok Pinang, Jakarta Selatan",
+   "kecamatan": "",
+   "kota": "Jakarta Selatan",
    "tanggal": "2027-01-03",
    "hari": "Ahad",
-   "jam": "18:23",
-   "sumber": "ihrish.app",
-   "link_online": "https://ihrish.app/kajian/2027-01-03-cecep-nurohman-masjid-muadz-bin-jabal/"
+   "jam": "15.30 WIB",
+   "sumber": "https://majelis.info/event/tawaquf-pengajian-muslimah-al-habib-salim-bin-abdurrahman-03-01-2027/",
+   "link_online": ""
   },
   {
    "id": "1312",
@@ -1875,6 +2174,19 @@
    "link_online": "https://ihrish.app/kajian/2027-01-03-fachri-basyrahiel-masjid-al-ahdhar/"
   },
   {
+   "id": "1322",
+   "judul_kajian": "Riyadhus Shalihin",
+   "pengisi_kajian": "Ustadz Cecep Nurohman",
+   "nama_masjid": "Masjid Muadz Bin Jabal",
+   "kecamatan": "Gunung Putri",
+   "kota": "Kabupaten Bogor",
+   "tanggal": "2027-01-03",
+   "hari": "Ahad",
+   "jam": "18:23",
+   "sumber": "ihrish.app",
+   "link_online": "https://ihrish.app/kajian/2027-01-03-cecep-nurohman-masjid-muadz-bin-jabal/"
+  },
+  {
    "id": "1299",
    "judul_kajian": "Tafsir Al-Qur'an Surat: Al",
    "pengisi_kajian": "Jinn Ayat 26 — Ustadz Muhammad Yahya",
@@ -1888,56 +2200,30 @@
    "link_online": "https://ihrish.app/kajian/2027-01-03-muhammad-yahya-masjid-raya-al-fatah/"
   },
   {
-   "id": "1290",
-   "judul_kajian": "Tafsir Shalat",
-   "pengisi_kajian": "Fiqih I’tidal — Ustadz Ruslan Nuryadin",
-   "nama_masjid": "Masjid Al Hijrah Discovery Flamine",
-   "kecamatan": "Pondok Aren",
-   "kota": "Kota Tangerang Selatan",
+   "id": "1585",
+   "judul_kajian": "Healing Ala Islam",
+   "pengisi_kajian": "",
+   "nama_masjid": "Healing Ala Islam — Ustadz Abu Fahd Ega. Minggu, 3 Januari 2027, sekitar 18.24 WIB, setelah salat Maghrib. Masjid Nurul Iman Blok M, Jakarta Selatan.",
+   "kecamatan": "Jakarta Selatan",
+   "kota": "Jakarta Selatan",
    "tanggal": "2027-01-03",
    "hari": "Ahad",
    "jam": "18:24",
    "sumber": "ihrish.app",
-   "link_online": "https://ihrish.app/kajian/2027-01-03-ruslan-nuryadin-masjid-al-hijrah-discovery-flamine/"
+   "link_online": "https://ihrish.app/kajian/2027-01-03-abu-fahd-ega-masjid-nurul-iman-blok-m/"
   },
   {
-   "id": "1289",
-   "judul_kajian": "Virus Tasyabbuh di Sekitar Kita",
-   "pengisi_kajian": "Ustadz Yusuf Abu Ubaidah As-Sidawi",
-   "nama_masjid": "Masjid Al Azhar CPB",
-   "kecamatan": "Cempaka Putih",
-   "kota": "Jakarta Pusat",
+   "id": "1584",
+   "judul_kajian": "Hidayah Tak Mengenal Masa Lalu: Kisah masuk Islamnya Hamzah dan Umar",
+   "pengisi_kajian": "",
+   "nama_masjid": "Hidayah Tak Mengenal Masa Lalu: Kisah masuk Islamnya Hamzah dan Umar — Ustadz Fachrurozi Ibn Mua'llim. Minggu, 3 Januari 2027, sekitar 18.24 WIB, setelah salat Maghrib. Masjid Raya Cipinang Muara, Jakarta Timur.",
+   "kecamatan": "Jakarta Timur",
+   "kota": "Jakarta Timur",
    "tanggal": "2027-01-03",
    "hari": "Ahad",
    "jam": "18:24",
    "sumber": "ihrish.app",
-   "link_online": "https://ihrish.app/kajian/2027-01-03-yusuf-abu-ubaidah-as-sidawi-masjid-al-azhar-cpb/"
-  },
-  {
-   "id": "1292",
-   "judul_kajian": "Zaid Al khoir Radhiyallahu 'anhu",
-   "pengisi_kajian": "Ustadz Armin Akbar",
-   "nama_masjid": "Masjid As Sunnah VCM",
-   "kecamatan": "Ciputat Timur",
-   "kota": "Kota Tangerang Selatan",
-   "tanggal": "2027-01-03",
-   "hari": "Ahad",
-   "jam": "18:24",
-   "sumber": "ihrish.app",
-   "link_online": "https://ihrish.app/kajian/2027-01-03-armin-akbar-masjid-as-sunnah-vcm/"
-  },
-  {
-   "id": "1284",
-   "judul_kajian": "Kajian Kitab",
-   "pengisi_kajian": "Ustadz Masykur Abu Mawaddah",
-   "nama_masjid": "Masjid Al Hidayah Tomang",
-   "kecamatan": "Palmerah",
-   "kota": "Jakarta Barat",
-   "tanggal": "2027-01-03",
-   "hari": "Ahad",
-   "jam": "18:24",
-   "sumber": "ihrish.app",
-   "link_online": "https://ihrish.app/kajian/2027-01-03-masykur-abu-mawaddah-masjid-al-hidayah-tomang/"
+   "link_online": "https://ihrish.app/kajian/2027-01-03-fachrurozi-ibn-mua-llim-masjid-raya-cipinang-muara/"
   },
   {
    "id": "1282",
@@ -1953,6 +2239,45 @@
    "link_online": "https://ihrish.app/kajian/2027-01-03-masykur-abu-mawaddah-masjid-al-adhim/"
   },
   {
+   "id": "1284",
+   "judul_kajian": "Kajian Kitab",
+   "pengisi_kajian": "Ustadz Masykur Abu Mawaddah",
+   "nama_masjid": "Masjid Al Hidayah Tomang",
+   "kecamatan": "Palmerah",
+   "kota": "Jakarta Barat",
+   "tanggal": "2027-01-03",
+   "hari": "Ahad",
+   "jam": "18:24",
+   "sumber": "ihrish.app",
+   "link_online": "https://ihrish.app/kajian/2027-01-03-masykur-abu-mawaddah-masjid-al-hidayah-tomang/"
+  },
+  {
+   "id": "1289",
+   "judul_kajian": "Virus Tasyabbuh di Sekitar Kita",
+   "pengisi_kajian": "Ustadz Yusuf Abu Ubaidah As-Sidawi",
+   "nama_masjid": "Masjid Al Azhar CPB",
+   "kecamatan": "Cempaka Putih",
+   "kota": "Jakarta Pusat",
+   "tanggal": "2027-01-03",
+   "hari": "Ahad",
+   "jam": "18:24",
+   "sumber": "ihrish.app",
+   "link_online": "https://ihrish.app/kajian/2027-01-03-yusuf-abu-ubaidah-as-sidawi-masjid-al-azhar-cpb/"
+  },
+  {
+   "id": "1290",
+   "judul_kajian": "Tafsir Shalat",
+   "pengisi_kajian": "Fiqih I’tidal — Ustadz Ruslan Nuryadin",
+   "nama_masjid": "Masjid Al Hijrah Discovery Flamine",
+   "kecamatan": "Pondok Aren",
+   "kota": "Kota Tangerang Selatan",
+   "tanggal": "2027-01-03",
+   "hari": "Ahad",
+   "jam": "18:24",
+   "sumber": "ihrish.app",
+   "link_online": "https://ihrish.app/kajian/2027-01-03-ruslan-nuryadin-masjid-al-hijrah-discovery-flamine/"
+  },
+  {
    "id": "1291",
    "judul_kajian": "MENJAUHKAN DIRI DARI SYIRIK",
    "pengisi_kajian": "Ustadz Agus Hendra Gunawan",
@@ -1964,6 +2289,19 @@
    "jam": "18:24",
    "sumber": "ihrish.app",
    "link_online": "https://ihrish.app/kajian/2027-01-03-agus-hendra-gunawan-masjid-ash-shaff/"
+  },
+  {
+   "id": "1292",
+   "judul_kajian": "Zaid Al khoir Radhiyallahu 'anhu",
+   "pengisi_kajian": "Ustadz Armin Akbar",
+   "nama_masjid": "Masjid As Sunnah VCM",
+   "kecamatan": "Ciputat Timur",
+   "kota": "Kota Tangerang Selatan",
+   "tanggal": "2027-01-03",
+   "hari": "Ahad",
+   "jam": "18:24",
+   "sumber": "ihrish.app",
+   "link_online": "https://ihrish.app/kajian/2027-01-03-armin-akbar-masjid-as-sunnah-vcm/"
   },
   {
    "id": "1293",
@@ -1979,6 +2317,19 @@
    "link_online": "https://ihrish.app/kajian/2027-01-03-haryanto-masjid-raudhatul-hakim/"
   },
   {
+   "id": "1559",
+   "judul_kajian": "Akidah Ahlussunnah Wal Jama'ah",
+   "pengisi_kajian": "",
+   "nama_masjid": "Akidah Ahlussunnah Wal Jama'ah — Ustadz Abu Zakariya M. Thamrin. Minggu, 3 Januari 2027, sekitar 18.24 WIB, setelah salat Maghrib. Masjid Ar-Riyadh, Kota Depok.",
+   "kecamatan": "Mekar Jaya",
+   "kota": "Kota Depok",
+   "tanggal": "2027-01-03",
+   "hari": "Ahad",
+   "jam": "18:24",
+   "sumber": "ihrish.app",
+   "link_online": "https://ihrish.app/kajian/2027-01-03-abu-zakariya-m-thamrin-masjid-ar-riyadh/"
+  },
+  {
    "id": "1324",
    "judul_kajian": "Perintah Menjaga Sunnah Dan Adab-Adabnya",
    "pengisi_kajian": "Ustadz Abu Bakar Al-Akhdhory",
@@ -1990,19 +2341,6 @@
    "jam": "18:24",
    "sumber": "ihrish.app",
    "link_online": "https://ihrish.app/kajian/2027-01-03-abu-bakar-al-akhdhory-masjid-at-tauhid-malam/"
-  },
-  {
-   "id": "1302",
-   "judul_kajian": "Kitab Serial Kehidupan Para Salaf",
-   "pengisi_kajian": "Ustadz Agil Pradana",
-   "nama_masjid": "Masjid Al Ukhuwah",
-   "kecamatan": "BSD City",
-   "kota": "Kabupaten Tangerang",
-   "tanggal": "2027-01-03",
-   "hari": "Ahad",
-   "jam": "18:25",
-   "sumber": "ihrish.app",
-   "link_online": "https://ihrish.app/kajian/2027-01-03-agil-pradana-masjid-al-ukhuwah/"
   },
   {
    "id": "1315",
@@ -2018,6 +2356,19 @@
    "link_online": "https://ihrish.app/kajian/2027-01-03-fakhrur-rodhi-al-hendan-masjid-jami-al-hikmah-cikaret/"
   },
   {
+   "id": "1302",
+   "judul_kajian": "Kitab Serial Kehidupan Para Salaf",
+   "pengisi_kajian": "Ustadz Agil Pradana",
+   "nama_masjid": "Masjid Al Ukhuwah",
+   "kecamatan": "BSD City",
+   "kota": "Kabupaten Tangerang",
+   "tanggal": "2027-01-03",
+   "hari": "Ahad",
+   "jam": "18:25",
+   "sumber": "ihrish.app",
+   "link_online": "https://ihrish.app/kajian/2027-01-03-agil-pradana-masjid-al-ukhuwah/"
+  },
+  {
    "id": "1301",
    "judul_kajian": "Kitab At Tibyan",
    "pengisi_kajian": "Ustadz Ari Maulana",
@@ -2029,6 +2380,45 @@
    "jam": "18:30",
    "sumber": "ihrish.app",
    "link_online": "https://ihrish.app/kajian/2027-01-03-ari-maulana-masjid-ar-rohman-serpong-garden-2/"
+  },
+  {
+   "id": "1566",
+   "judul_kajian": "Jalsah Lailatul Itsnain",
+   "pengisi_kajian": "Assayyid Muhammad Fahmi Bin Hamid Al Aydrus",
+   "nama_masjid": "Kediaman Sdr. Ari, Desa Sukma, Kecamatan Setu, Kabupaten Bekasi",
+   "kecamatan": "",
+   "kota": "Kota Bekasi",
+   "tanggal": "2027-01-03",
+   "hari": "Ahad",
+   "jam": "19.30 WIB – selesai",
+   "sumber": "https://majelis.info/event/jalsah-lailatul-itsnain-assayyid-muhammad-fahmi-bin-hamid-al-aydrus-bekasi-03-01/",
+   "link_online": ""
+  },
+  {
+   "id": "1555",
+   "judul_kajian": "Peringatan Isra Mi’raj Nabi Muhammad SAW Serta Haul Orang tua & Guru Kami KH. TB NURHAEDI BIN TB AJID KE.10",
+   "pengisi_kajian": "Habib Fikri AbdulQadir AlHaddad, Habib Zikri Ali AlHaddad, Habib Muhammad Hanif AlAttas, Habib Achmad Ridho AlHaddad, KH. Abdurrojak, KH. Ma’mur Murod, Ustadz Ramdoni",
+   "nama_masjid": "Kel. Cisalak Pasar RT 02/02 Gg. Bengkel, Kec. Cimanggis, Depok",
+   "kecamatan": "",
+   "kota": "Kota Depok",
+   "tanggal": "2027-01-03",
+   "hari": "Ahad",
+   "jam": "19.30 WIB s/d Selesai",
+   "sumber": "https://majelis.info/event/peringatan-isra-miraj-dan-haul-kh-tb-nurhaedi-cimanggis-2027-03-01-2027/",
+   "link_online": ""
+  },
+  {
+   "id": "1553",
+   "judul_kajian": "Pembacaan Qosidah Burdah",
+   "pengisi_kajian": "",
+   "nama_masjid": "Kediaman Habib Zein bin Umar Al ‘Atthos, Kp. Malaka GG. Gantong 3 Rt.003/002 Pondok Kopi, Jakarta Timur",
+   "kecamatan": "",
+   "kota": "Jakarta Timur",
+   "tanggal": "2027-01-03",
+   "hari": "Ahad",
+   "jam": "19.45 WIB, ba’da shalat Isya",
+   "sumber": "https://majelis.info/event/pembacaan-qosidah-burdah-majelis-talim-al-munawwaroh-03-01-2027-03-01-2027/",
+   "link_online": ""
   },
   {
    "id": "885",
@@ -2083,6 +2473,32 @@
    "link_online": ""
   },
   {
+   "id": "1634",
+   "judul_kajian": "Meneladani Budi Pekerti Nabi",
+   "pengisi_kajian": "Al Ustadz Abdul Mu'thi bin Mughni, Lc.",
+   "nama_masjid": "Musholla Al-Abror",
+   "kecamatan": "Tigaraksa",
+   "kota": "Kabupaten Tangerang",
+   "tanggal": "2027-01-03",
+   "hari": "Ahad",
+   "jam": "Ba'da Isya - Selesai",
+   "sumber": "https://t.me/salafyjabodetabek_karawang/2506",
+   "link_online": ""
+  },
+  {
+   "id": "1565",
+   "judul_kajian": "Peringatan Isra Miraj Nabi Muhammad SAW – Menembus Langit Keimanan Membumikan Nilai Kemanusiaan",
+   "pengisi_kajian": "Habib Abdullah Bin Ali Al-Athos, KH. Ahmad Aliyudin (Ki Gacon Gisoka), H. Badrussalam Albisri (Qori Nasional)",
+   "nama_masjid": "Jalan Konblok PT. ESPE, RT 03 RW 03 Kel. Ciketingudik Kec. Bantargebang 17153",
+   "kecamatan": "",
+   "kota": "Kota Bekasi",
+   "tanggal": "2027-01-03",
+   "hari": "Ahad",
+   "jam": "Ba’da Isya, 19.45 WIB – Selesai",
+   "sumber": "https://majelis.info/event/peringatan-isra-miraj-ciketingudik-bantargebang-2027-03-01-2027/",
+   "link_online": ""
+  },
+  {
    "id": "1091",
    "judul_kajian": "Prinsip Al-Quran Yang Ditinggalkan",
    "pengisi_kajian": "Ust. Fathuddin Ja'far, M.A",
@@ -2106,84 +2522,6 @@
    "hari": "Ahad",
    "jam": "Ba'da Maghrib - Selesai",
    "sumber": "https://t.me/jadwalkajianID/390995",
-   "link_online": ""
-  },
-  {
-   "id": "879",
-   "judul_kajian": "Penjelasan Mendasar Rukun Iman (Kitab karya Syaikh Muhammad bin Shalih al-Utsaimin)",
-   "pengisi_kajian": "Ustadz Haryanto",
-   "nama_masjid": "Masjid Raudhatul Hakim Villa Serpong",
-   "kecamatan": "Serpong Utara",
-   "kota": "Kota Tangerang Selatan",
-   "tanggal": "2027-01-03",
-   "hari": "Ahad",
-   "jam": "Ba'Da Maghrib - Selesai",
-   "sumber": "https://kajiansunnah.info/kajian/penjelasan-mendasar-rukun-iman-kitab-karya-syaikh-muhammad-bin-shalih-al-utsaimin-ustadz-haryanto/",
-   "link_online": ""
-  },
-  {
-   "id": "875",
-   "judul_kajian": "Begini Seharusnya Penuntut Ilmu",
-   "pengisi_kajian": "Ustadz Badrusalam, Lc.",
-   "nama_masjid": "Masjid Raya At Taqwa Bojong Rawalumbu",
-   "kecamatan": "Rawalumbu",
-   "kota": "Kota Bekasi",
-   "tanggal": "2027-01-03",
-   "hari": "Ahad",
-   "jam": "Ba'Da Maghrib - Selesai",
-   "sumber": "https://kajiansunnah.info/kajian/begini-seharusnya-penuntut-ilmu-ustadz-badrusalam-lc/",
-   "link_online": ""
-  },
-  {
-   "id": "878",
-   "judul_kajian": "Bahasa Arab",
-   "pengisi_kajian": "Ustadz Fauzul Azmi",
-   "nama_masjid": "Masjid Al Ihsan Cipinang Muara",
-   "kecamatan": "",
-   "kota": "Jakarta Timur",
-   "tanggal": "2027-01-03",
-   "hari": "Ahad",
-   "jam": "Ba'Da Maghrib - Selesai",
-   "sumber": "https://kajiansunnah.info/kajian/bahasa-arab-ustadz-fauzul-azmi-2/",
-   "link_online": ""
-  },
-  {
-   "id": "880",
-   "judul_kajian": "Kelas Takhossus Ilmu Hadits",
-   "pengisi_kajian": "Ustadz Abu Yahya Tomy",
-   "nama_masjid": "Masjid Al Jihad Paninggilin Utara",
-   "kecamatan": "",
-   "kota": "Kota Tangerang",
-   "tanggal": "2027-01-03",
-   "hari": "Ahad",
-   "jam": "Ba'Da Maghrib - Selesai",
-   "sumber": "https://kajiansunnah.info/kajian/kelas-takhossus-ilmu-hadits-ustadz-abu-yahya-tomy/",
-   "link_online": ""
-  },
-  {
-   "id": "881",
-   "judul_kajian": "Al-Lu'lu' Wal Marjan",
-   "pengisi_kajian": "Ustadz Muchlis Subroto B.Sh.",
-   "nama_masjid": "Masjid Al Muhajirin Wal Anshar",
-   "kecamatan": "Limo",
-   "kota": "Kota Depok",
-   "tanggal": "2027-01-03",
-   "hari": "Ahad",
-   "jam": "Ba'Da Maghrib - Selesai",
-   "sumber": "https://kajiansunnah.info/kajian/al-lulu-wal-marjan-ustadz-muchlis-subroto-b-sh-2/",
-   "link_online": ""
-  },
-  {
-   "id": "890",
-   "judul_kajian": "Menelusuri Jejak Perjalanan Rasulullah ﷺ (Kitab Ar-Rahīq Al-Makhtūm)",
-   "pengisi_kajian": "Ustadz Ahmad Yasin, Lc., M.A., M.Pd., Ph.D. Candidate",
-   "nama_masjid": "Masjid Al-Hidayah",
-   "kecamatan": "Cakung",
-   "kota": "Jakarta Timur",
-   "tanggal": "2027-01-03",
-   "hari": "Ahad",
-   "jam": "Ba'Da Maghrib - Selesai",
-   "sumber": "https://kajiansunnah.info/kajian/menelusuri-jejak-perjalanan-rasulullah-%ef%b7%ba-kitab-ar-rahiq-al-makhtum-ustadz-ahmad-yasin-lc-m-a-m-pd-ph-d-candidate/",
    "link_online": ""
   },
   {
@@ -2239,6 +2577,19 @@
    "link_online": ""
   },
   {
+   "id": "881",
+   "judul_kajian": "Al-Lu'lu' Wal Marjan",
+   "pengisi_kajian": "Ustadz Muchlis Subroto B.Sh.",
+   "nama_masjid": "Masjid Al Muhajirin Wal Anshar",
+   "kecamatan": "Limo",
+   "kota": "Kota Depok",
+   "tanggal": "2027-01-03",
+   "hari": "Ahad",
+   "jam": "Ba'Da Maghrib - Selesai",
+   "sumber": "https://kajiansunnah.info/kajian/al-lulu-wal-marjan-ustadz-muchlis-subroto-b-sh-2/",
+   "link_online": ""
+  },
+  {
    "id": "1012",
    "judul_kajian": "Doa Kebaikan untuk Pemimpin",
    "pengisi_kajian": "Ustadz Mukti Ali Abdul Karim, Lc.",
@@ -2249,6 +2600,71 @@
    "hari": "Ahad",
    "jam": "Ba'Da Maghrib - Selesai",
    "sumber": "https://kajiansunnah.info/kajian/doa-kebaikan-untuk-pemimpin-ustadz-mukti-ali-abdul-karim-lc/",
+   "link_online": ""
+  },
+  {
+   "id": "880",
+   "judul_kajian": "Kelas Takhossus Ilmu Hadits",
+   "pengisi_kajian": "Ustadz Abu Yahya Tomy",
+   "nama_masjid": "Masjid Al Jihad Paninggilin Utara",
+   "kecamatan": "",
+   "kota": "Kota Tangerang",
+   "tanggal": "2027-01-03",
+   "hari": "Ahad",
+   "jam": "Ba'Da Maghrib - Selesai",
+   "sumber": "https://kajiansunnah.info/kajian/kelas-takhossus-ilmu-hadits-ustadz-abu-yahya-tomy/",
+   "link_online": ""
+  },
+  {
+   "id": "879",
+   "judul_kajian": "Penjelasan Mendasar Rukun Iman (Kitab karya Syaikh Muhammad bin Shalih al-Utsaimin)",
+   "pengisi_kajian": "Ustadz Haryanto",
+   "nama_masjid": "Masjid Raudhatul Hakim Villa Serpong",
+   "kecamatan": "Serpong Utara",
+   "kota": "Kota Tangerang Selatan",
+   "tanggal": "2027-01-03",
+   "hari": "Ahad",
+   "jam": "Ba'Da Maghrib - Selesai",
+   "sumber": "https://kajiansunnah.info/kajian/penjelasan-mendasar-rukun-iman-kitab-karya-syaikh-muhammad-bin-shalih-al-utsaimin-ustadz-haryanto/",
+   "link_online": ""
+  },
+  {
+   "id": "890",
+   "judul_kajian": "Menelusuri Jejak Perjalanan Rasulullah ﷺ (Kitab Ar-Rahīq Al-Makhtūm)",
+   "pengisi_kajian": "Ustadz Ahmad Yasin, Lc., M.A., M.Pd., Ph.D. Candidate",
+   "nama_masjid": "Masjid Al-Hidayah",
+   "kecamatan": "Cakung",
+   "kota": "Jakarta Timur",
+   "tanggal": "2027-01-03",
+   "hari": "Ahad",
+   "jam": "Ba'Da Maghrib - Selesai",
+   "sumber": "https://kajiansunnah.info/kajian/menelusuri-jejak-perjalanan-rasulullah-%ef%b7%ba-kitab-ar-rahiq-al-makhtum-ustadz-ahmad-yasin-lc-m-a-m-pd-ph-d-candidate/",
+   "link_online": ""
+  },
+  {
+   "id": "878",
+   "judul_kajian": "Bahasa Arab",
+   "pengisi_kajian": "Ustadz Fauzul Azmi",
+   "nama_masjid": "Masjid Al Ihsan Cipinang Muara",
+   "kecamatan": "",
+   "kota": "Jakarta Timur",
+   "tanggal": "2027-01-03",
+   "hari": "Ahad",
+   "jam": "Ba'Da Maghrib - Selesai",
+   "sumber": "https://kajiansunnah.info/kajian/bahasa-arab-ustadz-fauzul-azmi-2/",
+   "link_online": ""
+  },
+  {
+   "id": "875",
+   "judul_kajian": "Begini Seharusnya Penuntut Ilmu",
+   "pengisi_kajian": "Ustadz Badrusalam, Lc.",
+   "nama_masjid": "Masjid Raya At Taqwa Bojong Rawalumbu",
+   "kecamatan": "Rawalumbu",
+   "kota": "Kota Bekasi",
+   "tanggal": "2027-01-03",
+   "hari": "Ahad",
+   "jam": "Ba'Da Maghrib - Selesai",
+   "sumber": "https://kajiansunnah.info/kajian/begini-seharusnya-penuntut-ilmu-ustadz-badrusalam-lc/",
    "link_online": ""
   },
   {
@@ -2330,19 +2746,6 @@
    "link_online": ""
   },
   {
-   "id": "877",
-   "judul_kajian": "Kitab Perhiasan Penuntut Ilmu (Hilyah Thalibil 'Ilmi)",
-   "pengisi_kajian": "Ustadz Abu Unais Ali Subana",
-   "nama_masjid": "Masjid Ar Risalah Pejuang",
-   "kecamatan": "",
-   "kota": "Kota Bekasi",
-   "tanggal": "2027-01-03",
-   "hari": "Ahad",
-   "jam": "Ba'Da Subuh - Selesai",
-   "sumber": "https://kajiansunnah.info/kajian/kitab-perhiasan-penuntut-ilmu-hilyah-thalibil-ilmi-ustadz-abu-unais-ali-subana-3/",
-   "link_online": ""
-  },
-  {
    "id": "960",
    "judul_kajian": "Kitab Jaami'ul 'ulum walhikam",
    "pengisi_kajian": "Ustadz Didi Jimansyah, Lc., M.Pd.",
@@ -2356,19 +2759,6 @@
    "link_online": ""
   },
   {
-   "id": "1153",
-   "judul_kajian": "Kitab Arbain An Nawawi (Hadist ke-12)",
-   "pengisi_kajian": "Ustadz Dr. Abu Ja'far Cecep Rahmat, Lc., M.Ag",
-   "nama_masjid": "Masjid Al-Aqsho Prima Lingkar Asri",
-   "kecamatan": "Pd. Gede",
-   "kota": "Kota Bekasi",
-   "tanggal": "2027-01-03",
-   "hari": "Ahad",
-   "jam": "Ba'Da Subuh - Selesai",
-   "sumber": "https://kajiansunnah.info/kajian/kitab-arbain-an-nawawi-hadist-ke-12-ustadz-dr-abu-jafar-cecep-rahmat-lc-m-ag/",
-   "link_online": ""
-  },
-  {
    "id": "954",
    "judul_kajian": "Tematik",
    "pengisi_kajian": "Ustadz Muhamad Yahya, Lc.",
@@ -2379,19 +2769,6 @@
    "hari": "Ahad",
    "jam": "Ba'Da Subuh - Selesai",
    "sumber": "https://kajiansunnah.info/kajian/tematik-ustadz-muhamad-yahya-lc/",
-   "link_online": ""
-  },
-  {
-   "id": "876",
-   "judul_kajian": "Ensiklopedis Larangan Menurut Al-Quran dan Sunnah",
-   "pengisi_kajian": "Ustadz Muhammad Soleh SO Hafidzahullahuta'ala",
-   "nama_masjid": "Masjid Nurul Falah Meruya Utara",
-   "kecamatan": "Kembangan",
-   "kota": "Jakarta Barat",
-   "tanggal": "2027-01-03",
-   "hari": "Ahad",
-   "jam": "Ba'Da Subuh - Selesai",
-   "sumber": "https://kajiansunnah.info/kajian/ensiklopedis-larangan-menurut-al-quran-dan-sunnah-ustadz-muhammad-soleh-so-hafidzahullahutaala-2/",
    "link_online": ""
   },
   {
@@ -2447,6 +2824,32 @@
    "link_online": ""
   },
   {
+   "id": "877",
+   "judul_kajian": "Kitab Perhiasan Penuntut Ilmu (Hilyah Thalibil 'Ilmi)",
+   "pengisi_kajian": "Ustadz Abu Unais Ali Subana",
+   "nama_masjid": "Masjid Ar Risalah Pejuang",
+   "kecamatan": "",
+   "kota": "Kota Bekasi",
+   "tanggal": "2027-01-03",
+   "hari": "Ahad",
+   "jam": "Ba'Da Subuh - Selesai",
+   "sumber": "https://kajiansunnah.info/kajian/kitab-perhiasan-penuntut-ilmu-hilyah-thalibil-ilmi-ustadz-abu-unais-ali-subana-3/",
+   "link_online": ""
+  },
+  {
+   "id": "876",
+   "judul_kajian": "Ensiklopedis Larangan Menurut Al-Quran dan Sunnah",
+   "pengisi_kajian": "Ustadz Muhammad Soleh SO Hafidzahullahuta'ala",
+   "nama_masjid": "Masjid Nurul Falah Meruya Utara",
+   "kecamatan": "Kembangan",
+   "kota": "Jakarta Barat",
+   "tanggal": "2027-01-03",
+   "hari": "Ahad",
+   "jam": "Ba'Da Subuh - Selesai",
+   "sumber": "https://kajiansunnah.info/kajian/ensiklopedis-larangan-menurut-al-quran-dan-sunnah-ustadz-muhammad-soleh-so-hafidzahullahutaala-2/",
+   "link_online": ""
+  },
+  {
    "id": "874",
    "judul_kajian": "Al-Adzkar (Syarah dan Faedah Dzikir)",
    "pengisi_kajian": "Ustadz Abu Affan Didi Junaansyah, Lc., M.Pd.",
@@ -2457,6 +2860,19 @@
    "hari": "Ahad",
    "jam": "Ba'Da Subuh - Selesai",
    "sumber": "https://kajiansunnah.info/kajian/al-adzkar-syarah-dan-faedah-dzikir-ustadz-abu-affan-didi-junaansyah-lc-m-pd/",
+   "link_online": ""
+  },
+  {
+   "id": "1153",
+   "judul_kajian": "Kitab Arbain An Nawawi (Hadist ke-12)",
+   "pengisi_kajian": "Ustadz Dr. Abu Ja'far Cecep Rahmat, Lc., M.Ag",
+   "nama_masjid": "Masjid Al-Aqsho Prima Lingkar Asri",
+   "kecamatan": "Pd. Gede",
+   "kota": "Kota Bekasi",
+   "tanggal": "2027-01-03",
+   "hari": "Ahad",
+   "jam": "Ba'Da Subuh - Selesai",
+   "sumber": "https://kajiansunnah.info/kajian/kitab-arbain-an-nawawi-hadist-ke-12-ustadz-dr-abu-jafar-cecep-rahmat-lc-m-ag/",
    "link_online": ""
   },
   {
@@ -2499,17 +2915,17 @@
    "link_online": "https://ihrish.app/kajian/2027-01-04-abu-haidar-as-sundawy-masjid-raya-cipinang-muara/"
   },
   {
-   "id": "1333",
-   "judul_kajian": "Kitab Fiqh Doa dan Dzikir",
-   "pengisi_kajian": "Ustadz Abu Yahya Badrussalam",
-   "nama_masjid": "Masjid At Tabayyun",
-   "kecamatan": "Kembangan",
-   "kota": "Jakarta Barat",
+   "id": "1586",
+   "judul_kajian": "Al-Ghuroba",
+   "pengisi_kajian": "",
+   "nama_masjid": "Al-Ghuroba — Ustadz Muhammad Hanif Ridho. Senin, 4 Januari 2027, 09.00 WIB. Masjid Al Ikhlas Prima Harapan, Kota Bekasi.",
+   "kecamatan": "Perwira",
+   "kota": "Kota Bekasi",
    "tanggal": "2027-01-04",
    "hari": "Senin",
-   "jam": "09:30",
+   "jam": "09:00",
    "sumber": "ihrish.app",
-   "link_online": "https://ihrish.app/kajian/2027-01-04-abu-yahya-badrussalam-masjid-at-tabayyun/"
+   "link_online": "https://ihrish.app/kajian/2027-01-04-muhammad-hanif-ridho-masjid-al-ikhlas-prima-harapan/"
   },
   {
    "id": "1337",
@@ -2525,17 +2941,17 @@
    "link_online": "https://ihrish.app/kajian/2027-01-04-sofyan-chalid-ruray-masjid-al-ukhuwah/"
   },
   {
-   "id": "111",
-   "judul_kajian": "MT. Tafsir Senin Pagi (Aula Buya Hamka)",
-   "pengisi_kajian": "tidak ada info",
-   "nama_masjid": "Masjid Agung Al Azhar",
-   "kecamatan": "Kebayoran Baru",
-   "kota": "Jakarta Selatan",
+   "id": "1333",
+   "judul_kajian": "Kitab Fiqh Doa dan Dzikir",
+   "pengisi_kajian": "Ustadz Abu Yahya Badrussalam",
+   "nama_masjid": "Masjid At Tabayyun",
+   "kecamatan": "Kembangan",
+   "kota": "Jakarta Barat",
    "tanggal": "2027-01-04",
    "hari": "Senin",
-   "jam": "09:30-11:00 WIB",
-   "sumber": "https://masjidagungalazhar.com/program/majelis-taklim-kajian-rutin-masjid-agung-al-azhar",
-   "link_online": "tidak ada info"
+   "jam": "09:30",
+   "sumber": "ihrish.app",
+   "link_online": "https://ihrish.app/kajian/2027-01-04-abu-yahya-badrussalam-masjid-at-tabayyun/"
   },
   {
    "id": "426",
@@ -2549,6 +2965,19 @@
    "jam": "09:30-11:00 WIB",
    "sumber": "https://masjidagungalazhar.com",
    "link_online": ""
+  },
+  {
+   "id": "111",
+   "judul_kajian": "MT. Tafsir Senin Pagi (Aula Buya Hamka)",
+   "pengisi_kajian": "tidak ada info",
+   "nama_masjid": "Masjid Agung Al Azhar",
+   "kecamatan": "Kebayoran Baru",
+   "kota": "Jakarta Selatan",
+   "tanggal": "2027-01-04",
+   "hari": "Senin",
+   "jam": "09:30-11:00 WIB",
+   "sumber": "https://masjidagungalazhar.com/program/majelis-taklim-kajian-rutin-masjid-agung-al-azhar",
+   "link_online": "tidak ada info"
   },
   {
    "id": "1063",
@@ -2629,19 +3058,6 @@
    "link_online": "https://ihrish.app/kajian/2027-01-04-pengajar-tahsin-masjid-al-fattah-malam/"
   },
   {
-   "id": "1332",
-   "judul_kajian": "Kajian Kitab",
-   "pengisi_kajian": "Ustadz Farhan Abu Furaihan",
-   "nama_masjid": "Masjid Al Hidayah Tomang",
-   "kecamatan": "Palmerah",
-   "kota": "Jakarta Barat",
-   "tanggal": "2027-01-04",
-   "hari": "Senin",
-   "jam": "18:24",
-   "sumber": "ihrish.app",
-   "link_online": "https://ihrish.app/kajian/2027-01-04-farhan-abu-furaihan-masjid-al-hidayah-tomang/"
-  },
-  {
    "id": "1329",
    "judul_kajian": "Al-Burhan min Qososhil Qur'an",
    "pengisi_kajian": "Ustadz Abu Ya'la Kurnaedi",
@@ -2653,6 +3069,19 @@
    "jam": "18:24",
    "sumber": "ihrish.app",
    "link_online": "https://ihrish.app/kajian/2027-01-04-abu-ya-la-kurnaedi-masjid-al-barkah-cileungsi/"
+  },
+  {
+   "id": "1332",
+   "judul_kajian": "Kajian Kitab",
+   "pengisi_kajian": "Ustadz Farhan Abu Furaihan",
+   "nama_masjid": "Masjid Al Hidayah Tomang",
+   "kecamatan": "Palmerah",
+   "kota": "Jakarta Barat",
+   "tanggal": "2027-01-04",
+   "hari": "Senin",
+   "jam": "18:24",
+   "sumber": "ihrish.app",
+   "link_online": "https://ihrish.app/kajian/2027-01-04-farhan-abu-furaihan-masjid-al-hidayah-tomang/"
   },
   {
    "id": "581",
@@ -2668,6 +3097,19 @@
    "link_online": ""
   },
   {
+   "id": "1567",
+   "judul_kajian": "Ratib Akbar",
+   "pengisi_kajian": "Al Habib Fikri Abdul Qodir bin Achmad Al-Haddad, Al Habib Dzikri Ali bin Achmad Al-Haddad, Al Habib Ahmad Ridho bin Fikri Al-Haddad, Ustadz Syuhada Anadih SAg",
+   "nama_masjid": "Majlis Jama’ah Ratib Pusat Sugutamu, Depok",
+   "kecamatan": "",
+   "kota": "Kota Depok",
+   "tanggal": "2027-01-04",
+   "hari": "Senin",
+   "jam": "19.30 WIB",
+   "sumber": "https://majelis.info/event/ratib-akbar-majlis-jamaah-ratib-pusat-sugutamu-depok-04-01-2027/",
+   "link_online": ""
+  },
+  {
    "id": "1043",
    "judul_kajian": "Isra Mi’raj Nabi Muhammad SAW Sekaligus Haul H. Berit bin H. Tambih & Al Habib Musthofa bin Abdullah Al Bahr",
    "pengisi_kajian": "",
@@ -2678,6 +3120,32 @@
    "hari": "Senin",
    "jam": "20.00 WIB s.d selesai",
    "sumber": "https://majelis.info/event/jadwal-isra-miraj-haul-majelis-shofwaturrahman-meruya-utara-04-01-2027/",
+   "link_online": ""
+  },
+  {
+   "id": "1568",
+   "judul_kajian": "Event Akbar Isra Mi’raj Nabi Muhammad SAW dan Haul Akbar Ke-6 Habib Musthofa bin Ja’far Assegaf",
+   "pengisi_kajian": "",
+   "nama_masjid": "Alun-Alun Kota Bogor, Jl. Kapten Muslihat No. 17 A, RT 04/RW 06, Pabaton, Kec. Bogor Tengah, Kota Bogor",
+   "kecamatan": "",
+   "kota": "Kota Bogor",
+   "tanggal": "2027-01-04",
+   "hari": "Senin",
+   "jam": "20.00 WIB s/d Selesai",
+   "sumber": "https://majelis.info/event/haul-akbar-ke-6-habib-musthofa-bin-jafar-assegaf-alun-alun-bogor-04-01-2027/",
+   "link_online": ""
+  },
+  {
+   "id": "1569",
+   "judul_kajian": "Pengajian & Peringatan Malam Isro’ Dan Mi’roj NABI BESAR MUHAMMAD SAW",
+   "pengisi_kajian": "Al-Habib Alwi bin Sayyidil Walid Al-Habib Abdurrahman bin Ahmad Assegaf",
+   "nama_masjid": "Al Busyro Kp. Jati Citayam",
+   "kecamatan": "",
+   "kota": "Kota Depok",
+   "tanggal": "2027-01-04",
+   "hari": "Senin",
+   "jam": "22.00 WIB",
+   "sumber": "https://majelis.info/event/pengajian-peringatan-isro-miroj-al-busyro-citayam-04-01-2027/",
    "link_online": ""
   },
   {
@@ -2733,6 +3201,32 @@
    "link_online": "tidak ada info"
   },
   {
+   "id": "894",
+   "judul_kajian": "Aqidah",
+   "pengisi_kajian": "Ustadz Ridwansyah",
+   "nama_masjid": "Masjid Al-Hidayah",
+   "kecamatan": "Cakung",
+   "kota": "Jakarta Timur",
+   "tanggal": "2027-01-04",
+   "hari": "Senin",
+   "jam": "Ba'Da Maghrib - Selesai",
+   "sumber": "https://kajiansunnah.info/kajian/aqidah-ustadz-ridwansyah/",
+   "link_online": ""
+  },
+  {
+   "id": "897",
+   "judul_kajian": "Kajian Tafsir Al-Qur'an Surat An-Naba",
+   "pengisi_kajian": "Ustadz Marwan Hadidi",
+   "nama_masjid": "Masjid HSI Al Kautsar",
+   "kecamatan": "Mustika Jaya",
+   "kota": "Kota Bekasi",
+   "tanggal": "2027-01-04",
+   "hari": "Senin",
+   "jam": "Ba'Da Maghrib - Selesai",
+   "sumber": "https://kajiansunnah.info/kajian/kajian-tafsir-al-quran-surat-an-naba-ustadz-marwan-hadidi-2/",
+   "link_online": ""
+  },
+  {
    "id": "896",
    "judul_kajian": "Tanbihul Afham bi Syarh Umdatil Ahkam",
    "pengisi_kajian": "Ustadz Dr. Muhammad Dahri, Lc., M.A.",
@@ -2746,16 +3240,42 @@
    "link_online": ""
   },
   {
-   "id": "902",
-   "judul_kajian": "Selayang Pandang Akidah Islam",
-   "pengisi_kajian": "Ustadz Ayub Abu Ayub",
-   "nama_masjid": "Masjid Al Muhajirin Wal Anshar",
-   "kecamatan": "Limo",
-   "kota": "Kota Depok",
+   "id": "895",
+   "judul_kajian": "Bedah Kitab Syarah Hilyah Thalibil 'Ilmi - Hal-hal yang Merusak Etika (Bab ke 7, Pembahasan Poin ke 66)",
+   "pengisi_kajian": "Ustadz Zainudin Khuzairi, S.Pd.i",
+   "nama_masjid": "Masjid Jami' Al-Mukhlisin",
+   "kecamatan": "Koja",
+   "kota": "Jakarta Utara",
    "tanggal": "2027-01-04",
    "hari": "Senin",
    "jam": "Ba'Da Maghrib - Selesai",
-   "sumber": "https://kajiansunnah.info/kajian/selayang-pandang-akidah-islam-ustadz-ayub-abu-ayub-2/",
+   "sumber": "https://kajiansunnah.info/kajian/bedah-kitab-syarah-hilyah-thalibil-ilmi-hal-hal-yang-merusak-etika-bab-ke-7-pembahasan-poin-ke-66-ustadz-zainudin-khuzairi-s-pd-i/",
+   "link_online": ""
+  },
+  {
+   "id": "900",
+   "judul_kajian": "Kitab Fawaidul Fawaid",
+   "pengisi_kajian": "Ustadz Subhan Bawazier",
+   "nama_masjid": "Masjid Ibaadurrahman Ponpes Aladzievie",
+   "kecamatan": "Ranca Bungur",
+   "kota": "Kabupaten Bogor",
+   "tanggal": "2027-01-04",
+   "hari": "Senin",
+   "jam": "Ba'Da Maghrib - Selesai",
+   "sumber": "https://kajiansunnah.info/kajian/kitab-fawaidul-fawaid-ustadz-subhan-bawazier/",
+   "link_online": ""
+  },
+  {
+   "id": "893",
+   "judul_kajian": "Mukhtashor al Muqoddimat al 'Aqodiyyah (Ringkasan Dasar-Dasar Akidah)",
+   "pengisi_kajian": "Ustadz Abdurrahman Abul Hajjaj",
+   "nama_masjid": "Masjid Al-Hidayah",
+   "kecamatan": "Cakung",
+   "kota": "Jakarta Timur",
+   "tanggal": "2027-01-04",
+   "hari": "Senin",
+   "jam": "Ba'Da Maghrib - Selesai",
+   "sumber": "https://kajiansunnah.info/kajian/mukhtashor-al-muqoddimat-al-aqodiyyah-ringkasan-dasar-dasar-akidah-ustadz-abdurrahman-abul-hajjaj/",
    "link_online": ""
   },
   {
@@ -2772,16 +3292,16 @@
    "link_online": ""
   },
   {
-   "id": "900",
-   "judul_kajian": "Kitab Fawaidul Fawaid",
-   "pengisi_kajian": "Ustadz Subhan Bawazier",
-   "nama_masjid": "Masjid Ibaadurrahman Ponpes Aladzievie",
-   "kecamatan": "Ranca Bungur",
-   "kota": "Kabupaten Bogor",
+   "id": "902",
+   "judul_kajian": "Selayang Pandang Akidah Islam",
+   "pengisi_kajian": "Ustadz Ayub Abu Ayub",
+   "nama_masjid": "Masjid Al Muhajirin Wal Anshar",
+   "kecamatan": "Limo",
+   "kota": "Kota Depok",
    "tanggal": "2027-01-04",
    "hari": "Senin",
    "jam": "Ba'Da Maghrib - Selesai",
-   "sumber": "https://kajiansunnah.info/kajian/kitab-fawaidul-fawaid-ustadz-subhan-bawazier/",
+   "sumber": "https://kajiansunnah.info/kajian/selayang-pandang-akidah-islam-ustadz-ayub-abu-ayub-2/",
    "link_online": ""
   },
   {
@@ -2811,55 +3331,16 @@
    "link_online": ""
   },
   {
-   "id": "897",
-   "judul_kajian": "Kajian Tafsir Al-Qur'an Surat An-Naba",
-   "pengisi_kajian": "Ustadz Marwan Hadidi",
-   "nama_masjid": "Masjid HSI Al Kautsar",
-   "kecamatan": "Mustika Jaya",
-   "kota": "Kota Bekasi",
-   "tanggal": "2027-01-04",
-   "hari": "Senin",
-   "jam": "Ba'Da Maghrib - Selesai",
-   "sumber": "https://kajiansunnah.info/kajian/kajian-tafsir-al-quran-surat-an-naba-ustadz-marwan-hadidi-2/",
-   "link_online": ""
-  },
-  {
-   "id": "895",
-   "judul_kajian": "Bedah Kitab Syarah Hilyah Thalibil 'Ilmi - Hal-hal yang Merusak Etika (Bab ke 7, Pembahasan Poin ke 66)",
-   "pengisi_kajian": "Ustadz Zainudin Khuzairi, S.Pd.i",
-   "nama_masjid": "Masjid Jami' Al-Mukhlisin",
-   "kecamatan": "Koja",
-   "kota": "Jakarta Utara",
-   "tanggal": "2027-01-04",
-   "hari": "Senin",
-   "jam": "Ba'Da Maghrib - Selesai",
-   "sumber": "https://kajiansunnah.info/kajian/bedah-kitab-syarah-hilyah-thalibil-ilmi-hal-hal-yang-merusak-etika-bab-ke-7-pembahasan-poin-ke-66-ustadz-zainudin-khuzairi-s-pd-i/",
-   "link_online": ""
-  },
-  {
-   "id": "894",
-   "judul_kajian": "Aqidah",
-   "pengisi_kajian": "Ustadz Ridwansyah",
-   "nama_masjid": "Masjid Al-Hidayah",
-   "kecamatan": "Cakung",
+   "id": "1570",
+   "judul_kajian": "Tawaqufan Majlis Ta’lim Annurul Kassyaaf",
+   "pengisi_kajian": "",
+   "nama_masjid": "Jl. batu sari 87 condet batu ampar",
+   "kecamatan": "",
    "kota": "Jakarta Timur",
    "tanggal": "2027-01-04",
    "hari": "Senin",
-   "jam": "Ba'Da Maghrib - Selesai",
-   "sumber": "https://kajiansunnah.info/kajian/aqidah-ustadz-ridwansyah/",
-   "link_online": ""
-  },
-  {
-   "id": "893",
-   "judul_kajian": "Mukhtashor al Muqoddimat al 'Aqodiyyah (Ringkasan Dasar-Dasar Akidah)",
-   "pengisi_kajian": "Ustadz Abdurrahman Abul Hajjaj",
-   "nama_masjid": "Masjid Al-Hidayah",
-   "kecamatan": "Cakung",
-   "kota": "Jakarta Timur",
-   "tanggal": "2027-01-04",
-   "hari": "Senin",
-   "jam": "Ba'Da Maghrib - Selesai",
-   "sumber": "https://kajiansunnah.info/kajian/mukhtashor-al-muqoddimat-al-aqodiyyah-ringkasan-dasar-dasar-akidah-ustadz-abdurrahman-abul-hajjaj/",
+   "jam": "Ba’da Maghrib – 20.00 WIB",
+   "sumber": "https://majelis.info/event/tawaqufan-majlis-talim-annurul-kassyaaf-januari-2027-04-01-2027/",
    "link_online": ""
   },
   {
@@ -2876,16 +3357,16 @@
    "link_online": ""
   },
   {
-   "id": "892",
-   "judul_kajian": "Qowa'idul Arba",
-   "pengisi_kajian": "Ustadz Aldhi Ferdian, Lc.",
-   "nama_masjid": "Masjid Nurul Iman Srengseng",
-   "kecamatan": "Kembangan",
-   "kota": "Jakarta Barat",
+   "id": "966",
+   "judul_kajian": "Manzhumah Al Qowaid Al Fiqhiyyah (Kaedah-Kaedah Fiqih) karya Syaikh Abdurrahman As Sa'diy",
+   "pengisi_kajian": "Ustadz Bagas Abu Harun, B.A.",
+   "nama_masjid": "Masjid An Naba Graha Bintaro",
+   "kecamatan": "Pinang",
+   "kota": "Kota Tangerang",
    "tanggal": "2027-01-04",
    "hari": "Senin",
    "jam": "Ba'Da Subuh - Selesai",
-   "sumber": "https://kajiansunnah.info/kajian/qowaidul-arba-ustadz-aldhi-ferdian-lc/",
+   "sumber": "https://kajiansunnah.info/kajian/manzhumah-al-qowaid-al-fiqhiyyah-kaedah-kaedah-fiqih-karya-syaikh-abdurrahman-as-sadiy-ustadz-bagas-abu-harun-b-a/",
    "link_online": ""
   },
   {
@@ -2902,16 +3383,16 @@
    "link_online": ""
   },
   {
-   "id": "966",
-   "judul_kajian": "Manzhumah Al Qowaid Al Fiqhiyyah (Kaedah-Kaedah Fiqih) karya Syaikh Abdurrahman As Sa'diy",
-   "pengisi_kajian": "Ustadz Bagas Abu Harun, B.A.",
-   "nama_masjid": "Masjid An Naba Graha Bintaro",
-   "kecamatan": "Pinang",
-   "kota": "Kota Tangerang",
+   "id": "892",
+   "judul_kajian": "Qowa'idul Arba",
+   "pengisi_kajian": "Ustadz Aldhi Ferdian, Lc.",
+   "nama_masjid": "Masjid Nurul Iman Srengseng",
+   "kecamatan": "Kembangan",
+   "kota": "Jakarta Barat",
    "tanggal": "2027-01-04",
    "hari": "Senin",
    "jam": "Ba'Da Subuh - Selesai",
-   "sumber": "https://kajiansunnah.info/kajian/manzhumah-al-qowaid-al-fiqhiyyah-kaedah-kaedah-fiqih-karya-syaikh-abdurrahman-as-sadiy-ustadz-bagas-abu-harun-b-a/",
+   "sumber": "https://kajiansunnah.info/kajian/qowaidul-arba-ustadz-aldhi-ferdian-lc/",
    "link_online": ""
   },
   {
@@ -3084,19 +3565,6 @@
    "link_online": "https://ihrish.app/kajian/2027-01-05-nizar-sa-ad-jabal-masjid-al-fattah/"
   },
   {
-   "id": "1343",
-   "judul_kajian": "Yang Wajib Diketahui Seorang Muslim dalam Ilmu Hadith",
-   "pengisi_kajian": "Ustadz Fachri Basyrahiel",
-   "nama_masjid": "Masjid Al Barkah Cileungsi",
-   "kecamatan": "Cileungsi",
-   "kota": "Kabupaten Bogor",
-   "tanggal": "2027-01-05",
-   "hari": "Selasa",
-   "jam": "18:24",
-   "sumber": "ihrish.app",
-   "link_online": "https://ihrish.app/kajian/2027-01-05-fachri-basyrahiel-masjid-al-barkah-cileungsi/"
-  },
-  {
    "id": "1346",
    "judul_kajian": "Tafsir Al-Qur'an",
    "pengisi_kajian": "Ustadz Nizar Sa'ad Jabal",
@@ -3110,16 +3578,42 @@
    "link_online": "https://ihrish.app/kajian/2027-01-05-nizar-sa-ad-jabal-masjid-al-fattah-malam/"
   },
   {
-   "id": "972",
-   "judul_kajian": "Serial Sirah Nabawiyah - Yaumul Furqan: Detik-detik Menuju Lembah Badar (Part 2 | Pertemuan Ke-160)",
-   "pengisi_kajian": "Ustadz Fadil Bin'ali Harharah, Lc.",
-   "nama_masjid": "Masjid Al Muhajirin",
-   "kecamatan": "",
-   "kota": "Kota Tangerang Selatan",
+   "id": "1343",
+   "judul_kajian": "Yang Wajib Diketahui Seorang Muslim dalam Ilmu Hadith",
+   "pengisi_kajian": "Ustadz Fachri Basyrahiel",
+   "nama_masjid": "Masjid Al Barkah Cileungsi",
+   "kecamatan": "Cileungsi",
+   "kota": "Kabupaten Bogor",
+   "tanggal": "2027-01-05",
+   "hari": "Selasa",
+   "jam": "18:24",
+   "sumber": "ihrish.app",
+   "link_online": "https://ihrish.app/kajian/2027-01-05-fachri-basyrahiel-masjid-al-barkah-cileungsi/"
+  },
+  {
+   "id": "973",
+   "judul_kajian": "Muntholaqot Tholibil 'Ilmi (Karya Syaikh Muhammad Husein Ya'kub)",
+   "pengisi_kajian": "Ustadz Ahmad Jahidin, Lc.",
+   "nama_masjid": "Masjid Ali bin Abi Thalib (ABAT)",
+   "kecamatan": "Jatiasih",
+   "kota": "Kota Bekasi",
    "tanggal": "2027-01-05",
    "hari": "Selasa",
    "jam": "Ba'Da Maghrib - Selesai",
-   "sumber": "https://kajiansunnah.info/kajian/serial-sirah-nabawiyah-yaumul-furqan-detik-detik-menuju-lembah-badar-part-2-pertemuan-ke-160-ustadz-fadil-binali-harharah-lc-2/",
+   "sumber": "https://kajiansunnah.info/kajian/muntholaqot-tholibil-ilmi-karya-syaikh-muhammad-husein-yakub-ustadz-ahmad-jahidin-lc-2/",
+   "link_online": ""
+  },
+  {
+   "id": "904",
+   "judul_kajian": "Yang Wajib Diketahui Seorang Muslim dalam Ilmu Hadits",
+   "pengisi_kajian": "Ustadz Dr. Fachri Basyarahil",
+   "nama_masjid": "Masjid Jami' Al-Barkah",
+   "kecamatan": "Cileungsi",
+   "kota": "Kabupaten Bogor",
+   "tanggal": "2027-01-05",
+   "hari": "Selasa",
+   "jam": "Ba'Da Maghrib - Selesai",
+   "sumber": "https://kajiansunnah.info/kajian/yang-wajib-diketahui-seorang-muslim-dalam-ilmu-hadits-ustadz-dr-fachri-basyarahil-3/",
    "link_online": ""
   },
   {
@@ -3149,16 +3643,16 @@
    "link_online": ""
   },
   {
-   "id": "904",
-   "judul_kajian": "Yang Wajib Diketahui Seorang Muslim dalam Ilmu Hadits",
-   "pengisi_kajian": "Ustadz Dr. Fachri Basyarahil",
-   "nama_masjid": "Masjid Jami' Al-Barkah",
-   "kecamatan": "Cileungsi",
-   "kota": "Kabupaten Bogor",
+   "id": "972",
+   "judul_kajian": "Serial Sirah Nabawiyah - Yaumul Furqan: Detik-detik Menuju Lembah Badar (Part 2 | Pertemuan Ke-160)",
+   "pengisi_kajian": "Ustadz Fadil Bin'ali Harharah, Lc.",
+   "nama_masjid": "Masjid Al Muhajirin",
+   "kecamatan": "",
+   "kota": "Kota Tangerang Selatan",
    "tanggal": "2027-01-05",
    "hari": "Selasa",
    "jam": "Ba'Da Maghrib - Selesai",
-   "sumber": "https://kajiansunnah.info/kajian/yang-wajib-diketahui-seorang-muslim-dalam-ilmu-hadits-ustadz-dr-fachri-basyarahil-3/",
+   "sumber": "https://kajiansunnah.info/kajian/serial-sirah-nabawiyah-yaumul-furqan-detik-detik-menuju-lembah-badar-part-2-pertemuan-ke-160-ustadz-fadil-binali-harharah-lc-2/",
    "link_online": ""
   },
   {
@@ -3172,19 +3666,6 @@
    "hari": "Selasa",
    "jam": "Ba'Da Maghrib - Selesai",
    "sumber": "https://kajiansunnah.info/kajian/kitab-hadits-arbain-an-nawawi-ustadz-aldhi-ferdian-lc/",
-   "link_online": ""
-  },
-  {
-   "id": "973",
-   "judul_kajian": "Muntholaqot Tholibil 'Ilmi (Karya Syaikh Muhammad Husein Ya'kub)",
-   "pengisi_kajian": "Ustadz Ahmad Jahidin, Lc.",
-   "nama_masjid": "Masjid Ali bin Abi Thalib (ABAT)",
-   "kecamatan": "Jatiasih",
-   "kota": "Kota Bekasi",
-   "tanggal": "2027-01-05",
-   "hari": "Selasa",
-   "jam": "Ba'Da Maghrib - Selesai",
-   "sumber": "https://kajiansunnah.info/kajian/muntholaqot-tholibil-ilmi-karya-syaikh-muhammad-husein-yakub-ustadz-ahmad-jahidin-lc-2/",
    "link_online": ""
   },
   {
@@ -3279,19 +3760,6 @@
    "link_online": "https://ihrish.app/kajian/2027-01-06-abu-yahya-badrussalam-masjid-al-ukhuwah/"
   },
   {
-   "id": "436",
-   "judul_kajian": "MT. Rabu Pagi",
-   "pengisi_kajian": "",
-   "nama_masjid": "Masjid Agung Al Azhar (Ruang Utama Masjid)",
-   "kecamatan": "Kebayoran Baru",
-   "kota": "Jakarta Selatan",
-   "tanggal": "2027-01-06",
-   "hari": "Rabu",
-   "jam": "10:00-11:30 WIB",
-   "sumber": "https://masjidagungalazhar.com",
-   "link_online": ""
-  },
-  {
    "id": "112",
    "judul_kajian": "MT. Rabu Pagi (Ruang Utama Masjid)",
    "pengisi_kajian": "tidak ada info",
@@ -3303,6 +3771,19 @@
    "jam": "10:00-11:30 WIB",
    "sumber": "https://masjidagungalazhar.com/program/majelis-taklim-kajian-rutin-masjid-agung-al-azhar",
    "link_online": "tidak ada info"
+  },
+  {
+   "id": "436",
+   "judul_kajian": "MT. Rabu Pagi",
+   "pengisi_kajian": "",
+   "nama_masjid": "Masjid Agung Al Azhar (Ruang Utama Masjid)",
+   "kecamatan": "Kebayoran Baru",
+   "kota": "Jakarta Selatan",
+   "tanggal": "2027-01-06",
+   "hari": "Rabu",
+   "jam": "10:00-11:30 WIB",
+   "sumber": "https://masjidagungalazhar.com",
+   "link_online": ""
   },
   {
    "id": "907",
@@ -3344,17 +3825,17 @@
    "link_online": "https://ihrish.app/kajian/2027-01-06-amrullah-tekko-masjid-nurul-hikmah-tanjung-duren/"
   },
   {
-   "id": "1354",
-   "judul_kajian": "Kitab Asy-Syamaail Al-Muhammadiyyah",
-   "pengisi_kajian": "Ustadz Afdhallul Ziqri",
-   "nama_masjid": "Masjid Al Barkah Sawah Baru",
-   "kecamatan": "Ciputat",
-   "kota": "Kota Tangerang Selatan",
+   "id": "1361",
+   "judul_kajian": "Syarh Sohih Bukhori",
+   "pengisi_kajian": "Ustadz Fachri Basyrahiel",
+   "nama_masjid": "Masjid Al Fattah",
+   "kecamatan": "Jakarta Timur",
+   "kota": "Jakarta Timur",
    "tanggal": "2027-01-06",
    "hari": "Rabu",
    "jam": "18:25",
    "sumber": "ihrish.app",
-   "link_online": "https://ihrish.app/kajian/2027-01-06-afdhallul-ziqri-masjid-al-barkah-sawah-baru/"
+   "link_online": "https://ihrish.app/kajian/2027-01-06-fachri-basyrahiel-masjid-al-fattah/"
   },
   {
    "id": "1350",
@@ -3370,17 +3851,17 @@
    "link_online": "https://ihrish.app/kajian/2027-01-06-imam-syuhada-al-iskandar-masjid-mht/"
   },
   {
-   "id": "1361",
-   "judul_kajian": "Syarh Sohih Bukhori",
-   "pengisi_kajian": "Ustadz Fachri Basyrahiel",
-   "nama_masjid": "Masjid Al Fattah",
-   "kecamatan": "Jakarta Timur",
-   "kota": "Jakarta Timur",
+   "id": "1354",
+   "judul_kajian": "Kitab Asy-Syamaail Al-Muhammadiyyah",
+   "pengisi_kajian": "Ustadz Afdhallul Ziqri",
+   "nama_masjid": "Masjid Al Barkah Sawah Baru",
+   "kecamatan": "Ciputat",
+   "kota": "Kota Tangerang Selatan",
    "tanggal": "2027-01-06",
    "hari": "Rabu",
    "jam": "18:25",
    "sumber": "ihrish.app",
-   "link_online": "https://ihrish.app/kajian/2027-01-06-fachri-basyrahiel-masjid-al-fattah/"
+   "link_online": "https://ihrish.app/kajian/2027-01-06-afdhallul-ziqri-masjid-al-barkah-sawah-baru/"
   },
   {
    "id": "1353",
@@ -3396,16 +3877,16 @@
    "link_online": "https://ihrish.app/kajian/2027-01-06-rido-abu-hafidzh-masjid-ash-shaff/"
   },
   {
-   "id": "906",
-   "judul_kajian": "Kitab Tauhid",
-   "pengisi_kajian": "Ustadz Mukhlis Abu Dzar",
-   "nama_masjid": "Masjid An Nur Pramita",
-   "kecamatan": "Curug",
-   "kota": "Kabupaten Tangerang",
+   "id": "1019",
+   "judul_kajian": "Lisan Arab",
+   "pengisi_kajian": "Ustadz Mas'ud Mahmud Lc.",
+   "nama_masjid": "Masjid Jami' Al-Barkah",
+   "kecamatan": "Cileungsi",
+   "kota": "Kabupaten Bogor",
    "tanggal": "2027-01-06",
    "hari": "Rabu",
    "jam": "Ba'Da Maghrib - Selesai",
-   "sumber": "https://kajiansunnah.info/kajian/kitab-tauhid-ustadz-mukhlis-abu-dzar/",
+   "sumber": "https://kajiansunnah.info/kajian/lisan-arab-ustadz-masud-mahmud-lc-3/",
    "link_online": ""
   },
   {
@@ -3422,42 +3903,29 @@
    "link_online": ""
   },
   {
-   "id": "1019",
-   "judul_kajian": "Lisan Arab",
-   "pengisi_kajian": "Ustadz Mas'ud Mahmud Lc.",
-   "nama_masjid": "Masjid Jami' Al-Barkah",
-   "kecamatan": "Cileungsi",
-   "kota": "Kabupaten Bogor",
+   "id": "974",
+   "judul_kajian": "40 Hadits Seputar Akhlak",
+   "pengisi_kajian": "Ustadz Farhan",
+   "nama_masjid": "Masjid Al-Hakim Pondok Hanifa",
+   "kecamatan": "Pamulang",
+   "kota": "Kota Tangerang Selatan",
    "tanggal": "2027-01-06",
    "hari": "Rabu",
    "jam": "Ba'Da Maghrib - Selesai",
-   "sumber": "https://kajiansunnah.info/kajian/lisan-arab-ustadz-masud-mahmud-lc-3/",
+   "sumber": "https://kajiansunnah.info/kajian/40-hadits-seputar-akhlak-ustadz-farhan/",
    "link_online": ""
   },
   {
-   "id": "1018",
-   "judul_kajian": "Pembahasan Kitab Shahihul Adab Al Islamiyah karya Syaikh Wahid bin Abdussalam Baly",
-   "pengisi_kajian": "Ustadz Bagas Susilo",
-   "nama_masjid": "Masjid An-Nur",
-   "kecamatan": "Cibitung",
-   "kota": "Kabupaten Bekasi",
+   "id": "906",
+   "judul_kajian": "Kitab Tauhid",
+   "pengisi_kajian": "Ustadz Mukhlis Abu Dzar",
+   "nama_masjid": "Masjid An Nur Pramita",
+   "kecamatan": "Curug",
+   "kota": "Kabupaten Tangerang",
    "tanggal": "2027-01-06",
    "hari": "Rabu",
    "jam": "Ba'Da Maghrib - Selesai",
-   "sumber": "https://kajiansunnah.info/kajian/pembahasan-kitab-shahihul-adab-al-islamiyah-karya-syaikh-wahid-bin-abdussalam-baly-ustadz-bagas-susilo-3/",
-   "link_online": ""
-  },
-  {
-   "id": "1016",
-   "judul_kajian": "Kitab Fiqih Do'a dan Dzikir",
-   "pengisi_kajian": "Ustadz Ahmad Ali Rozaq, Lc.",
-   "nama_masjid": "Masjid Al Jihad Paninggilin Utara",
-   "kecamatan": "",
-   "kota": "Kota Tangerang",
-   "tanggal": "2027-01-06",
-   "hari": "Rabu",
-   "jam": "Ba'Da Maghrib - Selesai",
-   "sumber": "https://kajiansunnah.info/kajian/kitab-fiqih-doa-dan-dzikir-ustadz-ahmad-ali-rozaq-lc-2/",
+   "sumber": "https://kajiansunnah.info/kajian/kitab-tauhid-ustadz-mukhlis-abu-dzar/",
    "link_online": ""
   },
   {
@@ -3474,29 +3942,29 @@
    "link_online": ""
   },
   {
-   "id": "974",
-   "judul_kajian": "40 Hadits Seputar Akhlak",
-   "pengisi_kajian": "Ustadz Farhan",
-   "nama_masjid": "Masjid Al-Hakim Pondok Hanifa",
-   "kecamatan": "Pamulang",
-   "kota": "Kota Tangerang Selatan",
+   "id": "1016",
+   "judul_kajian": "Kitab Fiqih Do'a dan Dzikir",
+   "pengisi_kajian": "Ustadz Ahmad Ali Rozaq, Lc.",
+   "nama_masjid": "Masjid Al Jihad Paninggilin Utara",
+   "kecamatan": "",
+   "kota": "Kota Tangerang",
    "tanggal": "2027-01-06",
    "hari": "Rabu",
    "jam": "Ba'Da Maghrib - Selesai",
-   "sumber": "https://kajiansunnah.info/kajian/40-hadits-seputar-akhlak-ustadz-farhan/",
+   "sumber": "https://kajiansunnah.info/kajian/kitab-fiqih-doa-dan-dzikir-ustadz-ahmad-ali-rozaq-lc-2/",
    "link_online": ""
   },
   {
-   "id": "1021",
-   "judul_kajian": "Ad- Daa' Wad-Dawaa'",
-   "pengisi_kajian": "Ustadz Muhammad Yahya",
-   "nama_masjid": "Masjid Al Muhajirin Wal Anshar",
-   "kecamatan": "Limo",
-   "kota": "Kota Depok",
+   "id": "1018",
+   "judul_kajian": "Pembahasan Kitab Shahihul Adab Al Islamiyah karya Syaikh Wahid bin Abdussalam Baly",
+   "pengisi_kajian": "Ustadz Bagas Susilo",
+   "nama_masjid": "Masjid An-Nur",
+   "kecamatan": "Cibitung",
+   "kota": "Kabupaten Bekasi",
    "tanggal": "2027-01-06",
    "hari": "Rabu",
-   "jam": "Ba'Da Subuh - Selesai",
-   "sumber": "https://kajiansunnah.info/kajian/ad-daa-wad-dawaa-ustadz-muhammad-yahya-3/",
+   "jam": "Ba'Da Maghrib - Selesai",
+   "sumber": "https://kajiansunnah.info/kajian/pembahasan-kitab-shahihul-adab-al-islamiyah-karya-syaikh-wahid-bin-abdussalam-baly-ustadz-bagas-susilo-3/",
    "link_online": ""
   },
   {
@@ -3510,6 +3978,19 @@
    "hari": "Rabu",
    "jam": "Ba'Da Subuh - Selesai",
    "sumber": "https://kajiansunnah.info/kajian/adabul-mufrad-ustadz-firmansyah-abu-fauzan-s-os-2/",
+   "link_online": ""
+  },
+  {
+   "id": "1021",
+   "judul_kajian": "Ad- Daa' Wad-Dawaa'",
+   "pengisi_kajian": "Ustadz Muhammad Yahya",
+   "nama_masjid": "Masjid Al Muhajirin Wal Anshar",
+   "kecamatan": "Limo",
+   "kota": "Kota Depok",
+   "tanggal": "2027-01-06",
+   "hari": "Rabu",
+   "jam": "Ba'Da Subuh - Selesai",
+   "sumber": "https://kajiansunnah.info/kajian/ad-daa-wad-dawaa-ustadz-muhammad-yahya-3/",
    "link_online": ""
   },
   {
@@ -3539,17 +4020,17 @@
    "link_online": ""
   },
   {
-   "id": "1369",
-   "judul_kajian": "Kitab Ad-Daa wa Ad-Dawaa",
-   "pengisi_kajian": "Ustadzah Dina Ummu Zuhair",
-   "nama_masjid": "Masjid Baitil Makmur",
-   "kecamatan": "Kelapa Dua",
-   "kota": "Kabupaten Tangerang",
-   "tanggal": "2027-01-07",
-   "hari": "Kamis",
-   "jam": "09:00",
-   "sumber": "ihrish.app",
-   "link_online": "https://ihrish.app/kajian/2027-01-07-dina-ummu-zuhair-masjid-baitil-makmur/"
+   "id": "1571",
+   "judul_kajian": "Tabligh Akbar Memperingati Isra Mi’raj Nabi SAW 1448 H",
+   "pengisi_kajian": "",
+   "nama_masjid": "Masjid Riyadhul Abidin, Jl. Bangka X, Pela Mampang, Mampang Prpt., Jaksel",
+   "kecamatan": "",
+   "kota": "Jakarta Selatan",
+   "tanggal": "2027-01-06",
+   "hari": "Rabu",
+   "jam": "",
+   "sumber": "https://majelis.info/event/tabligh-akbar-isra-miraj-majelis-adh-dhiyaaul-laami-mampang-06-01-2027/",
+   "link_online": ""
   },
   {
    "id": "1366",
@@ -3576,6 +4057,32 @@
    "jam": "09:00",
    "sumber": "ihrish.app",
    "link_online": "https://ihrish.app/kajian/2027-01-07-muflih-safitra-masjid-at-tabayyun/"
+  },
+  {
+   "id": "1369",
+   "judul_kajian": "Kitab Ad-Daa wa Ad-Dawaa",
+   "pengisi_kajian": "Ustadzah Dina Ummu Zuhair",
+   "nama_masjid": "Masjid Baitil Makmur",
+   "kecamatan": "Kelapa Dua",
+   "kota": "Kabupaten Tangerang",
+   "tanggal": "2027-01-07",
+   "hari": "Kamis",
+   "jam": "09:00",
+   "sumber": "ihrish.app",
+   "link_online": "https://ihrish.app/kajian/2027-01-07-dina-ummu-zuhair-masjid-baitil-makmur/"
+  },
+  {
+   "id": "1573",
+   "judul_kajian": "Kajian Spesial - Sambut Ramadhan: Menata Hati dengan Petunjuk Al-Qur'an",
+   "pengisi_kajian": "Al Hafidz Al Muqri Syeikh Ali Abdurrahman Baharmi, Ust. Abdullah Yahya, Lc., M.E. Sy.",
+   "nama_masjid": "Masjid Jami Bintaro Jaya",
+   "kecamatan": "",
+   "kota": "Kota Tangerang Selatan",
+   "tanggal": "2027-01-07",
+   "hari": "Kamis",
+   "jam": "09.00 WIB s.d. Selesai",
+   "sumber": "ig:mjbj.id:DhrQ20RqIbg",
+   "link_online": "https://www.instagram.com/p/DhrQ20RqIbg/"
   },
   {
    "id": "1364",
@@ -3617,6 +4124,19 @@
    "link_online": "https://ihrish.app/kajian/2027-01-07-aldhi-ferdian-masjid-jami-al-jihad/"
   },
   {
+   "id": "1591",
+   "judul_kajian": "Hadits-Hadits Perbaikan Hati (Muslimah)",
+   "pengisi_kajian": "Cecep Nurrohman, M.A",
+   "nama_masjid": "Masjid Al-Barkah Cileungsi",
+   "kecamatan": "Cileungsi",
+   "kota": "Kota Bogor",
+   "tanggal": "2027-01-07",
+   "hari": "Kamis",
+   "jam": "Ba'da Ashar",
+   "sumber": "poster:poster8.jpeg",
+   "link_online": ""
+  },
+  {
    "id": "910",
    "judul_kajian": "Hadits-Hadits Perbaikan Hati",
    "pengisi_kajian": "Ustadz Abu Zaid Cecep Nurrohman, Lc., M.A.",
@@ -3643,16 +4163,16 @@
    "link_online": ""
   },
   {
-   "id": "909",
-   "judul_kajian": "Karakteristik Manhaj Ahlu Sunnah Wal Jama'ah",
-   "pengisi_kajian": "Ustadz Muhammad Ibrahim Muslim",
-   "nama_masjid": "Masjid Jami' Al-Barkah",
-   "kecamatan": "Cileungsi",
-   "kota": "Kabupaten Bogor",
+   "id": "1022",
+   "judul_kajian": "Fiqih Muyassar (Khusus Akhwat)",
+   "pengisi_kajian": "Ustadz Afdhol Noverdi, Lc.",
+   "nama_masjid": "Masjid Al Jihad Paninggilin Utara",
+   "kecamatan": "",
+   "kota": "Kota Tangerang",
    "tanggal": "2027-01-07",
    "hari": "Kamis",
    "jam": "Ba'Da Maghrib - Selesai",
-   "sumber": "https://kajiansunnah.info/kajian/karakteristik-manhaj-ahlu-sunnah-wal-jamaah-ustadz-muhammad-ibrahim-muslim-2/",
+   "sumber": "https://kajiansunnah.info/kajian/fiqih-muyassar-khusus-akhwat-ustadz-afdhol-noverdi-lc/",
    "link_online": ""
   },
   {
@@ -3669,19 +4189,6 @@
    "link_online": ""
   },
   {
-   "id": "1022",
-   "judul_kajian": "Fiqih Muyassar (Khusus Akhwat)",
-   "pengisi_kajian": "Ustadz Afdhol Noverdi, Lc.",
-   "nama_masjid": "Masjid Al Jihad Paninggilin Utara",
-   "kecamatan": "",
-   "kota": "Kota Tangerang",
-   "tanggal": "2027-01-07",
-   "hari": "Kamis",
-   "jam": "Ba'Da Maghrib - Selesai",
-   "sumber": "https://kajiansunnah.info/kajian/fiqih-muyassar-khusus-akhwat-ustadz-afdhol-noverdi-lc/",
-   "link_online": ""
-  },
-  {
    "id": "908",
    "judul_kajian": "Syirik Kecil Mencaci Maki Masa",
    "pengisi_kajian": "Ustadz Rahmat Hidayat Syamsurizal, Lc., M.Ag",
@@ -3692,6 +4199,19 @@
    "hari": "Kamis",
    "jam": "Ba'Da Maghrib - Selesai",
    "sumber": "https://kajiansunnah.info/kajian/syirik-kecil-mencaci-maki-masa-ustadz-rahmat-hidayat-syamsurizal-lc-m-ag/",
+   "link_online": ""
+  },
+  {
+   "id": "909",
+   "judul_kajian": "Karakteristik Manhaj Ahlu Sunnah Wal Jama'ah",
+   "pengisi_kajian": "Ustadz Muhammad Ibrahim Muslim",
+   "nama_masjid": "Masjid Jami' Al-Barkah",
+   "kecamatan": "Cileungsi",
+   "kota": "Kabupaten Bogor",
+   "tanggal": "2027-01-07",
+   "hari": "Kamis",
+   "jam": "Ba'Da Maghrib - Selesai",
+   "sumber": "https://kajiansunnah.info/kajian/karakteristik-manhaj-ahlu-sunnah-wal-jamaah-ustadz-muhammad-ibrahim-muslim-2/",
    "link_online": ""
   },
   {
@@ -3708,6 +4228,19 @@
    "link_online": ""
   },
   {
+   "id": "1572",
+   "judul_kajian": "Peringatan Isra Mi’raj Nabi Muhammad SAW",
+   "pengisi_kajian": "",
+   "nama_masjid": "Majelis Ta’lim An-Nur, Keramat Empang Bogor",
+   "kecamatan": "",
+   "kota": "Kota Bogor",
+   "tanggal": "2027-01-07",
+   "hari": "Kamis",
+   "jam": "Bada Ashar dan Ba’da Isya",
+   "sumber": "https://majelis.info/event/peringatan-isra-miraj-majelis-talim-an-nur-bogor-07-01-2027/",
+   "link_online": ""
+  },
+  {
    "id": "1088",
    "judul_kajian": "Kajian Muslimah : Fiqih",
    "pengisi_kajian": "Ust. Abdullah Haidir, Lc.",
@@ -3718,19 +4251,6 @@
    "hari": "Kamis",
    "jam": "Dhuha",
    "sumber": "poster:poster2.jpeg",
-   "link_online": ""
-  },
-  {
-   "id": "450",
-   "judul_kajian": "MT. Tafsir Jumat Pagi",
-   "pengisi_kajian": "",
-   "nama_masjid": "Masjid Agung Al Azhar (Aula Buya Hamka)",
-   "kecamatan": "Kebayoran Baru",
-   "kota": "Jakarta Selatan",
-   "tanggal": "2027-01-08",
-   "hari": "Jumat",
-   "jam": "08:30-10:00 WIB",
-   "sumber": "https://masjidagungalazhar.com",
    "link_online": ""
   },
   {
@@ -3745,6 +4265,19 @@
    "jam": "08:30-10:00 WIB",
    "sumber": "https://masjidagungalazhar.com/program/majelis-taklim-kajian-rutin-masjid-agung-al-azhar",
    "link_online": "tidak ada info"
+  },
+  {
+   "id": "450",
+   "judul_kajian": "MT. Tafsir Jumat Pagi",
+   "pengisi_kajian": "",
+   "nama_masjid": "Masjid Agung Al Azhar (Aula Buya Hamka)",
+   "kecamatan": "Kebayoran Baru",
+   "kota": "Jakarta Selatan",
+   "tanggal": "2027-01-08",
+   "hari": "Jumat",
+   "jam": "08:30-10:00 WIB",
+   "sumber": "https://masjidagungalazhar.com",
+   "link_online": ""
   },
   {
    "id": "1375",
@@ -3773,17 +4306,17 @@
    "link_online": "https://ihrish.app/kajian/2027-01-08-abu-muhammadain-masjid-al-hidayah/"
   },
   {
-   "id": "1374",
+   "id": "1383",
    "judul_kajian": "Khutbah Jum'at",
-   "pengisi_kajian": "Ustadz Zaki Yamani",
-   "nama_masjid": "Masjid As-Sunnah Bintaro",
-   "kecamatan": "Pondok Aren",
+   "pengisi_kajian": "Ustadz Sohibul Umam",
+   "nama_masjid": "Masjid Al Barkah Sawah Baru",
+   "kecamatan": "Ciputat",
    "kota": "Kota Tangerang Selatan",
    "tanggal": "2027-01-08",
    "hari": "Jumat",
    "jam": "12:12",
    "sumber": "ihrish.app",
-   "link_online": "https://ihrish.app/kajian/2027-01-08-zaki-yamani-masjid-as-sunnah-bintaro/"
+   "link_online": "https://ihrish.app/kajian/2027-01-08-sohibul-umam-masjid-al-barkah-sawah-baru/"
   },
   {
    "id": "1382",
@@ -3799,17 +4332,17 @@
    "link_online": "https://ihrish.app/kajian/2027-01-08-abdul-aziz-al-owainy-masjid-nur-salma/"
   },
   {
-   "id": "1383",
+   "id": "1374",
    "judul_kajian": "Khutbah Jum'at",
-   "pengisi_kajian": "Ustadz Sohibul Umam",
-   "nama_masjid": "Masjid Al Barkah Sawah Baru",
-   "kecamatan": "Ciputat",
+   "pengisi_kajian": "Ustadz Zaki Yamani",
+   "nama_masjid": "Masjid As-Sunnah Bintaro",
+   "kecamatan": "Pondok Aren",
    "kota": "Kota Tangerang Selatan",
    "tanggal": "2027-01-08",
    "hari": "Jumat",
    "jam": "12:12",
    "sumber": "ihrish.app",
-   "link_online": "https://ihrish.app/kajian/2027-01-08-sohibul-umam-masjid-al-barkah-sawah-baru/"
+   "link_online": "https://ihrish.app/kajian/2027-01-08-zaki-yamani-masjid-as-sunnah-bintaro/"
   },
   {
    "id": "1377",
@@ -3838,6 +4371,19 @@
    "link_online": "https://ihrish.app/kajian/2027-01-08-ahmad-ali-rozaq-masjid-al-barkah-sawah-baru/"
   },
   {
+   "id": "1380",
+   "judul_kajian": "Kajian Kitab",
+   "pengisi_kajian": "Ustadz Ahmad Suhaimi",
+   "nama_masjid": "Masjid Baiturrahman Duri Kepa",
+   "kecamatan": "Kebon Jeruk",
+   "kota": "Jakarta Barat",
+   "tanggal": "2027-01-08",
+   "hari": "Jumat",
+   "jam": "18:26",
+   "sumber": "ihrish.app",
+   "link_online": "https://ihrish.app/kajian/2027-01-08-ahmad-suhaimi-masjid-baiturrahman-duri-kepa/"
+  },
+  {
    "id": "1379",
    "judul_kajian": "Surat Al-Muthaffifin",
    "pengisi_kajian": "Ustadz Nizar Sa'ad Jabal",
@@ -3851,17 +4397,17 @@
    "link_online": "https://ihrish.app/kajian/2027-01-08-nizar-sa-ad-jabal-masjid-at-tiin-asem-baris/"
   },
   {
-   "id": "1380",
-   "judul_kajian": "Kajian Kitab",
-   "pengisi_kajian": "Ustadz Ahmad Suhaimi",
-   "nama_masjid": "Masjid Baiturrahman Duri Kepa",
-   "kecamatan": "Kebon Jeruk",
-   "kota": "Jakarta Barat",
+   "id": "1635",
+   "judul_kajian": "Tabligh Akbar Maulid & Isra Miraj Nabi Muhammad SAW",
+   "pengisi_kajian": "Al Habib Abdullah Bin Ali Bin Sholeh Al Athhas, KH. Muhidir Hasbi ( Kyai Sebret )",
+   "nama_masjid": "Kp. Rawa Banteng Gadog Rt 02 Rw 01 Desa Mekarwangi Kecamatan Cikarang Barat Bekasi",
+   "kecamatan": "",
+   "kota": "Kota Bekasi",
    "tanggal": "2027-01-08",
    "hari": "Jumat",
-   "jam": "18:26",
-   "sumber": "ihrish.app",
-   "link_online": "https://ihrish.app/kajian/2027-01-08-ahmad-suhaimi-masjid-baiturrahman-duri-kepa/"
+   "jam": "19.00 WIB",
+   "sumber": "https://majelis.info/event/tabligh-akbar-maulid-isra-miraj-cikarang-barat-bekasi-08-01-2027/",
+   "link_online": ""
   },
   {
    "id": "1089",
@@ -3877,19 +4423,6 @@
    "link_online": ""
   },
   {
-   "id": "975",
-   "judul_kajian": "Kajian Ummahat: Fiqih Wanita",
-   "pengisi_kajian": "Ustadz Abu Yahya Badrusalam, Lc.",
-   "nama_masjid": "Masjid Al Ukhuwah",
-   "kecamatan": "",
-   "kota": "Kota Depok",
-   "tanggal": "2027-01-08",
-   "hari": "Jumat",
-   "jam": "Ba'Da Maghrib - Selesai",
-   "sumber": "https://kajiansunnah.info/kajian/kajian-ummahat-fiqih-wanita-ustadz-abu-yahya-badrusalam-lc/",
-   "link_online": ""
-  },
-  {
    "id": "643",
    "judul_kajian": "Kitab 339 Permasalahan Jahiliah",
    "pengisi_kajian": "Ust. Yaumil Akhir, S.Pd.I, Lc, M.Ag",
@@ -3900,6 +4433,19 @@
    "hari": "Jumat",
    "jam": "Ba'Da Maghrib - Selesai",
    "sumber": "https://kajiansunnah.info/kajian/kitab-339-permasalahan-jahiliah-ust-yaumil-akhir-s-pd-i-lc-m-ag-3/",
+   "link_online": ""
+  },
+  {
+   "id": "975",
+   "judul_kajian": "Kajian Ummahat: Fiqih Wanita",
+   "pengisi_kajian": "Ustadz Abu Yahya Badrusalam, Lc.",
+   "nama_masjid": "Masjid Al Ukhuwah",
+   "kecamatan": "",
+   "kota": "Kota Depok",
+   "tanggal": "2027-01-08",
+   "hari": "Jumat",
+   "jam": "Ba'Da Maghrib - Selesai",
+   "sumber": "https://kajiansunnah.info/kajian/kajian-ummahat-fiqih-wanita-ustadz-abu-yahya-badrusalam-lc/",
    "link_online": ""
   },
   {
@@ -3955,19 +4501,6 @@
    "link_online": "https://ihrish.app/kajian/2027-01-09-muhammad-nuzul-dzikri-masjid-nurul-iman-blok-m/"
   },
   {
-   "id": "422",
-   "judul_kajian": "MT. Sabtu Pagi",
-   "pengisi_kajian": "",
-   "nama_masjid": "Masjid Agung Al Azhar (Ruang Kelas ABH)",
-   "kecamatan": "Kebayoran Baru",
-   "kota": "Jakarta Selatan",
-   "tanggal": "2027-01-09",
-   "hari": "Sabtu",
-   "jam": "08:00-10:00 WIB",
-   "sumber": "https://masjidagungalazhar.com",
-   "link_online": ""
-  },
-  {
    "id": "114",
    "judul_kajian": "MT. Sabtu Pagi (Ruang Kelas ABH)",
    "pengisi_kajian": "tidak ada info",
@@ -3979,6 +4512,19 @@
    "jam": "08:00-10:00 WIB",
    "sumber": "https://masjidagungalazhar.com/program/majelis-taklim-kajian-rutin-masjid-agung-al-azhar",
    "link_online": "tidak ada info"
+  },
+  {
+   "id": "422",
+   "judul_kajian": "MT. Sabtu Pagi",
+   "pengisi_kajian": "",
+   "nama_masjid": "Masjid Agung Al Azhar (Ruang Kelas ABH)",
+   "kecamatan": "Kebayoran Baru",
+   "kota": "Jakarta Selatan",
+   "tanggal": "2027-01-09",
+   "hari": "Sabtu",
+   "jam": "08:00-10:00 WIB",
+   "sumber": "https://masjidagungalazhar.com",
+   "link_online": ""
   },
   {
    "id": "981",
@@ -4046,19 +4592,6 @@
    "link_online": ""
   },
   {
-   "id": "1395",
-   "judul_kajian": "Storie of Sahaba",
-   "pengisi_kajian": "Kak Agung Tyo",
-   "nama_masjid": "Masjid Al Lathiif",
-   "kecamatan": "Mekar Jaya",
-   "kota": "Kota Depok",
-   "tanggal": "2027-01-09",
-   "hari": "Sabtu",
-   "jam": "13:00",
-   "sumber": "ihrish.app",
-   "link_online": "https://ihrish.app/kajian/2027-01-09-kak-agung-tyo-masjid-al-lathiif/"
-  },
-  {
    "id": "1396",
    "judul_kajian": "Ultimate Love",
    "pengisi_kajian": "Ustadz Abu Fahd Ega",
@@ -4070,6 +4603,19 @@
    "jam": "13:00",
    "sumber": "ihrish.app",
    "link_online": "https://ihrish.app/kajian/2027-01-09-abu-fahd-ega-masjid-al-lathiif/"
+  },
+  {
+   "id": "1395",
+   "judul_kajian": "Storie of Sahaba",
+   "pengisi_kajian": "Kak Agung Tyo",
+   "nama_masjid": "Masjid Al Lathiif",
+   "kecamatan": "Mekar Jaya",
+   "kota": "Kota Depok",
+   "tanggal": "2027-01-09",
+   "hari": "Sabtu",
+   "jam": "13:00",
+   "sumber": "ihrish.app",
+   "link_online": "https://ihrish.app/kajian/2027-01-09-kak-agung-tyo-masjid-al-lathiif/"
   },
   {
    "id": "1390",
@@ -4137,19 +4683,6 @@
    "link_online": ""
   },
   {
-   "id": "1398",
-   "judul_kajian": "Pokok-Pokok Dakwah Salaf",
-   "pengisi_kajian": "Ustadz Ahmad Zainuddin",
-   "nama_masjid": "Masjid Al Barkah Cileungsi",
-   "kecamatan": "Cileungsi",
-   "kota": "Kabupaten Bogor",
-   "tanggal": "2027-01-09",
-   "hari": "Sabtu",
-   "jam": "18:26",
-   "sumber": "ihrish.app",
-   "link_online": "https://ihrish.app/kajian/2027-01-09-ahmad-zainuddin-masjid-al-barkah-cileungsi/"
-  },
-  {
    "id": "1400",
    "judul_kajian": "Riyadhus Shalihin Kitab Fadhilah Amal",
    "pengisi_kajian": "Ustadz Nizar Sa'ad Jabal",
@@ -4161,6 +4694,19 @@
    "jam": "18:26",
    "sumber": "ihrish.app",
    "link_online": "https://ihrish.app/kajian/2027-01-09-nizar-sa-ad-jabal-masjid-kubah-9-al-muhajirin/"
+  },
+  {
+   "id": "1398",
+   "judul_kajian": "Pokok-Pokok Dakwah Salaf",
+   "pengisi_kajian": "Ustadz Ahmad Zainuddin",
+   "nama_masjid": "Masjid Al Barkah Cileungsi",
+   "kecamatan": "Cileungsi",
+   "kota": "Kabupaten Bogor",
+   "tanggal": "2027-01-09",
+   "hari": "Sabtu",
+   "jam": "18:26",
+   "sumber": "ihrish.app",
+   "link_online": "https://ihrish.app/kajian/2027-01-09-ahmad-zainuddin-masjid-al-barkah-cileungsi/"
   },
   {
    "id": "1391",
@@ -4202,16 +4748,16 @@
    "link_online": "https://ihrish.app/kajian/2027-01-09-muhammad-abduh-tuasikal-masjid-al-lathiif/"
   },
   {
-   "id": "1077",
-   "judul_kajian": "Kontemporer Tematik",
-   "pengisi_kajian": "Ustadz Badruzaman Lc.",
-   "nama_masjid": "Masjid Daarussalaam",
-   "kecamatan": "Cimanggis",
-   "kota": "Kota Depok",
+   "id": "1574",
+   "judul_kajian": "Safari Da’wah Majlis Da’wah Al ‘Adni Dan Peringatan Isra Mi’raj Nabi Agung Muhammad SAW",
+   "pengisi_kajian": "Al Habib Ahmad Fahmy Bin Abubakar Al ‘Aydarus",
+   "nama_masjid": "Majlis Da’wah Al ‘Adni Korwil Cikarang, Kp. Gebang, RT.06/RW.03, Desa Sukaragam, Kec. Serang Baru, Kab. Bekasi",
+   "kecamatan": "",
+   "kota": "Kota Bekasi",
    "tanggal": "2027-01-09",
    "hari": "Sabtu",
-   "jam": "Ba'da Maghrib",
-   "sumber": "poster:poster2.jpeg",
+   "jam": "20.00 WIB s/d selesai",
+   "sumber": "https://majelis.info/event/safari-dawah-isra-miraj-al-habib-ahmad-fahmy-bekasi-09-01-2027/",
    "link_online": ""
   },
   {
@@ -4228,16 +4774,29 @@
    "link_online": "tidak ada info"
   },
   {
-   "id": "979",
-   "judul_kajian": "Fiqih Muamalah",
-   "pengisi_kajian": "Ustadz Abdul Barr",
-   "nama_masjid": "Masjid Al-Hakim Pondok Hanifa",
-   "kecamatan": "Pamulang",
-   "kota": "Kota Tangerang Selatan",
+   "id": "1077",
+   "judul_kajian": "Kontemporer Tematik",
+   "pengisi_kajian": "Ustadz Badruzaman Lc.",
+   "nama_masjid": "Masjid Daarussalaam",
+   "kecamatan": "Cimanggis",
+   "kota": "Kota Depok",
+   "tanggal": "2027-01-09",
+   "hari": "Sabtu",
+   "jam": "Ba'da Maghrib",
+   "sumber": "poster:poster2.jpeg",
+   "link_online": ""
+  },
+  {
+   "id": "976",
+   "judul_kajian": "Kajian Kitab Ushulus Sunnah",
+   "pengisi_kajian": "Ustadz Abdul Halim, S.Pd.",
+   "nama_masjid": "Masjid Al Ukhuwah",
+   "kecamatan": "",
+   "kota": "Kota Depok",
    "tanggal": "2027-01-09",
    "hari": "Sabtu",
    "jam": "Ba'Da Maghrib - Selesai",
-   "sumber": "https://kajiansunnah.info/kajian/fiqih-muamalah-ustadz-abdul-barr/",
+   "sumber": "https://kajiansunnah.info/kajian/kajian-kitab-ushulus-sunnah-ustadz-abdul-halim-s-pd/",
    "link_online": ""
   },
   {
@@ -4254,6 +4813,19 @@
    "link_online": ""
   },
   {
+   "id": "979",
+   "judul_kajian": "Fiqih Muamalah",
+   "pengisi_kajian": "Ustadz Abdul Barr",
+   "nama_masjid": "Masjid Al-Hakim Pondok Hanifa",
+   "kecamatan": "Pamulang",
+   "kota": "Kota Tangerang Selatan",
+   "tanggal": "2027-01-09",
+   "hari": "Sabtu",
+   "jam": "Ba'Da Maghrib - Selesai",
+   "sumber": "https://kajiansunnah.info/kajian/fiqih-muamalah-ustadz-abdul-barr/",
+   "link_online": ""
+  },
+  {
    "id": "977",
    "judul_kajian": "Siapa Jagoan di Hatimu? Layar HP atau Ayah Bunda",
    "pengisi_kajian": "Kak Novtriadi, Lc., M.Pd.",
@@ -4264,19 +4836,6 @@
    "hari": "Sabtu",
    "jam": "Ba'Da Maghrib - Selesai",
    "sumber": "https://kajiansunnah.info/kajian/siapa-jagoan-di-hatimu-layar-hp-atau-ayah-bunda-kak-novtriadi-lc-m-pd/",
-   "link_online": ""
-  },
-  {
-   "id": "976",
-   "judul_kajian": "Kajian Kitab Ushulus Sunnah",
-   "pengisi_kajian": "Ustadz Abdul Halim, S.Pd.",
-   "nama_masjid": "Masjid Al Ukhuwah",
-   "kecamatan": "",
-   "kota": "Kota Depok",
-   "tanggal": "2027-01-09",
-   "hari": "Sabtu",
-   "jam": "Ba'Da Maghrib - Selesai",
-   "sumber": "https://kajiansunnah.info/kajian/kajian-kitab-ushulus-sunnah-ustadz-abdul-halim-s-pd/",
    "link_online": ""
   },
   {
@@ -4449,19 +5008,6 @@
    "link_online": ""
   },
   {
-   "id": "445",
-   "judul_kajian": "MT. Ahad Pagi",
-   "pengisi_kajian": "",
-   "nama_masjid": "Masjid Agung Al Azhar (Ruang Utama Masjid)",
-   "kecamatan": "Kebayoran Baru",
-   "kota": "Jakarta Selatan",
-   "tanggal": "2027-01-10",
-   "hari": "Ahad",
-   "jam": "10:00-11:30 WIB",
-   "sumber": "https://masjidagungalazhar.com",
-   "link_online": ""
-  },
-  {
    "id": "116",
    "judul_kajian": "MT. Ahad Pagi (Ruang Utama Masjid)",
    "pengisi_kajian": "tidak ada info",
@@ -4473,6 +5019,19 @@
    "jam": "10:00-11:30 WIB",
    "sumber": "https://masjidagungalazhar.com/program/majelis-taklim-kajian-rutin-masjid-agung-al-azhar",
    "link_online": "tidak ada info"
+  },
+  {
+   "id": "445",
+   "judul_kajian": "MT. Ahad Pagi",
+   "pengisi_kajian": "",
+   "nama_masjid": "Masjid Agung Al Azhar (Ruang Utama Masjid)",
+   "kecamatan": "Kebayoran Baru",
+   "kota": "Jakarta Selatan",
+   "tanggal": "2027-01-10",
+   "hari": "Ahad",
+   "jam": "10:00-11:30 WIB",
+   "sumber": "https://masjidagungalazhar.com",
+   "link_online": ""
   },
   {
    "id": "1411",
@@ -4553,19 +5112,6 @@
    "link_online": "https://ihrish.app/kajian/2027-01-10-uki-kautsar-masjid-al-lathiif/"
   },
   {
-   "id": "920",
-   "judul_kajian": "Mengenal Tauhid",
-   "pengisi_kajian": "Ustadz Aldhi Ferdian, Lc.",
-   "nama_masjid": "Masjid Nurul Falah Meruya Utara",
-   "kecamatan": "Kembangan",
-   "kota": "Jakarta Barat",
-   "tanggal": "2027-01-10",
-   "hari": "Ahad",
-   "jam": "Ba'Da Ashar - Selesai",
-   "sumber": "https://kajiansunnah.info/kajian/mengenal-tauhid-ustadz-aldhi-ferdian-lc/",
-   "link_online": ""
-  },
-  {
    "id": "918",
    "judul_kajian": "Al-Ushul Ats-Tsalatsah (Landasan Utama Akidah Islam) Karya Imam Muhammad Bin Abdul Wahhab",
    "pengisi_kajian": "Ustadz Irfan Halim, Lc., M.H.",
@@ -4576,6 +5122,19 @@
    "hari": "Ahad",
    "jam": "Ba'Da Ashar - Selesai",
    "sumber": "https://kajiansunnah.info/kajian/al-ushul-ats-tsalatsah-landasan-utama-akidah-islam-karya-imam-muhammad-bin-abdul-wahhab-ustadz-irfan-halim-lc-m-h/",
+   "link_online": ""
+  },
+  {
+   "id": "920",
+   "judul_kajian": "Mengenal Tauhid",
+   "pengisi_kajian": "Ustadz Aldhi Ferdian, Lc.",
+   "nama_masjid": "Masjid Nurul Falah Meruya Utara",
+   "kecamatan": "Kembangan",
+   "kota": "Jakarta Barat",
+   "tanggal": "2027-01-10",
+   "hari": "Ahad",
+   "jam": "Ba'Da Ashar - Selesai",
+   "sumber": "https://kajiansunnah.info/kajian/mengenal-tauhid-ustadz-aldhi-ferdian-lc/",
    "link_online": ""
   },
   {
@@ -4592,16 +5151,16 @@
    "link_online": ""
   },
   {
-   "id": "985",
-   "judul_kajian": "10 Kaidah Penyucian Jiwa (Bag 16)",
-   "pengisi_kajian": "Ustadz Aldhi Ferdian, Lc.",
-   "nama_masjid": "Masjid Al Hijrah Flamine",
-   "kecamatan": "Pd. Aren",
+   "id": "984",
+   "judul_kajian": "Tafsir Al-Quran Juz 30",
+   "pengisi_kajian": "Ustadz Dr. Zaki Yamani",
+   "nama_masjid": "Masjid Al-Hakim Pondok Hanifa",
+   "kecamatan": "Pamulang",
    "kota": "Kota Tangerang Selatan",
    "tanggal": "2027-01-10",
    "hari": "Ahad",
    "jam": "Ba'Da Maghrib - Selesai",
-   "sumber": "https://kajiansunnah.info/kajian/10-kaidah-penyucian-jiwa-bag-16-ustadz-aldhi-ferdian-lc/",
+   "sumber": "https://kajiansunnah.info/kajian/tafsir-al-quran-juz-30-ustadz-dr-zaki-yamani/",
    "link_online": ""
   },
   {
@@ -4618,16 +5177,16 @@
    "link_online": ""
   },
   {
-   "id": "984",
-   "judul_kajian": "Tafsir Al-Quran Juz 30",
-   "pengisi_kajian": "Ustadz Dr. Zaki Yamani",
-   "nama_masjid": "Masjid Al-Hakim Pondok Hanifa",
-   "kecamatan": "Pamulang",
+   "id": "985",
+   "judul_kajian": "10 Kaidah Penyucian Jiwa (Bag 16)",
+   "pengisi_kajian": "Ustadz Aldhi Ferdian, Lc.",
+   "nama_masjid": "Masjid Al Hijrah Flamine",
+   "kecamatan": "Pd. Aren",
    "kota": "Kota Tangerang Selatan",
    "tanggal": "2027-01-10",
    "hari": "Ahad",
    "jam": "Ba'Da Maghrib - Selesai",
-   "sumber": "https://kajiansunnah.info/kajian/tafsir-al-quran-juz-30-ustadz-dr-zaki-yamani/",
+   "sumber": "https://kajiansunnah.info/kajian/10-kaidah-penyucian-jiwa-bag-16-ustadz-aldhi-ferdian-lc/",
    "link_online": ""
   },
   {
@@ -4787,19 +5346,6 @@
    "link_online": "tidak ada info"
   },
   {
-   "id": "921",
-   "judul_kajian": "Kajian Hadist Arbain Nawawiyah",
-   "pengisi_kajian": "Ustadz Fadhil Huwady, Lc.",
-   "nama_masjid": "Masjid HSI Al Kautsar",
-   "kecamatan": "Mustika Jaya",
-   "kota": "Kota Bekasi",
-   "tanggal": "2027-01-11",
-   "hari": "Senin",
-   "jam": "Ba'Da Maghrib - Selesai",
-   "sumber": "https://kajiansunnah.info/kajian/kajian-hadist-arbain-nawawiyah-ustadz-fadhil-huwady-lc/",
-   "link_online": ""
-  },
-  {
    "id": "922",
    "judul_kajian": "Faedah-faedah dari Surat Al Fatihah karya Syaikh Muhammad bin Abdul Wahhab",
    "pengisi_kajian": "Dr. Hidayatullah Ismail, Lc., M.A.",
@@ -4810,6 +5356,19 @@
    "hari": "Senin",
    "jam": "Ba'Da Maghrib - Selesai",
    "sumber": "https://kajiansunnah.info/kajian/faedah-faedah-dari-surat-al-fatihah-karya-syaikh-muhammad-bin-abdul-wahhab-dr-hidayatullah-ismail-lc-m-a/",
+   "link_online": ""
+  },
+  {
+   "id": "921",
+   "judul_kajian": "Kajian Hadist Arbain Nawawiyah",
+   "pengisi_kajian": "Ustadz Fadhil Huwady, Lc.",
+   "nama_masjid": "Masjid HSI Al Kautsar",
+   "kecamatan": "Mustika Jaya",
+   "kota": "Kota Bekasi",
+   "tanggal": "2027-01-11",
+   "hari": "Senin",
+   "jam": "Ba'Da Maghrib - Selesai",
+   "sumber": "https://kajiansunnah.info/kajian/kajian-hadist-arbain-nawawiyah-ustadz-fadhil-huwady-lc/",
    "link_online": ""
   },
   {
@@ -4904,6 +5463,19 @@
    "link_online": "https://ihrish.app/kajian/2027-01-12-abu-yahya-badrussalam-masjid-al-barkah-cileungsi-malam/"
   },
   {
+   "id": "1592",
+   "judul_kajian": "Kitab Tauhid (Khusus Muslimah)",
+   "pengisi_kajian": "Badru Salam, Lc.",
+   "nama_masjid": "Masjid Al-Barkah Cileungsi",
+   "kecamatan": "Cileungsi",
+   "kota": "Kota Bogor",
+   "tanggal": "2027-01-12",
+   "hari": "Selasa",
+   "jam": "Ba'da Ashar s.d Selesai",
+   "sumber": "poster:poster8.jpeg",
+   "link_online": ""
+  },
+  {
    "id": "1084",
    "judul_kajian": "Aqidah Ahlussunah Waljama'ah",
    "pengisi_kajian": "Ust. Sulam Mustareja",
@@ -4930,19 +5502,6 @@
    "link_online": "https://ihrish.app/kajian/2027-01-13-subhan-bawazier-masjid-at-tabayyun/"
   },
   {
-   "id": "1422",
-   "judul_kajian": "Kitab Qawa'id Fii Tauhid",
-   "pengisi_kajian": "Ustadz Abu Yahya Badrussalam",
-   "nama_masjid": "Masjid Al Barkah Sawah Baru",
-   "kecamatan": "Ciputat",
-   "kota": "Kota Tangerang Selatan",
-   "tanggal": "2027-01-13",
-   "hari": "Rabu",
-   "jam": "09:00",
-   "sumber": "ihrish.app",
-   "link_online": "https://ihrish.app/kajian/2027-01-13-abu-yahya-badrussalam-masjid-al-barkah-sawah-baru/"
-  },
-  {
    "id": "1425",
    "judul_kajian": "Al-Mulakhkhash",
    "pengisi_kajian": "Ustadz Sofyan Chalid Ruray",
@@ -4956,17 +5515,17 @@
    "link_online": "https://ihrish.app/kajian/2027-01-13-sofyan-chalid-ruray-masjid-al-hakim/"
   },
   {
-   "id": "440",
-   "judul_kajian": "MT. Rabu Pagi",
-   "pengisi_kajian": "",
-   "nama_masjid": "Masjid Agung Al Azhar (Ruang Utama Masjid)",
-   "kecamatan": "Kebayoran Baru",
-   "kota": "Jakarta Selatan",
+   "id": "1422",
+   "judul_kajian": "Kitab Qawa'id Fii Tauhid",
+   "pengisi_kajian": "Ustadz Abu Yahya Badrussalam",
+   "nama_masjid": "Masjid Al Barkah Sawah Baru",
+   "kecamatan": "Ciputat",
+   "kota": "Kota Tangerang Selatan",
    "tanggal": "2027-01-13",
    "hari": "Rabu",
-   "jam": "10:00-11:30 WIB",
-   "sumber": "https://masjidagungalazhar.com",
-   "link_online": ""
+   "jam": "09:00",
+   "sumber": "ihrish.app",
+   "link_online": "https://ihrish.app/kajian/2027-01-13-abu-yahya-badrussalam-masjid-al-barkah-sawah-baru/"
   },
   {
    "id": "119",
@@ -4980,6 +5539,19 @@
    "jam": "10:00-11:30 WIB",
    "sumber": "https://masjidagungalazhar.com/program/majelis-taklim-kajian-rutin-masjid-agung-al-azhar",
    "link_online": "tidak ada info"
+  },
+  {
+   "id": "440",
+   "judul_kajian": "MT. Rabu Pagi",
+   "pengisi_kajian": "",
+   "nama_masjid": "Masjid Agung Al Azhar (Ruang Utama Masjid)",
+   "kecamatan": "Kebayoran Baru",
+   "kota": "Jakarta Selatan",
+   "tanggal": "2027-01-13",
+   "hari": "Rabu",
+   "jam": "10:00-11:30 WIB",
+   "sumber": "https://masjidagungalazhar.com",
+   "link_online": ""
   },
   {
    "id": "1423",
@@ -5034,6 +5606,19 @@
    "link_online": "https://ihrish.app/kajian/2027-01-13-farhan-abu-furaihan-masjid-al-barkah-sawah-baru/"
   },
   {
+   "id": "1636",
+   "judul_kajian": "Thoriqul Iman Bershalawat Peringatan Isro Wal Mi’roj Nabi Muhammad SAW",
+   "pengisi_kajian": "Alhabib Muhammad bin Ali Alatthas, Alhabib Abdullah bin Ali Alatthas, Alhabib Husein bin Ali Alatthas, KH. Abdul Hadi, KH. Aang Kunaifi, Ustadz Rizki Abi Akay",
+   "nama_masjid": "Majelis Ratib Thoriqul Iman, Jl. Masjid Nurul Muttaqien Pekayon Jaya, Bekasi Selatan, Kota Bekasi",
+   "kecamatan": "",
+   "kota": "Kota Bekasi",
+   "tanggal": "2027-01-13",
+   "hari": "Rabu",
+   "jam": "19.30 WIB",
+   "sumber": "https://majelis.info/event/thoriqul-iman-bershalawat-bekasi-selatan-13-januari-2027-13-01-2027/",
+   "link_online": ""
+  },
+  {
    "id": "1421",
    "judul_kajian": "Lisan Arab",
    "pengisi_kajian": "Ustadz Mas'ud Mahmud Jaso",
@@ -5060,19 +5645,6 @@
    "link_online": ""
   },
   {
-   "id": "986",
-   "judul_kajian": "Kitab Fiqih Umdatul Ahkam",
-   "pengisi_kajian": "Ustadz Mukhlis Abu Dzar",
-   "nama_masjid": "Masjid An Nur Pramita",
-   "kecamatan": "Curug",
-   "kota": "Kabupaten Tangerang",
-   "tanggal": "2027-01-13",
-   "hari": "Rabu",
-   "jam": "Ba'Da Maghrib - Selesai",
-   "sumber": "https://kajiansunnah.info/kajian/kitab-fiqih-umdatul-ahkam-ustadz-mukhlis-abu-dzar/",
-   "link_online": ""
-  },
-  {
    "id": "987",
    "judul_kajian": "Kitab Al-Kalimaatus Sadidah Syarah Al-Bidayah Fil 'Aqidah",
    "pengisi_kajian": "Ustadz Nanang Ismail, S.Pd., Lc.",
@@ -5083,6 +5655,19 @@
    "hari": "Rabu",
    "jam": "Ba'Da Maghrib - Selesai",
    "sumber": "https://kajiansunnah.info/kajian/kitab-al-kalimaatus-sadidah-syarah-al-bidayah-fil-aqidah-ustadz-nanang-ismail-s-pd-lc/",
+   "link_online": ""
+  },
+  {
+   "id": "986",
+   "judul_kajian": "Kitab Fiqih Umdatul Ahkam",
+   "pengisi_kajian": "Ustadz Mukhlis Abu Dzar",
+   "nama_masjid": "Masjid An Nur Pramita",
+   "kecamatan": "Curug",
+   "kota": "Kabupaten Tangerang",
+   "tanggal": "2027-01-13",
+   "hari": "Rabu",
+   "jam": "Ba'Da Maghrib - Selesai",
+   "sumber": "https://kajiansunnah.info/kajian/kitab-fiqih-umdatul-ahkam-ustadz-mukhlis-abu-dzar/",
    "link_online": ""
   },
   {
@@ -5110,6 +5695,19 @@
    "jam": "09:30",
    "sumber": "ihrish.app",
    "link_online": "https://ihrish.app/kajian/2027-01-14-zainal-abidin-masjid-al-hakim/"
+  },
+  {
+   "id": "1593",
+   "judul_kajian": "Tafsir Surah An-Nisa (Muslimah)",
+   "pengisi_kajian": "Dr. Abu Ja'far Cecep",
+   "nama_masjid": "Masjid Al-Barkah Cileungsi",
+   "kecamatan": "Cileungsi",
+   "kota": "Kota Bogor",
+   "tanggal": "2027-01-14",
+   "hari": "Kamis",
+   "jam": "Ba'da Ashar",
+   "sumber": "poster:poster8.jpeg",
+   "link_online": ""
   },
   {
    "id": "1026",
@@ -5190,19 +5788,6 @@
    "link_online": "tidak ada info"
   },
   {
-   "id": "1431",
-   "judul_kajian": "Khutbah Jum'at",
-   "pengisi_kajian": "Ustadz Luthfi Abdul Jabbar",
-   "nama_masjid": "Masjid Nur Salma",
-   "kecamatan": "Jakarta Selatan",
-   "kota": "Jakarta Selatan",
-   "tanggal": "2027-01-15",
-   "hari": "Jumat",
-   "jam": "12:14",
-   "sumber": "ihrish.app",
-   "link_online": "https://ihrish.app/kajian/2027-01-15-luthfi-abdul-jabbar-masjid-nur-salma/"
-  },
-  {
    "id": "1435",
    "judul_kajian": "Khutbah Jum'at",
    "pengisi_kajian": "Ustadz Zamakh Syarif",
@@ -5216,17 +5801,17 @@
    "link_online": "https://ihrish.app/kajian/2027-01-15-zamakh-syarif-masjid-al-hidayah/"
   },
   {
-   "id": "1434",
+   "id": "1431",
    "judul_kajian": "Khutbah Jum'at",
-   "pengisi_kajian": "Ustadz Muhammad Hanif Ridho",
-   "nama_masjid": "Masjid Al Barkah Sawah Baru",
-   "kecamatan": "Ciputat",
-   "kota": "Kota Tangerang Selatan",
+   "pengisi_kajian": "Ustadz Luthfi Abdul Jabbar",
+   "nama_masjid": "Masjid Nur Salma",
+   "kecamatan": "Jakarta Selatan",
+   "kota": "Jakarta Selatan",
    "tanggal": "2027-01-15",
    "hari": "Jumat",
-   "jam": "12:15",
+   "jam": "12:14",
    "sumber": "ihrish.app",
-   "link_online": "https://ihrish.app/kajian/2027-01-15-muhammad-hanif-ridho-masjid-al-barkah-sawah-baru/"
+   "link_online": "https://ihrish.app/kajian/2027-01-15-luthfi-abdul-jabbar-masjid-nur-salma/"
   },
   {
    "id": "1436",
@@ -5240,6 +5825,19 @@
    "jam": "12:15",
    "sumber": "ihrish.app",
    "link_online": "https://ihrish.app/kajian/2027-01-15-ahmad-ali-rozaq-masjid-as-sunnah-bintaro/"
+  },
+  {
+   "id": "1434",
+   "judul_kajian": "Khutbah Jum'at",
+   "pengisi_kajian": "Ustadz Muhammad Hanif Ridho",
+   "nama_masjid": "Masjid Al Barkah Sawah Baru",
+   "kecamatan": "Ciputat",
+   "kota": "Kota Tangerang Selatan",
+   "tanggal": "2027-01-15",
+   "hari": "Jumat",
+   "jam": "12:15",
+   "sumber": "ihrish.app",
+   "link_online": "https://ihrish.app/kajian/2027-01-15-muhammad-hanif-ridho-masjid-al-barkah-sawah-baru/"
   },
   {
    "id": "1437",
@@ -5281,19 +5879,6 @@
    "link_online": "https://ihrish.app/kajian/2027-01-15-muhammad-maftuh-sani-musholla-tarbiyah-islamiyah-teluk-gong/"
   },
   {
-   "id": "313",
-   "judul_kajian": "Kitab Ushulus Sunnah karya Imam Ahmad bin Hanbal rahimahullah",
-   "pengisi_kajian": "Ust. Yaumil Akhir, S.Pd.I, Lc, M.Ag",
-   "nama_masjid": "Masjid Jami' Al-Iman Narogong",
-   "kecamatan": "Rawalumbu",
-   "kota": "Kota Bekasi",
-   "tanggal": "2027-01-15",
-   "hari": "Jumat",
-   "jam": "Ba'da Maghrib",
-   "sumber": "https://kajiansunnah.info/kajian/kitab-ushulus-sunnah-karya-imam-ahmad-bin-hanbal-rahimahullah-ust-yaumil-akhir-s-pd-i-lc-m-ag-3/",
-   "link_online": "tidak ada info"
-  },
-  {
    "id": "1080",
    "judul_kajian": "Kajian Aqidah Tematik",
    "pengisi_kajian": "Ust. Farid Nu'man Hasan, S.S",
@@ -5305,6 +5890,19 @@
    "jam": "Ba'da Maghrib",
    "sumber": "poster:poster2.jpeg",
    "link_online": ""
+  },
+  {
+   "id": "313",
+   "judul_kajian": "Kitab Ushulus Sunnah karya Imam Ahmad bin Hanbal rahimahullah",
+   "pengisi_kajian": "Ust. Yaumil Akhir, S.Pd.I, Lc, M.Ag",
+   "nama_masjid": "Masjid Jami' Al-Iman Narogong",
+   "kecamatan": "Rawalumbu",
+   "kota": "Kota Bekasi",
+   "tanggal": "2027-01-15",
+   "hari": "Jumat",
+   "jam": "Ba'da Maghrib",
+   "sumber": "https://kajiansunnah.info/kajian/kitab-ushulus-sunnah-karya-imam-ahmad-bin-hanbal-rahimahullah-ust-yaumil-akhir-s-pd-i-lc-m-ag-3/",
+   "link_online": "tidak ada info"
   },
   {
    "id": "1439",
@@ -5346,19 +5944,6 @@
    "link_online": "https://ihrish.app/kajian/2027-01-16-emha-hasan-ayatullah-masjid-al-barkah-sawah-baru/"
   },
   {
-   "id": "437",
-   "judul_kajian": "MT. Sabtu Pagi",
-   "pengisi_kajian": "",
-   "nama_masjid": "Masjid Agung Al Azhar (Ruang Kelas ABH)",
-   "kecamatan": "Kebayoran Baru",
-   "kota": "Jakarta Selatan",
-   "tanggal": "2027-01-16",
-   "hari": "Sabtu",
-   "jam": "08:00-10:00 WIB",
-   "sumber": "https://masjidagungalazhar.com",
-   "link_online": ""
-  },
-  {
    "id": "121",
    "judul_kajian": "MT. Sabtu Pagi (Ruang Kelas ABH)",
    "pengisi_kajian": "tidak ada info",
@@ -5370,6 +5955,19 @@
    "jam": "08:00-10:00 WIB",
    "sumber": "https://masjidagungalazhar.com/program/majelis-taklim-kajian-rutin-masjid-agung-al-azhar",
    "link_online": "tidak ada info"
+  },
+  {
+   "id": "437",
+   "judul_kajian": "MT. Sabtu Pagi",
+   "pengisi_kajian": "",
+   "nama_masjid": "Masjid Agung Al Azhar (Ruang Kelas ABH)",
+   "kecamatan": "Kebayoran Baru",
+   "kota": "Jakarta Selatan",
+   "tanggal": "2027-01-16",
+   "hari": "Sabtu",
+   "jam": "08:00-10:00 WIB",
+   "sumber": "https://masjidagungalazhar.com",
+   "link_online": ""
   },
   {
    "id": "1443",
@@ -5409,6 +6007,19 @@
    "jam": "15:39",
    "sumber": "ihrish.app",
    "link_online": "https://ihrish.app/kajian/2027-01-16-kak-abu-lukman-masjid-al-barkah-cileungsi/"
+  },
+  {
+   "id": "1587",
+   "judul_kajian": "Kitab Al Kaba'ir lidz-Dzahabiy",
+   "pengisi_kajian": "",
+   "nama_masjid": "Kitab Al Kaba'ir lidz-Dzahabiy — Ustadz Amrullah Tekko. Sabtu, 16 Januari 2027, sekitar 18.28 WIB, setelah salat Maghrib. Masjid Ar-Riyadh, Kota Depok.",
+   "kecamatan": "Mekar Jaya",
+   "kota": "Kota Depok",
+   "tanggal": "2027-01-16",
+   "hari": "Sabtu",
+   "jam": "18:28",
+   "sumber": "ihrish.app",
+   "link_online": "https://ihrish.app/kajian/2027-01-16-amrullah-tekko-masjid-ar-riyadh/"
   },
   {
    "id": "1440",
@@ -5463,6 +6074,19 @@
    "link_online": "https://ihrish.app/kajian/2027-01-16-abu-haitsam-yadi-supriyadi-masjid-al-barkah-sawah-baru/"
   },
   {
+   "id": "1637",
+   "judul_kajian": "Akhlak Sang Baginda",
+   "pengisi_kajian": "KH.Zainudin Ali Al-Ghazali, Al-Habib Muhammad Alattas",
+   "nama_masjid": "Masjid Jami’ Al Islah, JL.petamburan III RT.04/RW.04, Tanah Abang, Jakarta Pusat",
+   "kecamatan": "",
+   "kota": "Jakarta Pusat",
+   "tanggal": "2027-01-16",
+   "hari": "Sabtu",
+   "jam": "18.30 WIB",
+   "sumber": "https://majelis.info/event/pengajian-akhlak-sang-baginda-masjid-jami-al-islah-16-01-2027/",
+   "link_online": ""
+  },
+  {
    "id": "1120",
    "judul_kajian": "Tarhib Ramadhan, Isra’ Mi’raj & Tawaquf",
    "pengisi_kajian": "Al Ustadz H. Fajar Maulana, S.Pd.I",
@@ -5476,16 +6100,16 @@
    "link_online": ""
   },
   {
-   "id": "315",
-   "judul_kajian": "Kitab Fiqih Muyassar",
-   "pengisi_kajian": "Ustadz Abu Bakar Al Akhdhory, Lc, M.Pd",
-   "nama_masjid": "Masjid Al Jannah GCC",
-   "kecamatan": "tidak ada info",
-   "kota": "Kabupaten Bogor",
+   "id": "314",
+   "judul_kajian": "40 Karakteristik Orang yang dicintai Allah",
+   "pengisi_kajian": "Ustadz Abu Nida Fatahullah",
+   "nama_masjid": "Masjid Al-Aqsho Prima Lingkar Asri",
+   "kecamatan": "Pd. Gede",
+   "kota": "Kota Bekasi",
    "tanggal": "2027-01-16",
    "hari": "Sabtu",
    "jam": "Ba'da Maghrib",
-   "sumber": "https://kajiansunnah.info/kajian/kitab-fiqih-muyassar-ustadz-abu-bakar-al-akhdhory-lc-m-pd-4/",
+   "sumber": "https://kajiansunnah.info/kajian/40-karakteristik-orang-yang-dicintai-allah-ustadz-abu-nida-fatahullah-4/",
    "link_online": "tidak ada info"
   },
   {
@@ -5502,16 +6126,16 @@
    "link_online": ""
   },
   {
-   "id": "314",
-   "judul_kajian": "40 Karakteristik Orang yang dicintai Allah",
-   "pengisi_kajian": "Ustadz Abu Nida Fatahullah",
-   "nama_masjid": "Masjid Al-Aqsho Prima Lingkar Asri",
-   "kecamatan": "Pd. Gede",
-   "kota": "Kota Bekasi",
+   "id": "315",
+   "judul_kajian": "Kitab Fiqih Muyassar",
+   "pengisi_kajian": "Ustadz Abu Bakar Al Akhdhory, Lc, M.Pd",
+   "nama_masjid": "Masjid Al Jannah GCC",
+   "kecamatan": "tidak ada info",
+   "kota": "Kabupaten Bogor",
    "tanggal": "2027-01-16",
    "hari": "Sabtu",
    "jam": "Ba'da Maghrib",
-   "sumber": "https://kajiansunnah.info/kajian/40-karakteristik-orang-yang-dicintai-allah-ustadz-abu-nida-fatahullah-4/",
+   "sumber": "https://kajiansunnah.info/kajian/kitab-fiqih-muyassar-ustadz-abu-bakar-al-akhdhory-lc-m-pd-4/",
    "link_online": "tidak ada info"
   },
   {
@@ -5632,19 +6256,6 @@
    "link_online": "https://ihrish.app/kajian/2027-01-17-mufy-hanif-thalib-masjid-mht/"
   },
   {
-   "id": "123",
-   "judul_kajian": "MT. Ahad Pagi (Ruang Utama Masjid)",
-   "pengisi_kajian": "tidak ada info",
-   "nama_masjid": "Masjid Agung Al Azhar",
-   "kecamatan": "Kebayoran Baru",
-   "kota": "Jakarta Selatan",
-   "tanggal": "2027-01-17",
-   "hari": "Ahad",
-   "jam": "10:00-11:30 WIB",
-   "sumber": "https://masjidagungalazhar.com/program/majelis-taklim-kajian-rutin-masjid-agung-al-azhar",
-   "link_online": "tidak ada info"
-  },
-  {
    "id": "431",
    "judul_kajian": "MT. Ahad Pagi",
    "pengisi_kajian": "",
@@ -5656,6 +6267,19 @@
    "jam": "10:00-11:30 WIB",
    "sumber": "https://masjidagungalazhar.com",
    "link_online": ""
+  },
+  {
+   "id": "123",
+   "judul_kajian": "MT. Ahad Pagi (Ruang Utama Masjid)",
+   "pengisi_kajian": "tidak ada info",
+   "nama_masjid": "Masjid Agung Al Azhar",
+   "kecamatan": "Kebayoran Baru",
+   "kota": "Jakarta Selatan",
+   "tanggal": "2027-01-17",
+   "hari": "Ahad",
+   "jam": "10:00-11:30 WIB",
+   "sumber": "https://masjidagungalazhar.com/program/majelis-taklim-kajian-rutin-masjid-agung-al-azhar",
+   "link_online": "tidak ada info"
   },
   {
    "id": "1071",
@@ -5684,19 +6308,6 @@
    "link_online": "https://ihrish.app/kajian/2027-01-17-kak-muslim-masjid-nur-salma/"
   },
   {
-   "id": "1456",
-   "judul_kajian": "Kajian Kitab",
-   "pengisi_kajian": "Ustadz Masykur Abu Mawaddah",
-   "nama_masjid": "Masjid Al Hidayah Tomang",
-   "kecamatan": "Palmerah",
-   "kota": "Jakarta Barat",
-   "tanggal": "2027-01-17",
-   "hari": "Ahad",
-   "jam": "18:28",
-   "sumber": "ihrish.app",
-   "link_online": "https://ihrish.app/kajian/2027-01-17-masykur-abu-mawaddah-masjid-al-hidayah-tomang/"
-  },
-  {
    "id": "1450",
    "judul_kajian": "Mukhtashor Shahih Muslim",
    "pengisi_kajian": "Ustadz Abu Yahya Badrussalam",
@@ -5708,6 +6319,19 @@
    "jam": "18:28",
    "sumber": "ihrish.app",
    "link_online": "https://ihrish.app/kajian/2027-01-17-abu-yahya-badrussalam-masjid-al-barkah-cileungsi/"
+  },
+  {
+   "id": "1456",
+   "judul_kajian": "Kajian Kitab",
+   "pengisi_kajian": "Ustadz Masykur Abu Mawaddah",
+   "nama_masjid": "Masjid Al Hidayah Tomang",
+   "kecamatan": "Palmerah",
+   "kota": "Jakarta Barat",
+   "tanggal": "2027-01-17",
+   "hari": "Ahad",
+   "jam": "18:28",
+   "sumber": "ihrish.app",
+   "link_online": "https://ihrish.app/kajian/2027-01-17-masykur-abu-mawaddah-masjid-al-hidayah-tomang/"
   },
   {
    "id": "1453",
@@ -5801,19 +6425,6 @@
    "link_online": ""
   },
   {
-   "id": "1458",
-   "judul_kajian": "Ensiklopedi Akhlak Salaf",
-   "pengisi_kajian": "Ustadz Mufy Hanif Thalib",
-   "nama_masjid": "Masjid At Tabayyun",
-   "kecamatan": "Kembangan",
-   "kota": "Jakarta Barat",
-   "tanggal": "2027-01-18",
-   "hari": "Senin",
-   "jam": "09:00",
-   "sumber": "ihrish.app",
-   "link_online": "https://ihrish.app/kajian/2027-01-18-mufy-hanif-thalib-masjid-at-tabayyun/"
-  },
-  {
    "id": "1461",
    "judul_kajian": "Kitab Riyadust Shalihin 3",
    "pengisi_kajian": "Ustadz Iksan Abu Rara",
@@ -5838,6 +6449,19 @@
    "jam": "09:00",
    "sumber": "ihrish.app",
    "link_online": "https://ihrish.app/kajian/2027-01-18-derma-permana-masjid-al-barkah-cileungsi/"
+  },
+  {
+   "id": "1458",
+   "judul_kajian": "Ensiklopedi Akhlak Salaf",
+   "pengisi_kajian": "Ustadz Mufy Hanif Thalib",
+   "nama_masjid": "Masjid At Tabayyun",
+   "kecamatan": "Kembangan",
+   "kota": "Jakarta Barat",
+   "tanggal": "2027-01-18",
+   "hari": "Senin",
+   "jam": "09:00",
+   "sumber": "ihrish.app",
+   "link_online": "https://ihrish.app/kajian/2027-01-18-mufy-hanif-thalib-masjid-at-tabayyun/"
   },
   {
    "id": "434",
@@ -6100,6 +6724,19 @@
    "link_online": "https://ihrish.app/kajian/2027-01-21-abu-usamah-syamsul-hadi-masjid-al-barkah-cileungsi/"
   },
   {
+   "id": "1594",
+   "judul_kajian": "Berhias Dengan Akhlak Mulia (Muslimah)",
+   "pengisi_kajian": "Abu Usamah Syamsul Hadi",
+   "nama_masjid": "Masjid Al-Barkah Cileungsi",
+   "kecamatan": "Cileungsi",
+   "kota": "Kota Bogor",
+   "tanggal": "2027-01-21",
+   "hari": "Kamis",
+   "jam": "16.00 - 17.30 WIB",
+   "sumber": "poster:poster8.jpeg",
+   "link_online": ""
+  },
+  {
    "id": "1475",
    "judul_kajian": "Karakteristik Manhaj Ahlu Sunnah wal Jama'ah",
    "pengisi_kajian": "Ustadz Muhammad Ibrahim Muslim",
@@ -6152,19 +6789,6 @@
    "link_online": ""
   },
   {
-   "id": "1483",
-   "judul_kajian": "Khutbah Jum'at",
-   "pengisi_kajian": "Ustadz Aep Saepullah",
-   "nama_masjid": "Masjid Al Barkah Sawah Baru",
-   "kecamatan": "Ciputat",
-   "kota": "Kota Tangerang Selatan",
-   "tanggal": "2027-01-22",
-   "hari": "Jumat",
-   "jam": "12:17",
-   "sumber": "ihrish.app",
-   "link_online": "https://ihrish.app/kajian/2027-01-22-aep-saepullah-masjid-al-barkah-sawah-baru/"
-  },
-  {
    "id": "1478",
    "judul_kajian": "Khutbah Jum'at",
    "pengisi_kajian": "Ustadz Imam Syuhada Al-Iskandar",
@@ -6191,17 +6815,17 @@
    "link_online": "https://ihrish.app/kajian/2027-01-22-muhammad-halid-syar-ie-masjid-nur-salma/"
   },
   {
-   "id": "1479",
-   "judul_kajian": "Kaidah-Kaidah Akad",
-   "pengisi_kajian": "Ustadz Irham Maulana",
-   "nama_masjid": "Masjid Al Barkah Cileungsi",
-   "kecamatan": "Cileungsi",
-   "kota": "Kabupaten Bogor",
+   "id": "1483",
+   "judul_kajian": "Khutbah Jum'at",
+   "pengisi_kajian": "Ustadz Aep Saepullah",
+   "nama_masjid": "Masjid Al Barkah Sawah Baru",
+   "kecamatan": "Ciputat",
+   "kota": "Kota Tangerang Selatan",
    "tanggal": "2027-01-22",
    "hari": "Jumat",
-   "jam": "18:29",
+   "jam": "12:17",
    "sumber": "ihrish.app",
-   "link_online": "https://ihrish.app/kajian/2027-01-22-irham-maulana-masjid-al-barkah-cileungsi/"
+   "link_online": "https://ihrish.app/kajian/2027-01-22-aep-saepullah-masjid-al-barkah-sawah-baru/"
   },
   {
    "id": "1481",
@@ -6215,6 +6839,19 @@
    "jam": "18:29",
    "sumber": "ihrish.app",
    "link_online": "https://ihrish.app/kajian/2027-01-22-ahmad-suhaimi-masjid-baiturrahman-duri-kepa/"
+  },
+  {
+   "id": "1479",
+   "judul_kajian": "Kaidah-Kaidah Akad",
+   "pengisi_kajian": "Ustadz Irham Maulana",
+   "nama_masjid": "Masjid Al Barkah Cileungsi",
+   "kecamatan": "Cileungsi",
+   "kota": "Kabupaten Bogor",
+   "tanggal": "2027-01-22",
+   "hari": "Jumat",
+   "jam": "18:29",
+   "sumber": "ihrish.app",
+   "link_online": "https://ihrish.app/kajian/2027-01-22-irham-maulana-masjid-al-barkah-cileungsi/"
   },
   {
    "id": "1482",
@@ -6295,19 +6932,6 @@
    "link_online": ""
   },
   {
-   "id": "1490",
-   "judul_kajian": "The Test",
-   "pengisi_kajian": "Ustadz Ahmad Van Der Pool",
-   "nama_masjid": "Masjid Nur Salma",
-   "kecamatan": "Jakarta Selatan",
-   "kota": "Jakarta Selatan",
-   "tanggal": "2027-01-23",
-   "hari": "Sabtu",
-   "jam": "08:30",
-   "sumber": "ihrish.app",
-   "link_online": "https://ihrish.app/kajian/2027-01-23-ahmad-van-der-pool-masjid-nur-salma/"
-  },
-  {
    "id": "1485",
    "judul_kajian": "The Wake-Up Call",
    "pengisi_kajian": "Ustadz Muhammad Halid Syar'ie",
@@ -6321,9 +6945,9 @@
    "link_online": "https://ihrish.app/kajian/2027-01-23-muhammad-halid-syar-ie-masjid-nur-salma/"
   },
   {
-   "id": "1494",
-   "judul_kajian": "The Real Challenge",
-   "pengisi_kajian": "Ustadz Abu Fahd Ega",
+   "id": "1490",
+   "judul_kajian": "The Test",
+   "pengisi_kajian": "Ustadz Ahmad Van Der Pool",
    "nama_masjid": "Masjid Nur Salma",
    "kecamatan": "Jakarta Selatan",
    "kota": "Jakarta Selatan",
@@ -6331,7 +6955,7 @@
    "hari": "Sabtu",
    "jam": "08:30",
    "sumber": "ihrish.app",
-   "link_online": "https://ihrish.app/kajian/2027-01-23-abu-fahd-ega-masjid-nur-salma/"
+   "link_online": "https://ihrish.app/kajian/2027-01-23-ahmad-van-der-pool-masjid-nur-salma/"
   },
   {
    "id": "1495",
@@ -6345,6 +6969,19 @@
    "jam": "08:30",
    "sumber": "ihrish.app",
    "link_online": "https://ihrish.app/kajian/2027-01-23-abu-umar-ismail-masjid-nur-salma/"
+  },
+  {
+   "id": "1494",
+   "judul_kajian": "The Real Challenge",
+   "pengisi_kajian": "Ustadz Abu Fahd Ega",
+   "nama_masjid": "Masjid Nur Salma",
+   "kecamatan": "Jakarta Selatan",
+   "kota": "Jakarta Selatan",
+   "tanggal": "2027-01-23",
+   "hari": "Sabtu",
+   "jam": "08:30",
+   "sumber": "ihrish.app",
+   "link_online": "https://ihrish.app/kajian/2027-01-23-abu-fahd-ega-masjid-nur-salma/"
   },
   {
    "id": "1484",
@@ -6373,19 +7010,6 @@
    "link_online": "https://ihrish.app/kajian/2027-01-23-sofyan-chalid-ruray-masjid-istiqomah-ikea-sentul-city/"
   },
   {
-   "id": "1493",
-   "judul_kajian": "Kajian Rutin Ummah Izzah",
-   "pengisi_kajian": "Ustadz Nuruddin Abu Faynan Al-Makky",
-   "nama_masjid": "Masjid Bunga Bangsa",
-   "kecamatan": "Bekasi Jaya",
-   "kota": "Kota Bekasi",
-   "tanggal": "2027-01-23",
-   "hari": "Sabtu",
-   "jam": "09:30",
-   "sumber": "ihrish.app",
-   "link_online": "https://ihrish.app/kajian/2027-01-23-nuruddin-abu-faynan-al-makky-masjid-bunga-bangsa/"
-  },
-  {
    "id": "1492",
    "judul_kajian": "Serial Syaitan & Sihir #02",
    "pengisi_kajian": "Ustadz Najmi Umar Bakar",
@@ -6397,6 +7021,19 @@
    "jam": "09:30",
    "sumber": "ihrish.app",
    "link_online": "https://ihrish.app/kajian/2027-01-23-najmi-umar-bakar-masjid-al-hakim/"
+  },
+  {
+   "id": "1493",
+   "judul_kajian": "Kajian Rutin Ummah Izzah",
+   "pengisi_kajian": "Ustadz Nuruddin Abu Faynan Al-Makky",
+   "nama_masjid": "Masjid Bunga Bangsa",
+   "kecamatan": "Bekasi Jaya",
+   "kota": "Kota Bekasi",
+   "tanggal": "2027-01-23",
+   "hari": "Sabtu",
+   "jam": "09:30",
+   "sumber": "ihrish.app",
+   "link_online": "https://ihrish.app/kajian/2027-01-23-nuruddin-abu-faynan-al-makky-masjid-bunga-bangsa/"
   },
   {
    "id": "1072",
@@ -6436,6 +7073,19 @@
    "jam": "18:30",
    "sumber": "ihrish.app",
    "link_online": "https://ihrish.app/kajian/2027-01-23-cecep-nurohman-masjid-al-barkah-sawah-baru/"
+  },
+  {
+   "id": "1588",
+   "judul_kajian": "Intisari Aqidah AHLUS SUNNAH Wal Jama'ah",
+   "pengisi_kajian": "",
+   "nama_masjid": "Intisari Aqidah AHLUS SUNNAH Wal Jama'ah — Ustadz Feri Abu Hasan. Sabtu, 23 Januari 2027, sekitar 18.30 WIB, setelah salat Maghrib. Masjid Nur Ilahi, Kabupaten Bogor.",
+   "kecamatan": "Ciawi",
+   "kota": "Kabupaten Bogor",
+   "tanggal": "2027-01-23",
+   "hari": "Sabtu",
+   "jam": "18:30",
+   "sumber": "ihrish.app",
+   "link_online": "https://ihrish.app/kajian/2027-01-23-feri-abu-hasan-masjid-nur-ilahi/"
   },
   {
    "id": "550",
@@ -6555,17 +7205,17 @@
    "link_online": "https://ihrish.app/kajian/2027-01-24-abu-yahya-badrussalam-masjid-al-barkah-cileungsi/"
   },
   {
-   "id": "1500",
-   "judul_kajian": "Faedah faedah dari Hadist Nabi (Bag 13) “Al-ḥatthu ‘alā al-‘amali wat-takassub”",
-   "pengisi_kajian": "Ustadz Ruslan Nuryadin",
-   "nama_masjid": "Masjid Al Hijrah Discovery Flamine",
-   "kecamatan": "Pondok Aren",
+   "id": "1502",
+   "judul_kajian": "Kitab Al-Lu'lu' wal Marjan",
+   "pengisi_kajian": "Ustadz Aep Saepullah",
+   "nama_masjid": "Masjid Al Barkah Sawah Baru",
+   "kecamatan": "Ciputat",
    "kota": "Kota Tangerang Selatan",
    "tanggal": "2027-01-24",
    "hari": "Ahad",
    "jam": "18:30",
    "sumber": "ihrish.app",
-   "link_online": "https://ihrish.app/kajian/2027-01-24-ruslan-nuryadin-masjid-al-hijrah-discovery-flamine/"
+   "link_online": "https://ihrish.app/kajian/2027-01-24-aep-saepullah-masjid-al-barkah-sawah-baru/"
   },
   {
    "id": "1499",
@@ -6581,6 +7231,19 @@
    "link_online": "https://ihrish.app/kajian/2027-01-24-atori-husen-masjid-al-hakim-pamulang/"
   },
   {
+   "id": "1500",
+   "judul_kajian": "Faedah faedah dari Hadist Nabi (Bag 13) “Al-ḥatthu ‘alā al-‘amali wat-takassub”",
+   "pengisi_kajian": "Ustadz Ruslan Nuryadin",
+   "nama_masjid": "Masjid Al Hijrah Discovery Flamine",
+   "kecamatan": "Pondok Aren",
+   "kota": "Kota Tangerang Selatan",
+   "tanggal": "2027-01-24",
+   "hari": "Ahad",
+   "jam": "18:30",
+   "sumber": "ihrish.app",
+   "link_online": "https://ihrish.app/kajian/2027-01-24-ruslan-nuryadin-masjid-al-hijrah-discovery-flamine/"
+  },
+  {
    "id": "1501",
    "judul_kajian": "Kajian Kitab",
    "pengisi_kajian": "Ustadz Muhammad Hanif Ridho",
@@ -6592,19 +7255,6 @@
    "jam": "18:30",
    "sumber": "ihrish.app",
    "link_online": "https://ihrish.app/kajian/2027-01-24-muhammad-hanif-ridho-musholla-tarbiyah-islamiyah-teluk-gong/"
-  },
-  {
-   "id": "1502",
-   "judul_kajian": "Kitab Al-Lu'lu' wal Marjan",
-   "pengisi_kajian": "Ustadz Aep Saepullah",
-   "nama_masjid": "Masjid Al Barkah Sawah Baru",
-   "kecamatan": "Ciputat",
-   "kota": "Kota Tangerang Selatan",
-   "tanggal": "2027-01-24",
-   "hari": "Ahad",
-   "jam": "18:30",
-   "sumber": "ihrish.app",
-   "link_online": "https://ihrish.app/kajian/2027-01-24-aep-saepullah-masjid-al-barkah-sawah-baru/"
   },
   {
    "id": "1102",
@@ -6750,6 +7400,19 @@
    "link_online": "https://ihrish.app/kajian/2027-01-26-abu-yahya-badrussalam-masjid-al-barkah-cileungsi-malam/"
   },
   {
+   "id": "1595",
+   "judul_kajian": "Kitab Tauhid (Khusus Muslimah)",
+   "pengisi_kajian": "Badru Salam, Lc.",
+   "nama_masjid": "Masjid Al-Barkah Cileungsi",
+   "kecamatan": "Cileungsi",
+   "kota": "Kota Bogor",
+   "tanggal": "2027-01-26",
+   "hari": "Selasa",
+   "jam": "Ba'da Ashar s.d Selesai",
+   "sumber": "poster:poster8.jpeg",
+   "link_online": ""
+  },
+  {
    "id": "1103",
    "judul_kajian": "Kajian tematik",
    "pengisi_kajian": "Ust. Najmi Umar Bakkar",
@@ -6841,19 +7504,6 @@
    "link_online": ""
   },
   {
-   "id": "1513",
-   "judul_kajian": "Kitab Fawaidul Fawaid & Bahjah An Nadzirin Syarah Riyadhush Shalihin",
-   "pengisi_kajian": "Ustadz Imam Syuhada Al-Iskandar",
-   "nama_masjid": "Masjid MHT",
-   "kecamatan": "Jakarta Selatan",
-   "kota": "Jakarta Selatan",
-   "tanggal": "2027-01-27",
-   "hari": "Rabu",
-   "jam": "18:30",
-   "sumber": "ihrish.app",
-   "link_online": "https://ihrish.app/kajian/2027-01-27-imam-syuhada-al-iskandar-masjid-mht/"
-  },
-  {
    "id": "1514",
    "judul_kajian": "Kajian Kitab",
    "pengisi_kajian": "Ustadz Abu Hurairah",
@@ -6865,6 +7515,19 @@
    "jam": "18:30",
    "sumber": "ihrish.app",
    "link_online": "https://ihrish.app/kajian/2027-01-27-abu-hurairah-masjid-nurul-hikmah-tanjung-duren/"
+  },
+  {
+   "id": "1513",
+   "judul_kajian": "Kitab Fawaidul Fawaid & Bahjah An Nadzirin Syarah Riyadhush Shalihin",
+   "pengisi_kajian": "Ustadz Imam Syuhada Al-Iskandar",
+   "nama_masjid": "Masjid MHT",
+   "kecamatan": "Jakarta Selatan",
+   "kota": "Jakarta Selatan",
+   "tanggal": "2027-01-27",
+   "hari": "Rabu",
+   "jam": "18:30",
+   "sumber": "ihrish.app",
+   "link_online": "https://ihrish.app/kajian/2027-01-27-imam-syuhada-al-iskandar-masjid-mht/"
   },
   {
    "id": "1510",
@@ -6906,6 +7569,19 @@
    "link_online": "https://ihrish.app/kajian/2027-01-28-arman-amri-masjid-al-barkah-cileungsi/"
   },
   {
+   "id": "1596",
+   "judul_kajian": "Syarah Hadits Arbain Nawawi (Muslimah)",
+   "pengisi_kajian": "Arman Amri, Lc.",
+   "nama_masjid": "Masjid Al-Barkah Cileungsi",
+   "kecamatan": "Cileungsi",
+   "kota": "Kota Bogor",
+   "tanggal": "2027-01-28",
+   "hari": "Kamis",
+   "jam": "Ba'da Ashar",
+   "sumber": "poster:poster8.jpeg",
+   "link_online": ""
+  },
+  {
    "id": "930",
    "judul_kajian": "MT. Tafsir Jumat Pagi",
    "pengisi_kajian": "",
@@ -6945,19 +7621,6 @@
    "link_online": "https://ihrish.app/kajian/2027-01-29-heru-abu-hanin-masjid-al-hidayah/"
   },
   {
-   "id": "1518",
-   "judul_kajian": "Khutbah Jum'at",
-   "pengisi_kajian": "Ustadz Anshory Hadi",
-   "nama_masjid": "Masjid Al Barkah Sawah Baru",
-   "kecamatan": "Ciputat",
-   "kota": "Kota Tangerang Selatan",
-   "tanggal": "2027-01-29",
-   "hari": "Jumat",
-   "jam": "12:19",
-   "sumber": "ihrish.app",
-   "link_online": "https://ihrish.app/kajian/2027-01-29-anshory-hadi-masjid-al-barkah-sawah-baru/"
-  },
-  {
    "id": "1519",
    "judul_kajian": "Khutbah Jum'at",
    "pengisi_kajian": "Ustadz Muhamad Arif Juni",
@@ -6969,6 +7632,19 @@
    "jam": "12:19",
    "sumber": "ihrish.app",
    "link_online": "https://ihrish.app/kajian/2027-01-29-muhamad-arif-juni-masjid-as-sunnah-bintaro/"
+  },
+  {
+   "id": "1518",
+   "judul_kajian": "Khutbah Jum'at",
+   "pengisi_kajian": "Ustadz Anshory Hadi",
+   "nama_masjid": "Masjid Al Barkah Sawah Baru",
+   "kecamatan": "Ciputat",
+   "kota": "Kota Tangerang Selatan",
+   "tanggal": "2027-01-29",
+   "hari": "Jumat",
+   "jam": "12:19",
+   "sumber": "ihrish.app",
+   "link_online": "https://ihrish.app/kajian/2027-01-29-anshory-hadi-masjid-al-barkah-sawah-baru/"
   },
   {
    "id": "1520",
@@ -7166,19 +7842,6 @@
    "link_online": "https://ihrish.app/kajian/2027-01-31-luthfi-abdul-jabbar-masjid-al-hakim/"
   },
   {
-   "id": "1532",
-   "judul_kajian": "Fikih I'tikaf",
-   "pengisi_kajian": "Ustadz Muhammad Yasir",
-   "nama_masjid": "Masjid Al Barkah Cileungsi",
-   "kecamatan": "Cileungsi",
-   "kota": "Kabupaten Bogor",
-   "tanggal": "2027-01-31",
-   "hari": "Ahad",
-   "jam": "10:00",
-   "sumber": "ihrish.app",
-   "link_online": "https://ihrish.app/kajian/2027-01-31-muhammad-yasir-masjid-al-barkah-cileungsi/"
-  },
-  {
    "id": "1530",
    "judul_kajian": "Tematik",
    "pengisi_kajian": "Ustadz Heykal Muhammad Anwar Zein",
@@ -7190,6 +7853,19 @@
    "jam": "10:00",
    "sumber": "ihrish.app",
    "link_online": "https://ihrish.app/kajian/2027-01-31-heykal-muhammad-anwar-zein-masjid-mht/"
+  },
+  {
+   "id": "1532",
+   "judul_kajian": "Fikih I'tikaf",
+   "pengisi_kajian": "Ustadz Muhammad Yasir",
+   "nama_masjid": "Masjid Al Barkah Cileungsi",
+   "kecamatan": "Cileungsi",
+   "kota": "Kabupaten Bogor",
+   "tanggal": "2027-01-31",
+   "hari": "Ahad",
+   "jam": "10:00",
+   "sumber": "ihrish.app",
+   "link_online": "https://ihrish.app/kajian/2027-01-31-muhammad-yasir-masjid-al-barkah-cileungsi/"
   },
   {
    "id": "1065",
@@ -7283,17 +7959,108 @@
    "link_online": ""
   },
   {
-   "id": "1537",
-   "judul_kajian": "Khutbah Jum'at",
-   "pengisi_kajian": "Ustadz Aep Saepullah",
-   "nama_masjid": "Masjid As-Sunnah Bintaro",
-   "kecamatan": "Pondok Aren",
-   "kota": "Kota Tangerang Selatan",
-   "tanggal": "2027-02-05",
-   "hari": "Jumat",
-   "jam": "12:19",
-   "sumber": "ihrish.app",
-   "link_online": "https://ihrish.app/kajian/2027-02-05-aep-saepullah-masjid-as-sunnah-bintaro/"
+   "id": "1575",
+   "judul_kajian": "MT. Tafsir Senin Pagi",
+   "pengisi_kajian": "",
+   "nama_masjid": "Masjid Agung Al Azhar (Aula Buya Hamka)",
+   "kecamatan": "Kebayoran Baru",
+   "kota": "Jakarta Selatan",
+   "tanggal": "2027-02-01",
+   "hari": "Senin",
+   "jam": "09:30-11:00 WIB",
+   "sumber": "https://masjidagungalazhar.com",
+   "link_online": ""
+  },
+  {
+   "id": "1597",
+   "judul_kajian": "Fiqh Al-Muyassar",
+   "pengisi_kajian": "Derma Permana, Lc.",
+   "nama_masjid": "Masjid Al-Barkah Cileungsi",
+   "kecamatan": "Cileungsi",
+   "kota": "Kota Bogor",
+   "tanggal": "2027-02-01",
+   "hari": "Senin",
+   "jam": "09.00 - 10.00 WIB",
+   "sumber": "poster:poster8.jpeg",
+   "link_online": ""
+  },
+  {
+   "id": "1598",
+   "judul_kajian": "Al-Burhan Min Qososhil Qur'an",
+   "pengisi_kajian": "Abu Ya'la Kurnaedi, Lc., M.H.",
+   "nama_masjid": "Masjid Al-Barkah Cileungsi",
+   "kecamatan": "Cileungsi",
+   "kota": "Kota Bogor",
+   "tanggal": "2027-02-01",
+   "hari": "Senin",
+   "jam": "Ba'da Magrib",
+   "sumber": "poster:poster8.jpeg",
+   "link_online": ""
+  },
+  {
+   "id": "1599",
+   "judul_kajian": "Yang Wajib Diketahui Seorang Muslim Dalam Ilmu Hadith",
+   "pengisi_kajian": "Dr. Fachri Basyarahil",
+   "nama_masjid": "Masjid Al-Barkah Cileungsi",
+   "kecamatan": "Cileungsi",
+   "kota": "Kota Bogor",
+   "tanggal": "2027-02-02",
+   "hari": "Selasa",
+   "jam": "Ba'da Magrib",
+   "sumber": "poster:poster8.jpeg",
+   "link_online": ""
+  },
+  {
+   "id": "1600",
+   "judul_kajian": "Lisan Arab",
+   "pengisi_kajian": "Mas'ud Mahmud, Lc.",
+   "nama_masjid": "Masjid Al-Barkah Cileungsi",
+   "kecamatan": "Cileungsi",
+   "kota": "Kota Bogor",
+   "tanggal": "2027-02-03",
+   "hari": "Rabu",
+   "jam": "20.00 WIB",
+   "sumber": "poster:poster8.jpeg",
+   "link_online": ""
+  },
+  {
+   "id": "1601",
+   "judul_kajian": "Ahaditsul Akhlaq",
+   "pengisi_kajian": "Gigih Surya Nugraha, S.H.",
+   "nama_masjid": "Masjid Al-Barkah Cileungsi",
+   "kecamatan": "Cileungsi",
+   "kota": "Kota Bogor",
+   "tanggal": "2027-02-03",
+   "hari": "Rabu",
+   "jam": "Ba'da Magrib",
+   "sumber": "poster:poster8.jpeg",
+   "link_online": ""
+  },
+  {
+   "id": "1602",
+   "judul_kajian": "Hadits-Hadits Perbaikan Hati (Muslimah)",
+   "pengisi_kajian": "Cecep Nurrohman, M.A",
+   "nama_masjid": "Masjid Al-Barkah Cileungsi",
+   "kecamatan": "Cileungsi",
+   "kota": "Kota Bogor",
+   "tanggal": "2027-02-04",
+   "hari": "Kamis",
+   "jam": "Ba'da Ashar",
+   "sumber": "poster:poster8.jpeg",
+   "link_online": ""
+  },
+  {
+   "id": "1603",
+   "judul_kajian": "Karakteristik Manhaj Ahlu Sunnah Wal Jama'ah",
+   "pengisi_kajian": "Muhammad Ibrahim Muslim",
+   "nama_masjid": "Masjid Al-Barkah Cileungsi",
+   "kecamatan": "Cileungsi",
+   "kota": "Kota Bogor",
+   "tanggal": "2027-02-04",
+   "hari": "Kamis",
+   "jam": "Ba'da Magrib",
+   "sumber": "poster:poster8.jpeg",
+   "link_online": ""
   },
   {
    "id": "1538",
@@ -7307,6 +8074,19 @@
    "jam": "12:19",
    "sumber": "ihrish.app",
    "link_online": "https://ihrish.app/kajian/2027-02-05-awad-noval-munabari-masjid-al-hidayah/"
+  },
+  {
+   "id": "1537",
+   "judul_kajian": "Khutbah Jum'at",
+   "pengisi_kajian": "Ustadz Aep Saepullah",
+   "nama_masjid": "Masjid As-Sunnah Bintaro",
+   "kecamatan": "Pondok Aren",
+   "kota": "Kota Tangerang Selatan",
+   "tanggal": "2027-02-05",
+   "hari": "Jumat",
+   "jam": "12:19",
+   "sumber": "ihrish.app",
+   "link_online": "https://ihrish.app/kajian/2027-02-05-aep-saepullah-masjid-as-sunnah-bintaro/"
   },
   {
    "id": "1536",
@@ -7335,6 +8115,45 @@
    "link_online": ""
   },
   {
+   "id": "1604",
+   "judul_kajian": "Fiqh Al-Muyassar",
+   "pengisi_kajian": "Cecep Nurrohman, M.A",
+   "nama_masjid": "Masjid Al-Barkah Cileungsi",
+   "kecamatan": "Cileungsi",
+   "kota": "Kota Bogor",
+   "tanggal": "2027-02-05",
+   "hari": "Jumat",
+   "jam": "Ba'da Magrib",
+   "sumber": "poster:poster8.jpeg",
+   "link_online": ""
+  },
+  {
+   "id": "1605",
+   "judul_kajian": "Tafsir Al-Qur'an",
+   "pengisi_kajian": "Dr. Emha Hasan Nasrullah",
+   "nama_masjid": "Masjid Al-Barkah Cileungsi",
+   "kecamatan": "Cileungsi",
+   "kota": "Kota Bogor",
+   "tanggal": "2027-02-06",
+   "hari": "Sabtu",
+   "jam": "Ba'da Magrib",
+   "sumber": "poster:poster8.jpeg",
+   "link_online": ""
+  },
+  {
+   "id": "1606",
+   "judul_kajian": "Al-Burhan Min Qososhil Qur'an",
+   "pengisi_kajian": "Abu Ya'la Kurnaedi, Lc., M.H.",
+   "nama_masjid": "Masjid Al-Barkah Cileungsi",
+   "kecamatan": "Cileungsi",
+   "kota": "Kota Bogor",
+   "tanggal": "2027-02-08",
+   "hari": "Senin",
+   "jam": "Ba'da Magrib",
+   "sumber": "poster:poster8.jpeg",
+   "link_online": ""
+  },
+  {
    "id": "319",
    "judul_kajian": "Al-Adab Al-Mufrad: Kumpulan Hadits Adab dan Akhlak Seorang Muslim karya Imam Al-Bukhari",
    "pengisi_kajian": "Ustadz Dr. Muhammad Dahri, Lc., MA.",
@@ -7346,6 +8165,58 @@
    "jam": "08:30-10:00 WIB",
    "sumber": "https://kajiansunnah.info/kajian/al-adab-al-mufrad-kumpulan-hadits-adab-dan-akhlak-seorang-muslim-karya-imam-al-bukhari-ustadz-dr-muhammad-dahri-lc-ma-9/",
    "link_online": "tidak ada info"
+  },
+  {
+   "id": "1608",
+   "judul_kajian": "Kitab Tauhid (Khusus Muslimah)",
+   "pengisi_kajian": "Badru Salam, Lc.",
+   "nama_masjid": "Masjid Al-Barkah Cileungsi",
+   "kecamatan": "Cileungsi",
+   "kota": "Kota Bogor",
+   "tanggal": "2027-02-09",
+   "hari": "Selasa",
+   "jam": "Ba'da Ashar s.d Selesai",
+   "sumber": "poster:poster8.jpeg",
+   "link_online": ""
+  },
+  {
+   "id": "1607",
+   "judul_kajian": "Fiqih Doa & Dzikir",
+   "pengisi_kajian": "Badru Salam, Lc.",
+   "nama_masjid": "Masjid Al-Barkah Cileungsi",
+   "kecamatan": "Cileungsi",
+   "kota": "Kota Bogor",
+   "tanggal": "2027-02-09",
+   "hari": "Selasa",
+   "jam": "Ba'da Magrib",
+   "sumber": "poster:poster8.jpeg",
+   "link_online": ""
+  },
+  {
+   "id": "1609",
+   "judul_kajian": "Lisan Arab",
+   "pengisi_kajian": "Mas'ud Mahmud, Lc.",
+   "nama_masjid": "Masjid Al-Barkah Cileungsi",
+   "kecamatan": "Cileungsi",
+   "kota": "Kota Bogor",
+   "tanggal": "2027-02-10",
+   "hari": "Rabu",
+   "jam": "20.00 WIB",
+   "sumber": "poster:poster8.jpeg",
+   "link_online": ""
+  },
+  {
+   "id": "1610",
+   "judul_kajian": "Tafsir Surah An-Nisa (Muslimah)",
+   "pengisi_kajian": "Dr. Abu Ja'far Cecep",
+   "nama_masjid": "Masjid Al-Barkah Cileungsi",
+   "kecamatan": "Cileungsi",
+   "kota": "Kota Bogor",
+   "tanggal": "2027-02-11",
+   "hari": "Kamis",
+   "jam": "Ba'da Ashar",
+   "sumber": "poster:poster8.jpeg",
+   "link_online": ""
   },
   {
    "id": "1541",
@@ -7361,6 +8232,19 @@
    "link_online": "https://ihrish.app/kajian/2027-02-12-lifan-pontoh-masjid-al-hidayah/"
   },
   {
+   "id": "1540",
+   "judul_kajian": "Khutbah Jum'at",
+   "pengisi_kajian": "Ustadz Zaki Yamani",
+   "nama_masjid": "Masjid As-Sunnah Bintaro",
+   "kecamatan": "Pondok Aren",
+   "kota": "Kota Tangerang Selatan",
+   "tanggal": "2027-02-12",
+   "hari": "Jumat",
+   "jam": "12:20",
+   "sumber": "ihrish.app",
+   "link_online": "https://ihrish.app/kajian/2027-02-12-zaki-yamani-masjid-as-sunnah-bintaro/"
+  },
+  {
    "id": "1539",
    "judul_kajian": "Khutbah Jum'at",
    "pengisi_kajian": "Ustadz Ahmad Ali Rozaq",
@@ -7374,17 +8258,69 @@
    "link_online": "https://ihrish.app/kajian/2027-02-12-ahmad-ali-rozak-masjid-al-barkah-sawah-baru/"
   },
   {
-   "id": "1540",
-   "judul_kajian": "Khutbah Jum'at",
-   "pengisi_kajian": "Ustadz Zaki Yamani",
-   "nama_masjid": "Masjid As-Sunnah Bintaro",
-   "kecamatan": "Pondok Aren",
-   "kota": "Kota Tangerang Selatan",
+   "id": "1611",
+   "judul_kajian": "Kaidah-Kaidah Akad",
+   "pengisi_kajian": "Irham Maulana, M.H.",
+   "nama_masjid": "Masjid Al-Barkah Cileungsi",
+   "kecamatan": "Cileungsi",
+   "kota": "Kota Bogor",
    "tanggal": "2027-02-12",
    "hari": "Jumat",
-   "jam": "12:20",
-   "sumber": "ihrish.app",
-   "link_online": "https://ihrish.app/kajian/2027-02-12-zaki-yamani-masjid-as-sunnah-bintaro/"
+   "jam": "Ba'da Magrib",
+   "sumber": "poster:poster8.jpeg",
+   "link_online": ""
+  },
+  {
+   "id": "1612",
+   "judul_kajian": "Pokok-Pokok Dakwah Salaf",
+   "pengisi_kajian": "Ahmad Zainuddin, Lc.",
+   "nama_masjid": "Masjid Al-Barkah Cileungsi",
+   "kecamatan": "Cileungsi",
+   "kota": "Kota Bogor",
+   "tanggal": "2027-02-13",
+   "hari": "Sabtu",
+   "jam": "Ba'da Magrib",
+   "sumber": "poster:poster8.jpeg",
+   "link_online": ""
+  },
+  {
+   "id": "1613",
+   "judul_kajian": "Mukhtashor Shahih Muslim",
+   "pengisi_kajian": "Badru Salam, Lc.",
+   "nama_masjid": "Masjid Al-Barkah Cileungsi",
+   "kecamatan": "Cileungsi",
+   "kota": "Kota Bogor",
+   "tanggal": "2027-02-14",
+   "hari": "Ahad",
+   "jam": "Ba'da Magrib",
+   "sumber": "poster:poster8.jpeg",
+   "link_online": ""
+  },
+  {
+   "id": "1615",
+   "judul_kajian": "Fiqh Al-Muyassar",
+   "pengisi_kajian": "Derma Permana, Lc.",
+   "nama_masjid": "Masjid Al-Barkah Cileungsi",
+   "kecamatan": "Cileungsi",
+   "kota": "Kota Bogor",
+   "tanggal": "2027-02-15",
+   "hari": "Senin",
+   "jam": "09.00 - 10.00 WIB",
+   "sumber": "poster:poster8.jpeg",
+   "link_online": ""
+  },
+  {
+   "id": "1614",
+   "judul_kajian": "Al-Burhan Min Qososhil Qur'an",
+   "pengisi_kajian": "Abu Ya'la Kurnaedi, Lc., M.H.",
+   "nama_masjid": "Masjid Al-Barkah Cileungsi",
+   "kecamatan": "Cileungsi",
+   "kota": "Kota Bogor",
+   "tanggal": "2027-02-15",
+   "hari": "Senin",
+   "jam": "Ba'da Magrib",
+   "sumber": "poster:poster8.jpeg",
+   "link_online": ""
   },
   {
    "id": "320",
@@ -7400,6 +8336,71 @@
    "link_online": "tidak ada info"
   },
   {
+   "id": "1616",
+   "judul_kajian": "Yang Wajib Diketahui Seorang Muslim Dalam Ilmu Hadith",
+   "pengisi_kajian": "Dr. Fachri Basyarahil",
+   "nama_masjid": "Masjid Al-Barkah Cileungsi",
+   "kecamatan": "Cileungsi",
+   "kota": "Kota Bogor",
+   "tanggal": "2027-02-16",
+   "hari": "Selasa",
+   "jam": "Ba'da Magrib",
+   "sumber": "poster:poster8.jpeg",
+   "link_online": ""
+  },
+  {
+   "id": "1618",
+   "judul_kajian": "Lisan Arab",
+   "pengisi_kajian": "Mas'ud Mahmud, Lc.",
+   "nama_masjid": "Masjid Al-Barkah Cileungsi",
+   "kecamatan": "Cileungsi",
+   "kota": "Kota Bogor",
+   "tanggal": "2027-02-17",
+   "hari": "Rabu",
+   "jam": "20.00 WIB",
+   "sumber": "poster:poster8.jpeg",
+   "link_online": ""
+  },
+  {
+   "id": "1617",
+   "judul_kajian": "Ahaditsul Akhlaq",
+   "pengisi_kajian": "Gigih Surya Nugraha, S.H.",
+   "nama_masjid": "Masjid Al-Barkah Cileungsi",
+   "kecamatan": "Cileungsi",
+   "kota": "Kota Bogor",
+   "tanggal": "2027-02-17",
+   "hari": "Rabu",
+   "jam": "Ba'da Magrib",
+   "sumber": "poster:poster8.jpeg",
+   "link_online": ""
+  },
+  {
+   "id": "1620",
+   "judul_kajian": "Berhias Dengan Akhlak Mulia (Muslimah)",
+   "pengisi_kajian": "Abu Usamah Syamsul Hadi",
+   "nama_masjid": "Masjid Al-Barkah Cileungsi",
+   "kecamatan": "Cileungsi",
+   "kota": "Kota Bogor",
+   "tanggal": "2027-02-18",
+   "hari": "Kamis",
+   "jam": "16.00 - 17.30 WIB",
+   "sumber": "poster:poster8.jpeg",
+   "link_online": ""
+  },
+  {
+   "id": "1619",
+   "judul_kajian": "Karakteristik Manhaj Ahlu Sunnah Wal Jama'ah",
+   "pengisi_kajian": "Muhammad Ibrahim Muslim",
+   "nama_masjid": "Masjid Al-Barkah Cileungsi",
+   "kecamatan": "Cileungsi",
+   "kota": "Kota Bogor",
+   "tanggal": "2027-02-18",
+   "hari": "Kamis",
+   "jam": "Ba'da Magrib",
+   "sumber": "poster:poster8.jpeg",
+   "link_online": ""
+  },
+  {
    "id": "1543",
    "judul_kajian": "Khutbah Jum'at",
    "pengisi_kajian": "Ustadz Muhammad Hanif Ridho",
@@ -7411,19 +8412,6 @@
    "jam": "12:19",
    "sumber": "ihrish.app",
    "link_online": "https://ihrish.app/kajian/2027-02-19-muhammad-hanif-ridho-masjid-al-barkah-sawah-baru/"
-  },
-  {
-   "id": "1544",
-   "judul_kajian": "Khutbah Jum'at",
-   "pengisi_kajian": "Ustadz Ahmad Ali Rozaq",
-   "nama_masjid": "Masjid As-Sunnah Bintaro",
-   "kecamatan": "Pondok Aren",
-   "kota": "Kota Tangerang Selatan",
-   "tanggal": "2027-02-19",
-   "hari": "Jumat",
-   "jam": "12:19",
-   "sumber": "ihrish.app",
-   "link_online": "https://ihrish.app/kajian/2027-02-19-ahmad-ali-rozaq-masjid-as-sunnah-bintaro/"
   },
   {
    "id": "1542",
@@ -7439,6 +8427,19 @@
    "link_online": "https://ihrish.app/kajian/2027-02-19-naji-mufid-mar-ie-masjid-al-hidayah/"
   },
   {
+   "id": "1544",
+   "judul_kajian": "Khutbah Jum'at",
+   "pengisi_kajian": "Ustadz Ahmad Ali Rozaq",
+   "nama_masjid": "Masjid As-Sunnah Bintaro",
+   "kecamatan": "Pondok Aren",
+   "kota": "Kota Tangerang Selatan",
+   "tanggal": "2027-02-19",
+   "hari": "Jumat",
+   "jam": "12:19",
+   "sumber": "ihrish.app",
+   "link_online": "https://ihrish.app/kajian/2027-02-19-ahmad-ali-rozaq-masjid-as-sunnah-bintaro/"
+  },
+  {
    "id": "1075",
    "judul_kajian": "Kajian Kitab Ushulus Sunnah karya Imam Ahmad bin Hanbal rahimahullah",
    "pengisi_kajian": "Ust. Yaumil Akhir, S.Pd.I, Lc, M.Ag",
@@ -7449,6 +8450,71 @@
    "hari": "Jumat",
    "jam": "Ba'Da Maghrib - Selesai",
    "sumber": "https://kajiansunnah.info/kajian/kajian-kitab-ushulus-sunnah-karya-imam-ahmad-bin-hanbal-rahimahullah-ust-yaumil-akhir-s-pd-i-lc-m-ag-2/",
+   "link_online": ""
+  },
+  {
+   "id": "1621",
+   "judul_kajian": "Fiqh Al-Muyassar",
+   "pengisi_kajian": "Cecep Nurrohman, M.A",
+   "nama_masjid": "Masjid Al-Barkah Cileungsi",
+   "kecamatan": "Cileungsi",
+   "kota": "Kota Bogor",
+   "tanggal": "2027-02-19",
+   "hari": "Jumat",
+   "jam": "Ba'da Magrib",
+   "sumber": "poster:poster8.jpeg",
+   "link_online": ""
+  },
+  {
+   "id": "1622",
+   "judul_kajian": "Kajian Tematik Khusus Anak",
+   "pengisi_kajian": "Kak Abu Lukman",
+   "nama_masjid": "Masjid Al-Barkah Cileungsi",
+   "kecamatan": "Cileungsi",
+   "kota": "Kota Bogor",
+   "tanggal": "2027-02-20",
+   "hari": "Sabtu",
+   "jam": "Ba'da Ashar",
+   "sumber": "poster:poster8.jpeg",
+   "link_online": ""
+  },
+  {
+   "id": "1623",
+   "judul_kajian": "Tadzkiratus Sami' Wal Mutakallim",
+   "pengisi_kajian": "Dr. Emha Hasan Ayatullah",
+   "nama_masjid": "Masjid Al-Barkah Cileungsi",
+   "kecamatan": "Cileungsi",
+   "kota": "Kota Bogor",
+   "tanggal": "2027-02-20",
+   "hari": "Sabtu",
+   "jam": "Ba'da Magrib",
+   "sumber": "poster:poster8.jpeg",
+   "link_online": ""
+  },
+  {
+   "id": "1624",
+   "judul_kajian": "Mukhtashor Shahih Muslim",
+   "pengisi_kajian": "Badru Salam, Lc.",
+   "nama_masjid": "Masjid Al-Barkah Cileungsi",
+   "kecamatan": "Cileungsi",
+   "kota": "Kota Bogor",
+   "tanggal": "2027-02-21",
+   "hari": "Ahad",
+   "jam": "Ba'da Magrib",
+   "sumber": "poster:poster8.jpeg",
+   "link_online": ""
+  },
+  {
+   "id": "1625",
+   "judul_kajian": "Al-Burhan Min Qososhil Qur'an",
+   "pengisi_kajian": "Abu Ya'la Kurnaedi, Lc., M.H.",
+   "nama_masjid": "Masjid Al-Barkah Cileungsi",
+   "kecamatan": "Cileungsi",
+   "kota": "Kota Bogor",
+   "tanggal": "2027-02-22",
+   "hari": "Senin",
+   "jam": "Ba'da Magrib",
+   "sumber": "poster:poster8.jpeg",
    "link_online": ""
   },
   {
@@ -7465,17 +8531,56 @@
    "link_online": "tidak ada info"
   },
   {
-   "id": "1547",
-   "judul_kajian": "Khutbah Jum'at",
-   "pengisi_kajian": "Ustadz Afdhallul Ziqri",
-   "nama_masjid": "Masjid As-Sunnah Bintaro",
-   "kecamatan": "Pondok Aren",
-   "kota": "Kota Tangerang Selatan",
-   "tanggal": "2027-02-26",
-   "hari": "Jumat",
-   "jam": "12:18",
-   "sumber": "ihrish.app",
-   "link_online": "https://ihrish.app/kajian/2027-02-26-afdhallul-ziqri-masjid-as-sunnah-bintaro/"
+   "id": "1626",
+   "judul_kajian": "Kitab Tauhid (Khusus Muslimah)",
+   "pengisi_kajian": "Badru Salam, Lc.",
+   "nama_masjid": "Masjid Al-Barkah Cileungsi",
+   "kecamatan": "Cileungsi",
+   "kota": "Kota Bogor",
+   "tanggal": "2027-02-23",
+   "hari": "Selasa",
+   "jam": "Ba'da Ashar s.d Selesai",
+   "sumber": "poster:poster8.jpeg",
+   "link_online": ""
+  },
+  {
+   "id": "1627",
+   "judul_kajian": "Fiqih Doa & Dzikir",
+   "pengisi_kajian": "Badru Salam, Lc.",
+   "nama_masjid": "Masjid Al-Barkah Cileungsi",
+   "kecamatan": "Cileungsi",
+   "kota": "Kota Bogor",
+   "tanggal": "2027-02-23",
+   "hari": "Selasa",
+   "jam": "Ba'da Magrib",
+   "sumber": "poster:poster8.jpeg",
+   "link_online": ""
+  },
+  {
+   "id": "1628",
+   "judul_kajian": "Lisan Arab",
+   "pengisi_kajian": "Mas'ud Mahmud, Lc.",
+   "nama_masjid": "Masjid Al-Barkah Cileungsi",
+   "kecamatan": "Cileungsi",
+   "kota": "Kota Bogor",
+   "tanggal": "2027-02-24",
+   "hari": "Rabu",
+   "jam": "20.00 WIB",
+   "sumber": "poster:poster8.jpeg",
+   "link_online": ""
+  },
+  {
+   "id": "1629",
+   "judul_kajian": "Syarah Hadits Arbain Nawawi (Muslimah)",
+   "pengisi_kajian": "Arman Amri, Lc.",
+   "nama_masjid": "Masjid Al-Barkah Cileungsi",
+   "kecamatan": "Cileungsi",
+   "kota": "Kota Bogor",
+   "tanggal": "2027-02-25",
+   "hari": "Kamis",
+   "jam": "Ba'da Ashar",
+   "sumber": "poster:poster8.jpeg",
+   "link_online": ""
   },
   {
    "id": "1546",
@@ -7491,6 +8596,19 @@
    "link_online": "https://ihrish.app/kajian/2027-02-26-siswanto-hambali-masjid-al-hidayah/"
   },
   {
+   "id": "1547",
+   "judul_kajian": "Khutbah Jum'at",
+   "pengisi_kajian": "Ustadz Afdhallul Ziqri",
+   "nama_masjid": "Masjid As-Sunnah Bintaro",
+   "kecamatan": "Pondok Aren",
+   "kota": "Kota Tangerang Selatan",
+   "tanggal": "2027-02-26",
+   "hari": "Jumat",
+   "jam": "12:18",
+   "sumber": "ihrish.app",
+   "link_online": "https://ihrish.app/kajian/2027-02-26-afdhallul-ziqri-masjid-as-sunnah-bintaro/"
+  },
+  {
    "id": "1545",
    "judul_kajian": "Khutbah Jum'at",
    "pengisi_kajian": "Ustadz Aep Saepullah",
@@ -7502,6 +8620,45 @@
    "jam": "12:19",
    "sumber": "ihrish.app",
    "link_online": "https://ihrish.app/kajian/2027-02-26-aep-saepullah-masjid-al-barkah-sawah-baru/"
+  },
+  {
+   "id": "1630",
+   "judul_kajian": "Kaidah-Kaidah Akad",
+   "pengisi_kajian": "Irham Maulana, M.H.",
+   "nama_masjid": "Masjid Al-Barkah Cileungsi",
+   "kecamatan": "Cileungsi",
+   "kota": "Kota Bogor",
+   "tanggal": "2027-02-26",
+   "hari": "Jumat",
+   "jam": "Ba'da Magrib",
+   "sumber": "poster:poster8.jpeg",
+   "link_online": ""
+  },
+  {
+   "id": "1631",
+   "judul_kajian": "Minhajul Firqatin Najiyah",
+   "pengisi_kajian": "Abdullah Taslim, M.A.",
+   "nama_masjid": "Masjid Al-Barkah Cileungsi",
+   "kecamatan": "Cileungsi",
+   "kota": "Kota Bogor",
+   "tanggal": "2027-02-27",
+   "hari": "Sabtu",
+   "jam": "Ba'da Magrib",
+   "sumber": "poster:poster8.jpeg",
+   "link_online": ""
+  },
+  {
+   "id": "1632",
+   "judul_kajian": "Mukhtashor Shahih Muslim",
+   "pengisi_kajian": "Badru Salam, Lc.",
+   "nama_masjid": "Masjid Al-Barkah Cileungsi",
+   "kecamatan": "Cileungsi",
+   "kota": "Kota Bogor",
+   "tanggal": "2027-02-28",
+   "hari": "Ahad",
+   "jam": "Ba'da Magrib",
+   "sumber": "poster:poster8.jpeg",
+   "link_online": ""
   },
   {
    "id": "322",
