@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="id">
 <head>
 <meta charset="utf-8">
@@ -2428,5 +2428,33 @@ bukaDetail = function(id) {
   }
 </style>
 
+<style id="desktop-panel-font">
+  @media (min-width: 900px) {
+    /* Panel Jadwal Sholat */
+    #jadwal-sholat-box > div:first-child strong { font-size: 1.08rem !important; }
+    #sholat-next { font-size: 0.92rem !important; }
+    #sholat-grid > div { padding: 8px 6px !important; }
+    #sholat-grid > div > div { font-size: 0.88rem !important; }
+    #sholat-grid > div > strong { font-size: 1.15rem !important; }
+    #sholat-meta { font-size: 0.88rem !important; }
+
+    /* Panel Lokasi Kajian Terdekat */
+    .lokasi-judul { font-size: 1rem !important; }
+    #status-lokasi-terdekat { font-size: 0.96rem !important; }
+    #btn-cari-terdekat,
+    #btn-reset-terdekat { font-size: 0.96rem !important; }
+
+    /* Panel Pilih Tema Kajian */
+    .panel-wilayah .panel-judul,
+    .panel-tema .panel-judul { font-size: 1rem !important; }
+    .panel-tema #pilih-sumber button,
+    .panel-tema #pilih-sumber label,
+    .panel-tema #pilih-sumber a { font-size: 0.96rem !important; }
+
+    /* Tab Hari Ini & Besok / Lusa / Selanjutnya */
+    .tab-utama button { font-size: 1rem !important; padding: 9px 16px !important; }
+  }
+</style>
 </body>
 </html>
+
